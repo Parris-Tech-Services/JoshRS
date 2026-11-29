@@ -22,13 +22,6 @@
       "url": "https://github.com/Parris-Tech-Services/JoshRS"
     },
     {
-      "license_spdx": null,
-      "note": "Explicit rights and code review needed before use",
-      "repo": "PtrStruct/RuneRealm",
-      "status": "untrusted_discovery_metadata_only",
-      "url": "https://github.com/PtrStruct/RuneRealm"
-    },
-    {
       "license_spdx": "MIT",
       "note": "Explicit rights and code review needed before use",
       "repo": "RuneStar/cs1",
@@ -71,6 +64,13 @@
       "url": "https://github.com/luna-rs/luna"
     },
     {
+      "license_spdx": "MIT",
+      "note": "Explicit rights and code review needed before use",
+      "repo": "marcelscruz/public-apis",
+      "status": "untrusted_discovery_metadata_only",
+      "url": "https://github.com/marcelscruz/public-apis"
+    },
+    {
       "license_spdx": null,
       "note": "Explicit rights and code review needed before use",
       "repo": "oldm8clint/Allstar-City",
@@ -99,7 +99,9 @@
       "url": "https://github.com/runejs/server"
     }
   ],
-  "errors": {},
+  "errors": {
+    "osrsreboxed-schema": "HTTP Error 502: Bad Gateway"
+  },
   "format": 1,
   "notice": "Inventory and provenance only; not imported, licensed or runtime-tested.",
   "sources": [
@@ -185,11 +187,11 @@
     },
     {
       "era": "modern",
-      "error": null,
+      "error": "HTTP Error 502: Bad Gateway",
       "key": "osrsreboxed-schema",
       "policy": "metadata_only",
       "repo": "RSPSApp/osrsreboxed-db",
-      "total_catalogued": 1500
+      "total_catalogued": null
     },
     {
       "era": "classic",
@@ -197,7 +199,7 @@
       "key": "openrsc-quest-reference",
       "policy": "metadata_only",
       "repo": "Open-RSC/Core-Framework",
-      "total_catalogued": 500
+      "total_catalogued": 1000
     },
     {
       "era": "multiple",
