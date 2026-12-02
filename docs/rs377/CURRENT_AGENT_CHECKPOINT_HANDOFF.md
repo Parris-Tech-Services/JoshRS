@@ -119,6 +119,14 @@ sed -n '1,180p' "$BASE/start-server.sh"
 
 **Current five gates:** GitHub source **PARTIALLY COMPLETE**; Fedora tools/115 offline tests **VERIFIED from operator output**; disposable #377 bot **VERIFIED in isolated GitHub CI only for login/walk/save/relog**; same-world Elrothiro **NOT VERIFIED**; full autonomous companion **NOT VERIFIED**.
 
+## Local-model UI-action pilot — 2 December 2026
+
+- Baseline `main`: `a4b1037c89368425d3f8871673d4bb0723e09de5`. Open JoshRS PRs were refreshed; none changes `tools/rs377-ufo2/model_agent_probe.py` or this handoff.
+- Current-main manual workflow [46824406653](https://github.com/Parris-Tech-Services/JoshRS/actions/runs/46824406653) installed isolated Ollama and `qwen2.5:3b` without an API key, launched pinned Microsoft UFO2 commit `eae3c0a8d168c47cb10df0652e293e092eda1078` on a disposable Windows runner, and returned agent exit code 0. The independent proof found the Notepad window but zero UIA controls and did not observe the required marker. Result: **BLOCKED**; no JoshRS client was targeted and no quest/gameplay run occurred.
+- Root finding: `get_marker_presence` used UFO's control inspector only, despite already creating a native `pywinauto` `Desktop(backend="uia")` verifier. The candidate fix keeps the inspector and falls back to reading descendants from that native UIA desktop; it still passes only on exact marker readback and does not synthesize input.
+- Candidate changed file: `tools/rs377-ufo2/model_agent_probe.py`. Local checks: `python -m py_compile tools/rs377-ufo2/model_agent_probe.py`; `node tools/rs377-handoff/verify.mjs`; `node --test tools/rs377-handoff/verify.test.mjs`. The actual Windows/Ollama retest is still required before calling the pilot verified.
+- **Next action:** run `ufo2-local-model-agent.yml` by `workflow_dispatch` on this candidate commit and inspect only the redacted proof fields. Keep the result separate from the shared Fedora Ollama backend and from live JoshRS gameplay.
+
 ## Known defects and unverified gates
 
 - **#25 — PARTIALLY COMPLETE:** normal `BotAction` mapping and native dispatch scaffolding exist; pinned RS-SDK TypeScript compile + *real* `BotWorldState` ingestion and observed action effect remain unproven. Review open PRs #83/#84 and existing source first; do not duplicate them.

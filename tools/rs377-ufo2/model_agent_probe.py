@@ -48,10 +48,31 @@ def get_windows(marker):
     spec.loader.exec_module(module)
     return module.ControlInspectorFacade("uia"), Desktop(backend="uia")
 
-def get_marker_presence(inspector):
+def _contains_marker(controls):
+    for ctrl in controls:
+        for name in ("get_value", "window_text"):
+            try:
+                value=getattr(ctrl,name)()
+                if isinstance(value,str) and MARKER in value:
+                    return True
+            except Exception:
+                pass
+        try:
+            value=ctrl.iface_value.CurrentValue
+            if isinstance(value,str) and MARKER in value:
+                return True
+        except Exception:
+            pass
+    return False
+
+def get_marker_presence(inspector, desktop):
     found_window=False
-    readbacks=[]
-    for w in inspector.get_desktop_windows(remove_empty=True):
+    observed_controls=0
+    try:
+        inspector_windows=inspector.get_desktop_windows(remove_empty=True)
+    except Exception:
+        inspector_windows=[]
+    for w in inspector_windows:
         try:
             if "notepad" not in w.window_text().lower():
                 continue
@@ -62,21 +83,29 @@ def get_marker_presence(inspector):
             controls=inspector.find_control_elements_in_descendants(w,depth=7)
         except Exception:
             controls=[]
-        for ctrl in controls:
-            for name in ("get_value","window_text"):
-                try:
-                    value=getattr(ctrl,name)()
-                    if isinstance(value,str) and MARKER in value:
-                        return True,found_window,len(controls)
-                except Exception:
-                    pass
-            try:
-                value=ctrl.iface_value.CurrentValue
-                if isinstance(value,str) and MARKER in value:
-                    return True,found_window,len(controls)
-            except Exception:
-                pass
-    return False,found_window,0
+        observed_controls+=len(controls)
+        if _contains_marker(controls):
+            return True,found_window,observed_controls
+
+    # UFO's own inspector can identify the Notepad window but return an empty
+    # control list on current Windows Notepad. Read the same visible window
+    # through pywinauto's native UIA tree before failing closed.
+    try:
+        native_windows=desktop.windows()
+    except Exception:
+        native_windows=[]
+    for w in native_windows:
+        try:
+            if "notepad" not in w.window_text().lower():
+                continue
+            found_window=True
+            controls=w.descendants()
+        except Exception:
+            continue
+        observed_controls+=len(controls)
+        if _contains_marker(controls):
+            return True,found_window,observed_controls
+    return False,found_window,observed_controls
 
 def main():
     state={
@@ -133,7 +162,7 @@ def main():
         process=subprocess.Popen(["notepad.exe"],creationflags=subprocess.CREATE_NO_WINDOW)
         time.sleep(3)
         inspector,desktop=get_windows(MARKER)
-        _,window,_=get_marker_presence(inspector)
+        _,window,_=get_marker_presence(inspector,desktop)
         if not window:raise RuntimeError("Notepad invisible in Windows user session")
         task=("Use the open Notepad window. Type exactly the following "
               "single line in its text editing area, with no quotes: "+MARKER+
@@ -155,7 +184,7 @@ def main():
         # An ordinary return code is NEVER enough. The inspector must read
         # back the exact marker from the actual Notepad UIA control.
         try:
-            state["marker_verified"],state["notepad_window_seen"],state["observed_uia_controls"]=get_marker_presence(inspector)
+            state["marker_verified"],state["notepad_window_seen"],state["observed_uia_controls"]=get_marker_presence(inspector,desktop)
         except Exception as ex:
             state["blockers"].append("Independent verification failed: "+type(ex).__name__)
         if state["marker_verified"]:
