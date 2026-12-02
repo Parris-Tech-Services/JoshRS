@@ -49,25 +49,44 @@ def get_windows(marker):
     return module.ControlInspectorFacade("uia"), Desktop(backend="uia")
 
 def _contains_marker(controls):
+    diagnostics={"edit_controls":0,"nonempty_value_reads":0,"text_pattern_reads":0}
     for ctrl in controls:
+        control_type=""
+        try:
+            control_type=ctrl.control_type()
+        except Exception:
+            try: control_type=ctrl.element_info.control_type
+            except Exception: pass
+        if str(control_type).lower() in {"edit","document"}:
+            diagnostics["edit_controls"]+=1
         for name in ("get_value", "window_text"):
             try:
                 value=getattr(ctrl,name)()
-                if isinstance(value,str) and MARKER in value:
-                    return True
+                if isinstance(value,str):
+                    if value: diagnostics["nonempty_value_reads"]+=1
+                    if MARKER in value: return True,diagnostics
             except Exception:
                 pass
         try:
             value=ctrl.iface_value.CurrentValue
-            if isinstance(value,str) and MARKER in value:
-                return True
+            if isinstance(value,str):
+                if value: diagnostics["nonempty_value_reads"]+=1
+                if MARKER in value: return True,diagnostics
         except Exception:
             pass
-    return False
+        try:
+            value=ctrl.iface_text.DocumentRange.GetText(-1)
+            if isinstance(value,str):
+                if value: diagnostics["text_pattern_reads"]+=1
+                if MARKER in value: return True,diagnostics
+        except Exception:
+            pass
+    return False,diagnostics
 
 def get_marker_presence(inspector, desktop):
     found_window=False
     observed_controls=0
+    diagnostics={"edit_controls":0,"nonempty_value_reads":0,"text_pattern_reads":0}
     try:
         inspector_windows=inspector.get_desktop_windows(remove_empty=True)
     except Exception:
@@ -84,8 +103,10 @@ def get_marker_presence(inspector, desktop):
         except Exception:
             controls=[]
         observed_controls+=len(controls)
-        if _contains_marker(controls):
-            return True,found_window,observed_controls
+        matched,current=_contains_marker(controls)
+        for key,value in current.items(): diagnostics[key]+=value
+        if matched:
+            return True,found_window,observed_controls,diagnostics
 
     # UFO's own inspector can identify the Notepad window but return an empty
     # control list on current Windows Notepad. Read the same visible window
@@ -103,9 +124,11 @@ def get_marker_presence(inspector, desktop):
         except Exception:
             continue
         observed_controls+=len(controls)
-        if _contains_marker(controls):
-            return True,found_window,observed_controls
-    return False,found_window,observed_controls
+        matched,current=_contains_marker(controls)
+        for key,value in current.items(): diagnostics[key]+=value
+        if matched:
+            return True,found_window,observed_controls,diagnostics
+    return False,found_window,observed_controls,diagnostics
 
 def main():
     state={
@@ -148,7 +171,7 @@ def main():
         )
         scfg=upstream/"config"/"ufo"/"system.yaml"
         system=yaml.safe_load(scfg.read_text(encoding="utf-8"))
-        system.update({"MAX_STEP":4,"MAX_ROUND":1,"MAX_RETRY":1,"MAX_TOKENS":600,
+        system.update({"MAX_STEP":6,"MAX_ROUND":1,"MAX_RETRY":1,"MAX_TOKENS":700,
                        "TIMEOUT":180,"SAFE_GUARD":True,"USE_MCP":False,
                        "ASK_QUESTION":False,"RAG_EXPERIENCE":False,
                        "ENABLED_THIRD_PARTY_AGENTS":[],"CONTROL_BACKEND":["uia"],
@@ -162,12 +185,14 @@ def main():
         process=subprocess.Popen(["notepad.exe"],creationflags=subprocess.CREATE_NO_WINDOW)
         time.sleep(3)
         inspector,desktop=get_windows(MARKER)
-        _,window,_=get_marker_presence(inspector,desktop)
+        _,window,_,_=get_marker_presence(inspector,desktop)
         if not window:raise RuntimeError("Notepad invisible in Windows user session")
-        task=("Use the open Notepad window. Type exactly the following "
-              "single line in its text editing area, with no quotes: "+MARKER+
-              ". Do not use any shell commands, files, or web browsers. "
-              "When text is visible, stop.")
+        task=("In the already-open Notepad window, click once inside its blank "
+              "text editing area. Using normal UI keyboard input, type exactly "
+              "this single line with no quotes: "+MARKER+
+              ". Do not use shell commands, the clipboard, or other applications. "
+              "Stop immediately after the line is visible; do not claim success "
+              "if no text was entered.")
         command=[sys.executable,"-m","ufo","--task","joshrs_ufo2_local_model_smoke","-r",task]
         state["agent_process_launched"]=True
         execution=subprocess.run(
@@ -185,7 +210,9 @@ def main():
         # An ordinary return code is NEVER enough. The inspector must read
         # back the exact marker from the actual Notepad UIA control.
         try:
-            state["marker_verified"],state["notepad_window_seen"],state["observed_uia_controls"]=get_marker_presence(inspector,desktop)
+            time.sleep(1)
+            (state["marker_verified"],state["notepad_window_seen"],
+             state["observed_uia_controls"],state["observer_diagnostics"])=get_marker_presence(inspector,desktop)
         except Exception as ex:
             state["blockers"].append("Independent verification failed: "+type(ex).__name__)
         if state["marker_verified"]:
