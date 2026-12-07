@@ -71,6 +71,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v7
         with:
+          retention-days: 3
           name: quest-104-source-accuracy-evidence
           path: ${{ runner.temp }}/quest-parity/
           if-no-files-found: warn
