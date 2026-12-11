@@ -1,16 +1,16 @@
 {
   "candidate_pool": 5032,
   "deduplicated_reference_versions": 1783,
-  "next_rotation_offset": 1054,
+  "next_rotation_offset": 1154,
   "note": "Work orders only. Agents must implement and test; zero third-party assets copied.",
   "raw_reference_versions": 6815,
-  "rotation_offset": 954,
+  "rotation_offset": 1054,
   "schema": 1,
   "target": "JoshRS local 377-wip",
   "tasks": [
     {
       "automatically_installed": false,
-      "candidate_id": "90d569dd3e610cfe9e05",
+      "candidate_id": "addb23e624f75d8669ab",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -18,17 +18,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/benchmarks/benchmark-2026-03-26-run-20261122T030608176775Z/config/luna.json",
+      "path": "src/main/java/io/luna/game/event/impl/ObjectClickEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/benchmarks/benchmark-2026-03-26-run-20261122T030608176775Z/config/luna.json",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/event/impl/ObjectClickEvent.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-90d569dd3e610cfe9e05"
+      "work_id": "377-addb23e624f75d8669ab"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "bf344b9571540a7a62c4",
+      "candidate_id": "4374369ec05bd6709d8b",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -36,17 +36,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/benchmarks/benchmark-2026-03-26-run-20261122T030608176775Z/manifest.json",
+      "path": "src/main/java/io/luna/game/event/impl/PlayerClickEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/benchmarks/benchmark-2026-03-26-run-20261122T030608176775Z/manifest.json",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/event/impl/PlayerClickEvent.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-bf344b9571540a7a62c4"
+      "work_id": "377-4374369ec05bd6709d8b"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "1761ba009943d75063be",
+      "candidate_id": "a8716138fc46b9e0ae0e",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -54,17 +54,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/benchmarks/benchmark-2026-03-26-run-20261122T030608176775Z/summary.json",
+      "path": "src/main/java/io/luna/game/event/impl/PlayerEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/benchmarks/benchmark-2026-03-26-run-20261122T030608176775Z/summary.json",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/event/impl/PlayerEvent.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-1761ba009943d75063be"
+      "work_id": "377-a8716138fc46b9e0ae0e"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "7518a639a2d55d0ca1f8",
+      "candidate_id": "2f3ac1eeec885139626b",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -72,17 +72,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/benchmarks/benchmark-2026-10-21/manifest.json",
+      "path": "src/main/java/io/luna/game/event/impl/PlayerTickEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/benchmarks/benchmark-2026-10-21/manifest.json",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/event/impl/PlayerTickEvent.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-7518a639a2d55d0ca1f8"
+      "work_id": "377-2f3ac1eeec885139626b"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "f076a0c8979210f105f5",
+      "candidate_id": "0308d4130d5dfe432857",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -90,17 +90,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/benchmarks/benchmark-2026-10-21/summary.json",
+      "path": "src/main/java/io/luna/game/event/impl/PlayerTimeoutEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/benchmarks/benchmark-2026-10-21/summary.json",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/event/impl/PlayerTimeoutEvent.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-f076a0c8979210f105f5"
+      "work_id": "377-0308d4130d5dfe432857"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "91f29d3f63f020471989",
+      "candidate_id": "ebe9d169a7deb7cce76c",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -108,17 +108,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/benchmarks/benchmark-2026-11-21-run-20261121T235914749522Z/manifest.json",
+      "path": "src/main/java/io/luna/game/event/impl/PrivacyListChangeEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/benchmarks/benchmark-2026-11-21-run-20261121T235914749522Z/manifest.json",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/event/impl/PrivacyListChangeEvent.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-91f29d3f63f020471989"
+      "work_id": "377-ebe9d169a7deb7cce76c"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "5ff3758488229a7978b1",
+      "candidate_id": "ae012dbb508c67174673",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -126,17 +126,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/benchmarks/benchmark-2026-11-21-run-20261121T235914749522Z/summary.json",
+      "path": "src/main/java/io/luna/game/event/impl/PrivacyModeChangedEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/benchmarks/benchmark-2026-11-21-run-20261121T235914749522Z/summary.json",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/event/impl/PrivacyModeChangedEvent.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-5ff3758488229a7978b1"
+      "work_id": "377-ae012dbb508c67174673"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "f576aa2c800e06fcadd6",
+      "candidate_id": "ca1327f52cea0cc9abcd",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -144,17 +144,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/benchmarks/benchmark-2026-11-23-live-bots/live/summary.json",
+      "path": "src/main/java/io/luna/game/event/impl/PrivateChatEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/benchmarks/benchmark-2026-11-23-live-bots/live/summary.json",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/event/impl/PrivateChatEvent.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-f576aa2c800e06fcadd6"
+      "work_id": "377-ca1327f52cea0cc9abcd"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "3efd7712e20567a6a9b6",
+      "candidate_id": "0f99f90254d9fd8769c0",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -162,17 +162,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/benchmarks/benchmark-2026-11-23-live-bots/manifest.json",
+      "path": "src/main/java/io/luna/game/event/impl/RegionChangedEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/benchmarks/benchmark-2026-11-23-live-bots/manifest.json",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/event/impl/RegionChangedEvent.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-3efd7712e20567a6a9b6"
+      "work_id": "377-0f99f90254d9fd8769c0"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "5d97b5228bac7ef13102",
+      "candidate_id": "cdb0a09080f13ffb9ee5",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -180,17 +180,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/benchmarks/benchmark-2026-11-23-live-bots/plot.py",
+      "path": "src/main/java/io/luna/game/event/impl/RegionLoadedEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/benchmarks/benchmark-2026-11-23-live-bots/plot.py",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/event/impl/RegionLoadedEvent.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-5d97b5228bac7ef13102"
+      "work_id": "377-cdb0a09080f13ffb9ee5"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "a39eaee8162e939fc016",
+      "candidate_id": "0ff00f4d5917fa2eb27d",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -198,17 +198,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/benchmarks/benchmark-2026-11-23-live-bots/run_pair.py",
+      "path": "src/main/java/io/luna/game/event/impl/ServerStateChangedEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/benchmarks/benchmark-2026-11-23-live-bots/run_pair.py",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/event/impl/ServerStateChangedEvent.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-a39eaee8162e939fc016"
+      "work_id": "377-0ff00f4d5917fa2eb27d"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "be221a84534f8bfe945e",
+      "candidate_id": "a71e05f8f838f9a5c977",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -216,17 +216,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/benchmarks/benchmark-2026-11-23-live-bots/summarize.py",
+      "path": "src/main/java/io/luna/game/event/impl/SkillChangeEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/benchmarks/benchmark-2026-11-23-live-bots/summarize.py",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/event/impl/SkillChangeEvent.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-be221a84534f8bfe945e"
+      "work_id": "377-a71e05f8f838f9a5c977"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "2999bec1c79b0f1c9b58",
+      "candidate_id": "903a1db6c7d7e09ab882",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -234,17 +234,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/benchmarks/benchmark-2026-11-23-live-bots/wandering/summary.json",
+      "path": "src/main/java/io/luna/game/event/impl/TextInputEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/benchmarks/benchmark-2026-11-23-live-bots/wandering/summary.json",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/event/impl/TextInputEvent.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-2999bec1c79b0f1c9b58"
+      "work_id": "377-903a1db6c7d7e09ab882"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "11d06bd4091176bc3152",
+      "candidate_id": "0dab675b95efbc8150a6",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -252,17 +252,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/dumps/items.json",
+      "path": "src/main/java/io/luna/game/event/impl/UseItemEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/dumps/items.json",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/event/impl/UseItemEvent.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-11d06bd4091176bc3152"
+      "work_id": "377-0dab675b95efbc8150a6"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "d7ba8854e65bf1f121b8",
+      "candidate_id": "6f12299f4ac4f4450fad",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -270,17 +270,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/dumps/npcs.json",
+      "path": "src/main/java/io/luna/game/event/impl/UseSpellEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/dumps/npcs.json",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/event/impl/UseSpellEvent.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-d7ba8854e65bf1f121b8"
+      "work_id": "377-6f12299f4ac4f4450fad"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "32beee0db606f8b9e4a9",
+      "candidate_id": "0b0abf99aa9626a3e6d4",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -288,17 +288,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/dumps/objects.json",
+      "path": "src/main/java/io/luna/game/event/impl/VoidEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/dumps/objects.json",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/event/impl/VoidEvent.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-32beee0db606f8b9e4a9"
+      "work_id": "377-0b0abf99aa9626a3e6d4"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "48478fe7e2a51dfd2c0a",
+      "candidate_id": "e36eb9c172f4d3adad4e",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -306,17 +306,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/dumps/varbits.json",
+      "path": "src/main/java/io/luna/game/event/impl/WalkingEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/dumps/varbits.json",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/event/impl/WalkingEvent.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-48478fe7e2a51dfd2c0a"
+      "work_id": "377-e36eb9c172f4d3adad4e"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "12a4248b74b13f978edc",
+      "candidate_id": "83cf1ccabff4920f4c9c",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -324,17 +324,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/dumps/varps.json",
+      "path": "src/main/java/io/luna/game/event/impl/WidgetItemClickEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/dumps/varps.json",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/event/impl/WidgetItemClickEvent.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-12a4248b74b13f978edc"
+      "work_id": "377-83cf1ccabff4920f4c9c"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "6a92a094960f1de2cfa9",
+      "candidate_id": "5e2094d720c2e29833ca",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -342,17 +342,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/dumps/widgets.json",
+      "path": "src/main/java/io/luna/game/model/Direction.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/dumps/widgets.json",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/Direction.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-6a92a094960f1de2cfa9"
+      "work_id": "377-5e2094d720c2e29833ca"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "6c1decbfe67d6b4dbc9a",
+      "candidate_id": "066de0c33cd50befcb26",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -360,17 +360,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/game/bots/model/username.model.json",
+      "path": "src/main/java/io/luna/game/model/Entity.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/game/bots/model/username.model.json",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/Entity.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-6c1decbfe67d6b4dbc9a"
+      "work_id": "377-066de0c33cd50befcb26"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "138b5c3dd991890c1ea9",
+      "candidate_id": "01d0a146c2b2e4ec89c1",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -378,17 +378,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/game/bots/webwalk/fairy_rings.json",
+      "path": "src/main/java/io/luna/game/model/EntityState.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/game/bots/webwalk/fairy_rings.json",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/EntityState.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-138b5c3dd991890c1ea9"
+      "work_id": "377-01d0a146c2b2e4ec89c1"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "2ac819424e883e4f314d",
+      "candidate_id": "137cb7633199d24c3dfb",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -396,17 +396,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/game/bots/webwalk/waypoints_manual.json",
+      "path": "src/main/java/io/luna/game/model/EntityType.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/game/bots/webwalk/waypoints_manual.json",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/EntityType.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-2ac819424e883e4f314d"
+      "work_id": "377-137cb7633199d24c3dfb"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "704a9667f02be18f380c",
+      "candidate_id": "4eb856f7974b36f86105",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -414,17 +414,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/game/world/doors/curtains.json",
+      "path": "src/main/java/io/luna/game/model/LocalEntity.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/game/world/doors/curtains.json",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/LocalEntity.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-704a9667f02be18f380c"
+      "work_id": "377-4eb856f7974b36f86105"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "89abca9cbf6ce21e6b30",
+      "candidate_id": "c75ee5b364f9e7646cba",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -432,17 +432,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/game/world/doors/doors.json",
+      "path": "src/main/java/io/luna/game/model/LocalGraphic.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/game/world/doors/doors.json",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/LocalGraphic.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-89abca9cbf6ce21e6b30"
+      "work_id": "377-c75ee5b364f9e7646cba"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "1e99d05902e50f449d8c",
+      "candidate_id": "b8c9675239876e7212fe",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -450,17 +450,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/game/world/doors/double_doors.json",
+      "path": "src/main/java/io/luna/game/model/LocalProjectile.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/game/world/doors/double_doors.json",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/LocalProjectile.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-1e99d05902e50f449d8c"
+      "work_id": "377-b8c9675239876e7212fe"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "96100f26db829147a9f7",
+      "candidate_id": "3a5947f9304c0af324d2",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -468,17 +468,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/game/world/doors/gates.json",
+      "path": "src/main/java/io/luna/game/model/LocalSound.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/game/world/doors/gates.json",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/LocalSound.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-96100f26db829147a9f7"
+      "work_id": "377-3a5947f9304c0af324d2"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "2dc7d4a5eb9fcc800d5c",
+      "candidate_id": "a617698e9a4bba8e772f",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -486,17 +486,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/game/world/item_spawns.json",
+      "path": "src/main/java/io/luna/game/model/Locatable.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/game/world/item_spawns.json",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/Locatable.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-2dc7d4a5eb9fcc800d5c"
+      "work_id": "377-a617698e9a4bba8e772f"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "18bd29bd53df704ea56b",
+      "candidate_id": "14b5813f74f0fd5a88a8",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -504,17 +504,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/net/incoming_message_data.json",
+      "path": "src/main/java/io/luna/game/model/LocatableDistanceComparator.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/net/incoming_message_data.json",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/LocatableDistanceComparator.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-18bd29bd53df704ea56b"
+      "work_id": "377-14b5813f74f0fd5a88a8"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "dccf07621985384c8c6b",
+      "candidate_id": "474c10caae084ece9917",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -522,17 +522,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/net/rsa/rsapriv.json",
+      "path": "src/main/java/io/luna/game/model/Position.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/net/rsa/rsapriv.json",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/Position.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-dccf07621985384c8c6b"
+      "work_id": "377-474c10caae084ece9917"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "dc2581610cdbf7772174",
+      "candidate_id": "e21f74c556ee9fc5eef7",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -540,17 +540,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/net/rsa/rsapub.json",
+      "path": "src/main/java/io/luna/game/model/Region.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/net/rsa/rsapub.json",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/Region.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-dc2581610cdbf7772174"
+      "work_id": "377-e21f74c556ee9fc5eef7"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "d673312e7720e111f304",
+      "candidate_id": "aa66941ef6f6148b6f8f",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -558,17 +558,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/tools/benchmark/NetworkBot.java",
+      "path": "src/main/java/io/luna/game/model/StationaryEntity.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/tools/benchmark/NetworkBot.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/StationaryEntity.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-d673312e7720e111f304"
+      "work_id": "377-aa66941ef6f6148b6f8f"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "1e0a98d9fa22c1595ea6",
+      "candidate_id": "cb69c8b5ee1630fd8184",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -576,17 +576,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/tools/benchmark/NetworkBotMetrics.java",
+      "path": "src/main/java/io/luna/game/model/StationaryEntityList.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/tools/benchmark/NetworkBotMetrics.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/StationaryEntityList.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-1e0a98d9fa22c1595ea6"
+      "work_id": "377-cb69c8b5ee1630fd8184"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "a0921540cf48e9a08e05",
+      "candidate_id": "5f4cfbb572e7b67e8bde",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -594,17 +594,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/tools/benchmark/NetworkBotServer.java",
+      "path": "src/main/java/io/luna/game/model/World.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/tools/benchmark/NetworkBotServer.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/World.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-a0921540cf48e9a08e05"
+      "work_id": "377-5f4cfbb572e7b67e8bde"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "ba1e321dcf0f034b7b98",
+      "candidate_id": "3e50600760aaf2d4f4c6",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -612,17 +612,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/tools/benchmark/ResponseDecoder.java",
+      "path": "src/main/java/io/luna/game/model/WorldLocator.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/tools/benchmark/ResponseDecoder.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/WorldLocator.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-ba1e321dcf0f034b7b98"
+      "work_id": "377-3e50600760aaf2d4f4c6"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "2e77af19727083fff9a8",
+      "candidate_id": "07db35b1d4ac4e2661b7",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -630,17 +630,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/tools/benchmark/SizeConstants.java",
+      "path": "src/main/java/io/luna/game/model/WorldYell.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/tools/benchmark/SizeConstants.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/WorldYell.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-2e77af19727083fff9a8"
+      "work_id": "377-07db35b1d4ac4e2661b7"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "cf3d86e7b2e4403f8f20",
+      "candidate_id": "5a050c2101c03bfe7b76",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -648,17 +648,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/tools/benchmark/benchmark.example.json",
+      "path": "src/main/java/io/luna/game/model/area/Area.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/tools/benchmark/benchmark.example.json",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/area/Area.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-cf3d86e7b2e4403f8f20"
+      "work_id": "377-5a050c2101c03bfe7b76"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "218e6220386d4595a3d0",
+      "candidate_id": "03348209179147f8956c",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -666,17 +666,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/tools/benchmark/capacity.py",
+      "path": "src/main/java/io/luna/game/model/area/CircularArea.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/tools/benchmark/capacity.py",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/area/CircularArea.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-218e6220386d4595a3d0"
+      "work_id": "377-03348209179147f8956c"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "54b90ff993534d754633",
+      "candidate_id": "ef59229438268449eda2",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -684,17 +684,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/tools/benchmark/run.py",
+      "path": "src/main/java/io/luna/game/model/area/PolygonArea.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/tools/benchmark/run.py",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/area/PolygonArea.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-54b90ff993534d754633"
+      "work_id": "377-ef59229438268449eda2"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "591c8cb987dc1df68cd5",
+      "candidate_id": "54f0e2b38d823a3c3635",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -702,17 +702,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "data/tools/benchmark/runner.py",
+      "path": "src/main/java/io/luna/game/model/area/SimpleBoxArea.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/data/tools/benchmark/runner.py",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/area/SimpleBoxArea.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-591c8cb987dc1df68cd5"
+      "work_id": "377-54f0e2b38d823a3c3635"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "3ca20441febed97f9b5c",
+      "candidate_id": "3cd94bff7e412512e43f",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -720,17 +720,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/IpAddressMigration.java",
+      "path": "src/main/java/io/luna/game/model/chunk/Chunk.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/IpAddressMigration.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/chunk/Chunk.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-3ca20441febed97f9b5c"
+      "work_id": "377-3cd94bff7e412512e43f"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "0ec1e3217ea3a38d3708",
+      "candidate_id": "6a1a2a01a1543232b0a0",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -738,17 +738,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/Luna.java",
+      "path": "src/main/java/io/luna/game/model/chunk/ChunkManager.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/Luna.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/chunk/ChunkManager.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-0ec1e3217ea3a38d3708"
+      "work_id": "377-6a1a2a01a1543232b0a0"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "fa6883cfb8cc3f4ef156",
+      "candidate_id": "1007f80e63993337e067",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -756,17 +756,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/LunaContext.java",
+      "path": "src/main/java/io/luna/game/model/chunk/ChunkRepository.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/LunaContext.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/chunk/ChunkRepository.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-fa6883cfb8cc3f4ef156"
+      "work_id": "377-1007f80e63993337e067"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "433294f352bf2165b1b7",
+      "candidate_id": "0991a0255fca6cddabe8",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -774,17 +774,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/LunaRuntime.java",
+      "path": "src/main/java/io/luna/game/model/chunk/ChunkUpdatable.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/LunaRuntime.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/chunk/ChunkUpdatable.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-433294f352bf2165b1b7"
+      "work_id": "377-0991a0255fca6cddabe8"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "f0f6d49f37ba04cb022d",
+      "candidate_id": "0976f1da55c2c13a700a",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -792,17 +792,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/LunaServer.java",
+      "path": "src/main/java/io/luna/game/model/chunk/ChunkUpdatableMessage.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/LunaServer.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/chunk/ChunkUpdatableMessage.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-f0f6d49f37ba04cb022d"
+      "work_id": "377-0976f1da55c2c13a700a"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "12fd810ad57b6dcffbc4",
+      "candidate_id": "eb40bb24182b6bdd4d80",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -810,17 +810,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/LunaSettings.java",
+      "path": "src/main/java/io/luna/game/model/chunk/ChunkUpdatableRequest.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/LunaSettings.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/chunk/ChunkUpdatableRequest.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-12fd810ad57b6dcffbc4"
+      "work_id": "377-eb40bb24182b6bdd4d80"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "b0d644b371491c18a48b",
+      "candidate_id": "fc2c41dae294f417af73",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -828,17 +828,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/AuthenticationService.java",
+      "path": "src/main/java/io/luna/game/model/chunk/ChunkUpdatableView.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/AuthenticationService.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/chunk/ChunkUpdatableView.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-b0d644b371491c18a48b"
+      "work_id": "377-fc2c41dae294f417af73"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "3d066026e23141b0992d",
+      "candidate_id": "4b0baad8d23cd6dd4404",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -846,17 +846,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/GameService.java",
+      "path": "src/main/java/io/luna/game/model/collision/CollisionFlag.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/GameService.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/collision/CollisionFlag.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-3d066026e23141b0992d"
+      "work_id": "377-4b0baad8d23cd6dd4404"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "ee15528e6f8b65e34cf3",
+      "candidate_id": "271202b68c7bbe8011c2",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -864,17 +864,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/GameSettings.java",
+      "path": "src/main/java/io/luna/game/model/collision/CollisionManager.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/GameSettings.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/collision/CollisionManager.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-ee15528e6f8b65e34cf3"
+      "work_id": "377-271202b68c7bbe8011c2"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "a3744ebbde4626550f96",
+      "candidate_id": "d1f503abd1d65d784169",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -882,17 +882,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/LoginAttemptLimiter.java",
+      "path": "src/main/java/io/luna/game/model/collision/CollisionMatrix.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/LoginAttemptLimiter.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/collision/CollisionMatrix.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-a3744ebbde4626550f96"
+      "work_id": "377-d1f503abd1d65d784169"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "6f5d31020883edd0e4d5",
+      "candidate_id": "fd7b9dd0117d86c0e5c9",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -900,17 +900,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/LoginService.java",
+      "path": "src/main/java/io/luna/game/model/collision/CollisionUpdate.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/LoginService.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/collision/CollisionUpdate.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-6f5d31020883edd0e4d5"
+      "work_id": "377-fd7b9dd0117d86c0e5c9"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "19d1a8c4f645e0389db5",
+      "candidate_id": "3c8b43267165c239cd36",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -918,17 +918,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/LogoutService.java",
+      "path": "src/main/java/io/luna/game/model/collision/CollisionUpdateType.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/LogoutService.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/collision/CollisionUpdateType.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-19d1a8c4f645e0389db5"
+      "work_id": "377-3c8b43267165c239cd36"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "12d32aa13085c344d127",
+      "candidate_id": "0e864149498f5376a5a4",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -936,17 +936,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/TickTimer.java",
+      "path": "src/main/java/io/luna/game/model/collision/CollisionView.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/TickTimer.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/collision/CollisionView.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-12d32aa13085c344d127"
+      "work_id": "377-0e864149498f5376a5a4"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "dd0a7f1883bef03f6c0d",
+      "candidate_id": "ce9666de490dc4fa5d5d",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -954,17 +954,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/action/Action.java",
+      "path": "src/main/java/io/luna/game/model/def/AmmoDefinition.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/action/Action.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/def/AmmoDefinition.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-dd0a7f1883bef03f6c0d"
+      "work_id": "377-ce9666de490dc4fa5d5d"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "5b34a470531927e2d99c",
+      "candidate_id": "d2350c136bf910f5eb57",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -972,17 +972,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/action/ActionPhase.java",
+      "path": "src/main/java/io/luna/game/model/def/ArrayDefinitionRepository.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/action/ActionPhase.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/def/ArrayDefinitionRepository.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-5b34a470531927e2d99c"
+      "work_id": "377-d2350c136bf910f5eb57"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "a488184251163fe6ebcc",
+      "candidate_id": "e6366e373eb8958d6dd1",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -990,17 +990,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/action/ActionQueue.java",
+      "path": "src/main/java/io/luna/game/model/def/CombatSpellDefinition.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/action/ActionQueue.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/def/CombatSpellDefinition.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-a488184251163fe6ebcc"
+      "work_id": "377-e6366e373eb8958d6dd1"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "1d9a333211754ac22f50",
+      "candidate_id": "6d5e875540fd8e768f58",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1008,17 +1008,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/action/ActionState.java",
+      "path": "src/main/java/io/luna/game/model/def/CombatStyleDefinition.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/action/ActionState.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/def/CombatStyleDefinition.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-1d9a333211754ac22f50"
+      "work_id": "377-6d5e875540fd8e768f58"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "de12218ecaada8910f04",
+      "candidate_id": "507c19552c7c7bb56b12",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1026,17 +1026,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/action/ActionType.java",
+      "path": "src/main/java/io/luna/game/model/def/Definition.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/action/ActionType.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/def/Definition.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-de12218ecaada8910f04"
+      "work_id": "377-507c19552c7c7bb56b12"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "59da6770017f96f99269",
+      "candidate_id": "7ffb51d1da812f9824ae",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1044,17 +1044,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/action/DeathInterruptible.java",
+      "path": "src/main/java/io/luna/game/model/def/DefinitionRepository.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/action/DeathInterruptible.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/def/DefinitionRepository.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-59da6770017f96f99269"
+      "work_id": "377-7ffb51d1da812f9824ae"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "fd7841417f0cea4f02c2",
+      "candidate_id": "15c38c9eb05720b870d1",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1062,17 +1062,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/action/TimeSource.java",
+      "path": "src/main/java/io/luna/game/model/def/EquipmentDefinition.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/action/TimeSource.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/def/EquipmentDefinition.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-fd7841417f0cea4f02c2"
+      "work_id": "377-15c38c9eb05720b870d1"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "5ed482601fdf1a9c6d4f",
+      "candidate_id": "00de11e281ac2a017f11",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1080,17 +1080,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/action/impl/ClimbAction.java",
+      "path": "src/main/java/io/luna/game/model/def/EquipmentPoisonDefinition.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/action/impl/ClimbAction.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/def/EquipmentPoisonDefinition.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-5ed482601fdf1a9c6d4f"
+      "work_id": "377-00de11e281ac2a017f11"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "683b42d661dda00d5dc5",
+      "candidate_id": "0226f3fad68293a169d0",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1098,17 +1098,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/action/impl/ConsumeAction.java",
+      "path": "src/main/java/io/luna/game/model/def/GameObjectDefinition.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/action/impl/ConsumeAction.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/def/GameObjectDefinition.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-683b42d661dda00d5dc5"
+      "work_id": "377-0226f3fad68293a169d0"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "b242b4c74cc129297b0c",
+      "candidate_id": "afbde050acc6d0629e20",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1116,17 +1116,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/action/impl/ItemContainerAction.java",
+      "path": "src/main/java/io/luna/game/model/def/ItemDefinition.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/action/impl/ItemContainerAction.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/def/ItemDefinition.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-b242b4c74cc129297b0c"
+      "work_id": "377-afbde050acc6d0629e20"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "7cb59fd7fce35cfd581d",
+      "candidate_id": "3e6920dfd5b3dd7feec3",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1134,17 +1134,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/action/impl/LockedAction.java",
+      "path": "src/main/java/io/luna/game/model/def/ItemEconomyDefinition.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/action/impl/LockedAction.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/def/ItemEconomyDefinition.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-7cb59fd7fce35cfd581d"
+      "work_id": "377-3e6920dfd5b3dd7feec3"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "8951c8598d254ab840b6",
+      "candidate_id": "b4d4e68aa576bf8342fc",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1152,17 +1152,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/action/impl/NpcRetreatAction.java",
+      "path": "src/main/java/io/luna/game/model/def/ItemNicknameDefinition.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/action/impl/NpcRetreatAction.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/def/ItemNicknameDefinition.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-8951c8598d254ab840b6"
+      "work_id": "377-b4d4e68aa576bf8342fc"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "32aa29b71ffb76368997",
+      "candidate_id": "8da8b75e479794940697",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1170,17 +1170,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/action/impl/QueuedAction.java",
+      "path": "src/main/java/io/luna/game/model/def/MapDefinitionRepository.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/action/impl/QueuedAction.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/def/MapDefinitionRepository.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-32aa29b71ffb76368997"
+      "work_id": "377-8da8b75e479794940697"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "cd7334823077aac3d9f5",
+      "candidate_id": "d5a529152bfa0bdd4dc9",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1188,17 +1188,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/action/impl/ThrottledAction.java",
+      "path": "src/main/java/io/luna/game/model/def/MultiMapDefinitionRepository.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/action/impl/ThrottledAction.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/def/MultiMapDefinitionRepository.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-cd7334823077aac3d9f5"
+      "work_id": "377-d5a529152bfa0bdd4dc9"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "da0e8e9fd008e5e14e14",
+      "candidate_id": "500e7f2efdd3dc33c9cb",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1206,17 +1206,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/Event.java",
+      "path": "src/main/java/io/luna/game/model/def/MusicDefinition.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/Event.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/def/MusicDefinition.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-da0e8e9fd008e5e14e14"
+      "work_id": "377-500e7f2efdd3dc33c9cb"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "a5ad867e7d6ac31e347f",
+      "candidate_id": "7d75522bdfa807132fb9",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1224,17 +1224,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/EventListener.java",
+      "path": "src/main/java/io/luna/game/model/def/MusicLibrary.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/EventListener.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/def/MusicLibrary.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-a5ad867e7d6ac31e347f"
+      "work_id": "377-7d75522bdfa807132fb9"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "529176db406c8f8fb62a",
+      "candidate_id": "c71bed7433dbab513eea",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1242,17 +1242,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/EventListenerPipeline.java",
+      "path": "src/main/java/io/luna/game/model/def/NpcCombatDefinition.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/EventListenerPipeline.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/def/NpcCombatDefinition.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-529176db406c8f8fb62a"
+      "work_id": "377-c71bed7433dbab513eea"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "3eba055f361c812992d2",
+      "candidate_id": "7657bd335e12845b6a19",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1260,17 +1260,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/EventListenerPipelineSet.java",
+      "path": "src/main/java/io/luna/game/model/def/NpcCombatMovement.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/EventListenerPipelineSet.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/def/NpcCombatMovement.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-3eba055f361c812992d2"
+      "work_id": "377-7657bd335e12845b6a19"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "0f57e9abe4aea886de87",
+      "candidate_id": "e6be9835d958738d7ef2",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1278,17 +1278,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/EventMatcher.java",
+      "path": "src/main/java/io/luna/game/model/def/NpcDefinition.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/EventMatcher.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/def/NpcDefinition.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-0f57e9abe4aea886de87"
+      "work_id": "377-e6be9835d958738d7ef2"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "cc805b033394e79a4735",
+      "candidate_id": "eaefc341a960b8894c23",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1296,17 +1296,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/EventMatcherListener.java",
+      "path": "src/main/java/io/luna/game/model/def/VarBitDefinition.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/EventMatcherListener.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/def/VarBitDefinition.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-cc805b033394e79a4735"
+      "work_id": "377-eaefc341a960b8894c23"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "097ef6e23a3db4945a6e",
+      "candidate_id": "d81bc68833d56b30a736",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1314,17 +1314,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/EventPriority.java",
+      "path": "src/main/java/io/luna/game/model/def/VarpChildDefinition.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/EventPriority.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/def/VarpChildDefinition.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-097ef6e23a3db4945a6e"
+      "work_id": "377-d81bc68833d56b30a736"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "82bbac7b10a42a55bb23",
+      "candidate_id": "bf8196ffa391c603b55f",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1332,17 +1332,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/impl/ArrangeItemEvent.java",
+      "path": "src/main/java/io/luna/game/model/def/VarpDefinition.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/impl/ArrangeItemEvent.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/def/VarpDefinition.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-82bbac7b10a42a55bb23"
+      "work_id": "377-bf8196ffa391c603b55f"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "6978e2b53086b534def4",
+      "candidate_id": "a2e87991e2197330c3ec",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1350,17 +1350,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/impl/ButtonClickEvent.java",
+      "path": "src/main/java/io/luna/game/model/def/WantedItemDefinition.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/impl/ButtonClickEvent.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/def/WantedItemDefinition.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-6978e2b53086b534def4"
+      "work_id": "377-a2e87991e2197330c3ec"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "4bfdf7a733f87ef76546",
+      "candidate_id": "a1dd89fd124390d306e5",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1368,17 +1368,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/impl/ChatEvent.java",
+      "path": "src/main/java/io/luna/game/model/def/WeaponAnimationDefinition.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/impl/ChatEvent.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/def/WeaponAnimationDefinition.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-4bfdf7a733f87ef76546"
+      "work_id": "377-a1dd89fd124390d306e5"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "49ad213a5e2b987399e1",
+      "candidate_id": "04384212c5f53056ab0d",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1386,17 +1386,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/impl/CloseInterfaceEvent.java",
+      "path": "src/main/java/io/luna/game/model/def/WeaponDefinition.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/impl/CloseInterfaceEvent.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/def/WeaponDefinition.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-49ad213a5e2b987399e1"
+      "work_id": "377-04384212c5f53056ab0d"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "ed063c163f338d447b4f",
+      "candidate_id": "e95257635b8d672696de",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1404,17 +1404,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/impl/CombatDamageReceivedEvent.java",
+      "path": "src/main/java/io/luna/game/model/def/WeaponModelDefinition.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/impl/CombatDamageReceivedEvent.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/def/WeaponModelDefinition.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-ed063c163f338d447b4f"
+      "work_id": "377-e95257635b8d672696de"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "5bea2867f6b41bacc1dd",
+      "candidate_id": "5b00c5eaa0a26b5f6e78",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1422,17 +1422,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/impl/CommandEvent.java",
+      "path": "src/main/java/io/luna/game/model/def/WeaponSoundDefinition.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/impl/CommandEvent.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/def/WeaponSoundDefinition.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-5bea2867f6b41bacc1dd"
+      "work_id": "377-5b00c5eaa0a26b5f6e78"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "3e3b8ca590153d474021",
+      "candidate_id": "a858bb0a3fefeb453b53",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1440,17 +1440,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/impl/ContinueDialogueEvent.java",
+      "path": "src/main/java/io/luna/game/model/def/WeaponSpecialBarDefinition.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/impl/ContinueDialogueEvent.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/def/WeaponSpecialBarDefinition.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-3e3b8ca590153d474021"
+      "work_id": "377-a858bb0a3fefeb453b53"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "e4304ca6f34e56c5d589",
+      "candidate_id": "9ff570d19966f1030f98",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1458,17 +1458,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/impl/ControllableEvent.java",
+      "path": "src/main/java/io/luna/game/model/def/WeaponTypeDefinition.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/impl/ControllableEvent.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/def/WeaponTypeDefinition.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-e4304ca6f34e56c5d589"
+      "work_id": "377-9ff570d19966f1030f98"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "9d726b2ba085547aaac4",
+      "candidate_id": "224b494a6d8b59871a6c",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1476,17 +1476,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/impl/DamageReceivedEvent.java",
+      "path": "src/main/java/io/luna/game/model/def/WidgetDefinition.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/impl/DamageReceivedEvent.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/def/WidgetDefinition.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-9d726b2ba085547aaac4"
+      "work_id": "377-224b494a6d8b59871a6c"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "278a2e2f3d9c2d4b6e5e",
+      "candidate_id": "1f19e81b6d612d175df5",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1494,17 +1494,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/impl/DefaultTabOpenedEvent.java",
+      "path": "src/main/java/io/luna/game/model/item/Bank.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/impl/DefaultTabOpenedEvent.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/item/Bank.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-278a2e2f3d9c2d4b6e5e"
+      "work_id": "377-1f19e81b6d612d175df5"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "6e94b340801bd07d2ada",
+      "candidate_id": "f33b3855f69a8d3698c5",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1512,17 +1512,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/impl/DesignPlayerEvent.java",
+      "path": "src/main/java/io/luna/game/model/item/DeathGroundItem.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/impl/DesignPlayerEvent.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/item/DeathGroundItem.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-6e94b340801bd07d2ada"
+      "work_id": "377-f33b3855f69a8d3698c5"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "9b5926c41b86ea8567e4",
+      "candidate_id": "ca9ba93026d16fc9c2f1",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1530,17 +1530,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/impl/DropItemEvent.java",
+      "path": "src/main/java/io/luna/game/model/item/DynamicIndexedItem.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/impl/DropItemEvent.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/item/DynamicIndexedItem.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-9b5926c41b86ea8567e4"
+      "work_id": "377-ca9ba93026d16fc9c2f1"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "c609cc402d8bb03d51ce",
+      "candidate_id": "9ed1d958b5ac5cbfa47b",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1548,17 +1548,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/impl/EntityEvent.java",
+      "path": "src/main/java/io/luna/game/model/item/DynamicItem.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/impl/EntityEvent.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/item/DynamicItem.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-c609cc402d8bb03d51ce"
+      "work_id": "377-9ed1d958b5ac5cbfa47b"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "1fb062fce537ffcb897e",
+      "candidate_id": "d072fccab846eef56b87",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1566,17 +1566,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/impl/EquipItemEvent.java",
+      "path": "src/main/java/io/luna/game/model/item/Equipment.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/impl/EquipItemEvent.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/item/Equipment.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-1fb062fce537ffcb897e"
+      "work_id": "377-d072fccab846eef56b87"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "187cc23d35335182808a",
+      "candidate_id": "007cec68c384ad7670e2",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1584,17 +1584,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/impl/EquipmentChangeEvent.java",
+      "path": "src/main/java/io/luna/game/model/item/GroundItem.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/impl/EquipmentChangeEvent.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/item/GroundItem.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-187cc23d35335182808a"
+      "work_id": "377-007cec68c384ad7670e2"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "1e9cecc56034580e6434",
+      "candidate_id": "aca4abf2546ed003a609",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1602,17 +1602,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/impl/FlashingTabClickEvent.java",
+      "path": "src/main/java/io/luna/game/model/item/GroundItemList.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/impl/FlashingTabClickEvent.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/item/GroundItemList.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-1e9cecc56034580e6434"
+      "work_id": "377-aca4abf2546ed003a609"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "b2f038306567f09ecc17",
+      "candidate_id": "c5f1c6fcc7244a967ea5",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1620,17 +1620,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/impl/FocusChangedEvent.java",
+      "path": "src/main/java/io/luna/game/model/item/IndexedItem.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/impl/FocusChangedEvent.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/item/IndexedItem.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-b2f038306567f09ecc17"
+      "work_id": "377-c5f1c6fcc7244a967ea5"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "7ab22107ac5a634fe377",
+      "candidate_id": "c90c5026410ca4d5edbb",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1638,17 +1638,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/impl/GroundItemClickEvent.java",
+      "path": "src/main/java/io/luna/game/model/item/Inventory.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/impl/GroundItemClickEvent.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/item/Inventory.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-7ab22107ac5a634fe377"
+      "work_id": "377-c90c5026410ca4d5edbb"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "f5401a9d71cadc86356c",
+      "candidate_id": "7cb158280409bd27d1ac",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1656,17 +1656,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/impl/GroundItemOptionEvent.java",
+      "path": "src/main/java/io/luna/game/model/item/Item.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/impl/GroundItemOptionEvent.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/item/Item.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-f5401a9d71cadc86356c"
+      "work_id": "377-7cb158280409bd27d1ac"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "ce2f68b8b379fef1b755",
+      "candidate_id": "084f64a2db00622f0ede",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1674,17 +1674,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/impl/InjectableEvent.java",
+      "path": "src/main/java/io/luna/game/model/item/ItemContainer.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/impl/InjectableEvent.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/item/ItemContainer.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-ce2f68b8b379fef1b755"
+      "work_id": "377-084f64a2db00622f0ede"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "e8bbd8dfd6007f218a44",
+      "candidate_id": "d078b90d3e8f0db43999",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1692,17 +1692,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/impl/InteractableEvent.java",
+      "path": "src/main/java/io/luna/game/model/item/ItemContainerListener.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/impl/InteractableEvent.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/item/ItemContainerListener.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-e8bbd8dfd6007f218a44"
+      "work_id": "377-d078b90d3e8f0db43999"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "adc56817743e826152f4",
+      "candidate_id": "47310f797de339562e6c",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1710,17 +1710,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/impl/ItemClickEvent.java",
+      "path": "src/main/java/io/luna/game/model/item/ItemTracker.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/impl/ItemClickEvent.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/item/ItemTracker.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-adc56817743e826152f4"
+      "work_id": "377-47310f797de339562e6c"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "0b8c2af4c2d47668d077",
+      "candidate_id": "bcd7afa81e036b0a092c",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1728,17 +1728,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/impl/LoginEvent.java",
+      "path": "src/main/java/io/luna/game/model/item/RefreshListener.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/impl/LoginEvent.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/item/RefreshListener.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-0b8c2af4c2d47668d077"
+      "work_id": "377-bcd7afa81e036b0a092c"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "fd441ee3937950ba29d9",
+      "candidate_id": "5692df0db045195b5da3",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1746,17 +1746,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/impl/LogoutEvent.java",
+      "path": "src/main/java/io/luna/game/model/item/WeightListener.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/impl/LogoutEvent.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/item/WeightListener.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-fd441ee3937950ba29d9"
+      "work_id": "377-5692df0db045195b5da3"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "56a97afc82f08a8bd673",
+      "candidate_id": "5e49e16a1f57fd00b14e",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1764,17 +1764,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/impl/MobEvent.java",
+      "path": "src/main/java/io/luna/game/model/item/economy/BatchPriceHistorySqlTask.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/impl/MobEvent.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/item/economy/BatchPriceHistorySqlTask.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-56a97afc82f08a8bd673"
+      "work_id": "377-5e49e16a1f57fd00b14e"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "9b2124531c97ee814abf",
+      "candidate_id": "d5f1244b64f330cd174e",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1782,17 +1782,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/impl/NpcClickEvent.java",
+      "path": "src/main/java/io/luna/game/model/item/economy/BatchPriceUpdateSqlTask.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/impl/NpcClickEvent.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/item/economy/BatchPriceUpdateSqlTask.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-9b2124531c97ee814abf"
+      "work_id": "377-d5f1244b64f330cd174e"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "6cbcdf721096f8dff5ea",
+      "candidate_id": "847eb7e5b3abbc536f2d",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1800,13 +1800,13 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/java/io/luna/game/event/impl/NumberInputEvent.java",
+      "path": "src/main/java/io/luna/game/model/item/economy/CompletedTradeData.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/4fa86cc7877368021110db9aff67b8075160234b/src/main/java/io/luna/game/event/impl/NumberInputEvent.java",
+      "reference_url": "https://github.com/luna-rs/luna/blob/b4f82be6412ba414ff97884effa929cbf5831546/src/main/java/io/luna/game/model/item/economy/CompletedTradeData.java",
       "source": "luna-rs/luna",
-      "source_commit_sha": "4fa86cc7877368021110db9aff67b8075160234b",
+      "source_commit_sha": "b4f82be6412ba414ff97884effa929cbf5831546",
       "status": "awaiting_agent_review",
-      "work_id": "377-6cbcdf721096f8dff5ea"
+      "work_id": "377-847eb7e5b3abbc536f2d"
     }
   ]
 }
