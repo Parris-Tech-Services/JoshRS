@@ -1,16 +1,16 @@
 {
-  "candidate_pool": 4963,
-  "deduplicated_reference_versions": 320,
-  "next_rotation_offset": 1354,
+  "candidate_pool": 4354,
+  "deduplicated_reference_versions": 909,
+  "next_rotation_offset": 1454,
   "note": "Work orders only. Agents must implement and test; zero third-party assets copied.",
-  "raw_reference_versions": 5283,
-  "rotation_offset": 1254,
+  "raw_reference_versions": 5263,
+  "rotation_offset": 1354,
   "schema": 1,
   "target": "JoshRS local 377-wip",
   "tasks": [
     {
       "automatically_installed": false,
-      "candidate_id": "e9b2316a35c3b980a17f",
+      "candidate_id": "1759acd993fbfbae577d",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -18,17 +18,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "pack/model.pack",
+      "path": "http/src/main/kotlin/org/openrs2/http/HttpModule.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/pack/model.pack",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-e9b2316a35c3b980a17f"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/http/src/main/kotlin/org/openrs2/http/HttpModule.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-1759acd993fbfbae577d"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "55b225bcb1e9ae6121a6",
+      "candidate_id": "eaa4872225f600adf0a4",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -36,17 +36,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "pack/npc.pack",
+      "path": "http/src/main/kotlin/org/openrs2/http/HttpResponseExtensions.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/pack/npc.pack",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-55b225bcb1e9ae6121a6"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/http/src/main/kotlin/org/openrs2/http/HttpResponseExtensions.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-eaa4872225f600adf0a4"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "ca81eb448619addf63ca",
+      "candidate_id": "43fbd3f59d8ea92f7ce7",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -54,17 +54,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "pack/obj.pack",
+      "path": "http/src/main/kotlin/org/openrs2/http/NetrcAuthenticator.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/pack/obj.pack",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-ca81eb448619addf63ca"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/http/src/main/kotlin/org/openrs2/http/NetrcAuthenticator.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-43fbd3f59d8ea92f7ce7"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "5fc3cc40b02d9ffaa3b9",
+      "candidate_id": "7e5642bb35669348cd7b",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -72,17 +72,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "pack/seq.pack",
+      "path": "http/src/main/kotlin/org/openrs2/http/NetrcReader.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/pack/seq.pack",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-5fc3cc40b02d9ffaa3b9"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/http/src/main/kotlin/org/openrs2/http/NetrcReader.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-7e5642bb35669348cd7b"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "62cedcb68273ed536aa9",
+      "candidate_id": "ed6cb3b22fc949d1b76c",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -90,17 +90,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "pack/spotanim.pack",
+      "path": "inject/src/main/kotlin/org/openrs2/inject/CloseableInjector.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/pack/spotanim.pack",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-62cedcb68273ed536aa9"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/inject/src/main/kotlin/org/openrs2/inject/CloseableInjector.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-ed6cb3b22fc949d1b76c"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "9077185d664ead91ab9f",
+      "candidate_id": "fdaea0d468677f0af94c",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -108,17 +108,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "pack/synth.pack",
+      "path": "jsobject/src/main/java/org/openrs2/jsobject/JSObject.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/pack/synth.pack",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-9077185d664ead91ab9f"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/jsobject/src/main/java/org/openrs2/jsobject/JSObject.java",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-fdaea0d468677f0af94c"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "8b8ab7b252a9ceafa535",
+      "candidate_id": "9dd3db178d36d069f24d",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -126,17 +126,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "pack/texture.pack",
+      "path": "json/src/main/kotlin/org/openrs2/json/Json.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/pack/texture.pack",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-8b8ab7b252a9ceafa535"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/json/src/main/kotlin/org/openrs2/json/Json.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-9dd3db178d36d069f24d"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "3aff7b02fc71fb695384",
+      "candidate_id": "4f44fa1085a332795c7f",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -144,17 +144,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "pack/varbit.pack",
+      "path": "json/src/main/kotlin/org/openrs2/json/JsonModule.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/pack/varbit.pack",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-3aff7b02fc71fb695384"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/json/src/main/kotlin/org/openrs2/json/JsonModule.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-4f44fa1085a332795c7f"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "1daeafab800f7bf77ee9",
+      "candidate_id": "653a21d63f17feb646c0",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -162,17 +162,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "pack/varp.pack",
+      "path": "json/src/main/kotlin/org/openrs2/json/JsonPrettyPrinter.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/pack/varp.pack",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-1daeafab800f7bf77ee9"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/json/src/main/kotlin/org/openrs2/json/JsonPrettyPrinter.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-653a21d63f17feb646c0"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "be4e03cb36d23929615c",
+      "candidate_id": "3b6bd8eefc48de4f0340",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -180,17 +180,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_alkharid/configs/alkharid.npc",
+      "path": "json/src/main/kotlin/org/openrs2/json/ObjectMapperProvider.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_alkharid/configs/alkharid.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-be4e03cb36d23929615c"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/json/src/main/kotlin/org/openrs2/json/ObjectMapperProvider.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-3b6bd8eefc48de4f0340"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "9e1e9e61d531e4db3e9e",
+      "candidate_id": "ba5e46119eebe2ff2ee8",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -198,17 +198,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_alkharid/configs/border_gate.loc",
+      "path": "net/src/main/kotlin/org/openrs2/net/BootstrapFactory.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_alkharid/configs/border_gate.loc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-9e1e9e61d531e4db3e9e"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/net/src/main/kotlin/org/openrs2/net/BootstrapFactory.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-ba5e46119eebe2ff2ee8"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "69f8d119687ff82a07ce",
+      "candidate_id": "2e7d89b4575d0a376ce5",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -216,17 +216,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_alkharid/configs/border_guard.npc",
+      "path": "net/src/main/kotlin/org/openrs2/net/FutureExtensions.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_alkharid/configs/border_guard.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-69f8d119687ff82a07ce"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/net/src/main/kotlin/org/openrs2/net/FutureExtensions.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-2e7d89b4575d0a376ce5"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "7a1b8d9390d404063c7c",
+      "candidate_id": "e4598fdcfedb3a66bc1e",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -234,17 +234,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_alkharid/configs/shantay_pass.loc",
+      "path": "net/src/main/kotlin/org/openrs2/net/NetworkModule.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_alkharid/configs/shantay_pass.loc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-7a1b8d9390d404063c7c"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/net/src/main/kotlin/org/openrs2/net/NetworkModule.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-e4598fdcfedb3a66bc1e"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "279e3dca1d1a01e54d29",
+      "candidate_id": "9f93524c76b068cccab6",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -252,17 +252,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_ardougne_east/configs/ardougne_east.npc",
+      "path": "net/src/main/kotlin/org/openrs2/net/Transport.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_ardougne_east/configs/ardougne_east.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-279e3dca1d1a01e54d29"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/net/src/main/kotlin/org/openrs2/net/Transport.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-9f93524c76b068cccab6"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "7a1a03062ff058d63df5",
+      "candidate_id": "93f7534de6b7bb2de13b",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -270,17 +270,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_ardougne_east/configs/doors.loc",
+      "path": "net/src/main/kotlin/org/openrs2/net/TransportProvider.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_ardougne_east/configs/doors.loc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-7a1a03062ff058d63df5"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/net/src/main/kotlin/org/openrs2/net/TransportProvider.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-93f7534de6b7bb2de13b"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "0dd16da056d9086904c9",
+      "candidate_id": "4c3109b82f6506746c9a",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -288,17 +288,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_ardougne_east/configs/legends_guild/legends_guild.npc",
+      "path": "pack200/src/main/java/org/openrs2/pack200/Pack200.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_ardougne_east/configs/legends_guild/legends_guild.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-0dd16da056d9086904c9"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/pack200/src/main/java/org/openrs2/pack200/Pack200.java",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-4c3109b82f6506746c9a"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "01ad004893f29b9e5584",
+      "candidate_id": "b160938969e12baaa91a",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -306,17 +306,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_ardougne_east/configs/port_khazard/port_khazard.npc",
+      "path": "patcher/src/main/kotlin/org/openrs2/patcher/Architecture.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_ardougne_east/configs/port_khazard/port_khazard.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-01ad004893f29b9e5584"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/Architecture.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-b160938969e12baaa91a"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "05f68c541777b55279a7",
+      "candidate_id": "c21001dd4cb026209977",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -324,17 +324,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_ardougne_east/configs/wilderness_lever.loc",
+      "path": "patcher/src/main/kotlin/org/openrs2/patcher/OperatingSystem.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_ardougne_east/configs/wilderness_lever.loc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-05f68c541777b55279a7"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/OperatingSystem.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-c21001dd4cb026209977"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "a9a4926351d36c9357b9",
+      "candidate_id": "7e41fb0d01ac06eb85bf",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -342,17 +342,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_ardougne_west/configs/carla.npc",
+      "path": "patcher/src/main/kotlin/org/openrs2/patcher/PatchCommand.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_ardougne_west/configs/carla.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-a9a4926351d36c9357b9"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/PatchCommand.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-7e41fb0d01ac06eb85bf"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "51ff1714f7a102580e9d",
+      "candidate_id": "bd2493bb3f9850f33bf0",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -360,17 +360,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_ardougne_west/configs/chadwell.npc",
+      "path": "patcher/src/main/kotlin/org/openrs2/patcher/Patcher.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_ardougne_west/configs/chadwell.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-51ff1714f7a102580e9d"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/Patcher.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-bd2493bb3f9850f33bf0"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "1726be8d9a7b15760739",
+      "candidate_id": "cea50f54aba60a1f39db",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -378,17 +378,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_ardougne_west/configs/child.npc",
+      "path": "patcher/src/main/kotlin/org/openrs2/patcher/PatcherModule.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_ardougne_west/configs/child.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-1726be8d9a7b15760739"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/PatcherModule.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-cea50f54aba60a1f39db"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "3643f75c3d7f5ad09106",
+      "candidate_id": "72e659c6813242fa6bc2",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -396,17 +396,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_ardougne_west/configs/civilian.npc",
+      "path": "patcher/src/main/kotlin/org/openrs2/patcher/PatcherQualifier.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_ardougne_west/configs/civilian.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-3643f75c3d7f5ad09106"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/PatcherQualifier.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-72e659c6813242fa6bc2"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "be745c970f1c4aa40fbe",
+      "candidate_id": "b9d9115c7e2677d9c456",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -414,17 +414,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_ardougne_west/configs/clerk.npc",
+      "path": "patcher/src/main/kotlin/org/openrs2/patcher/Resource.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_ardougne_west/configs/clerk.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-be745c970f1c4aa40fbe"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/Resource.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-b9d9115c7e2677d9c456"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "f307afad7210e13fe4e0",
+      "candidate_id": "6a1651b5f12e50bd0e62",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -432,17 +432,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_ardougne_west/configs/darkmage.npc",
+      "path": "patcher/src/main/kotlin/org/openrs2/patcher/transform/BufferSizeTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_ardougne_west/configs/darkmage.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-f307afad7210e13fe4e0"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/transform/BufferSizeTransformer.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-6a1651b5f12e50bd0e62"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "d0878517ad8827028a40",
+      "candidate_id": "243e62c0ca6d3bd4add7",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -450,17 +450,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_ardougne_west/configs/doors.loc",
+      "path": "patcher/src/main/kotlin/org/openrs2/patcher/transform/CachePathTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_ardougne_west/configs/doors.loc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-d0878517ad8827028a40"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/transform/CachePathTransformer.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-243e62c0ca6d3bd4add7"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "756ea9c81d65dec1dc39",
+      "candidate_id": "854816c4b4cf9d502e2e",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -468,17 +468,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_ardougne_west/configs/doubledoors.loc",
+      "path": "patcher/src/main/kotlin/org/openrs2/patcher/transform/DomainTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_ardougne_west/configs/doubledoors.loc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-756ea9c81d65dec1dc39"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/transform/DomainTransformer.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-854816c4b4cf9d502e2e"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "b0cd6247dbdd632f0b71",
+      "candidate_id": "11fbcca6e019e895d8e1",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -486,17 +486,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_ardougne_west/configs/fence.loc",
+      "path": "patcher/src/main/kotlin/org/openrs2/patcher/transform/HighDpiTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_ardougne_west/configs/fence.loc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-b0cd6247dbdd632f0b71"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/transform/HighDpiTransformer.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-11fbcca6e019e895d8e1"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "4667837c23d1aaee0427",
+      "candidate_id": "ad33499350f7e6608b93",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -504,17 +504,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_ardougne_west/configs/jethick.npc",
+      "path": "patcher/src/main/kotlin/org/openrs2/patcher/transform/HostCheckTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_ardougne_west/configs/jethick.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-4667837c23d1aaee0427"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/transform/HostCheckTransformer.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-ad33499350f7e6608b93"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "f56a82078a0c0de2ef52",
+      "candidate_id": "a3e0cb236e0ab58fb862",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -522,17 +522,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_ardougne_west/configs/kilron.npc",
+      "path": "patcher/src/main/kotlin/org/openrs2/patcher/transform/InvalidKeyTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_ardougne_west/configs/kilron.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-f56a82078a0c0de2ef52"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/transform/InvalidKeyTransformer.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-a3e0cb236e0ab58fb862"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "2f1631d9a780f36279d4",
+      "candidate_id": "adbcc23bb4b824276a94",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -540,17 +540,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_ardougne_west/configs/man.npc",
+      "path": "patcher/src/main/kotlin/org/openrs2/patcher/transform/LoadLibraryTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_ardougne_west/configs/man.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-2f1631d9a780f36279d4"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/transform/LoadLibraryTransformer.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-adbcc23bb4b824276a94"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "41f16719383b2afadf24",
+      "candidate_id": "ce814923fd3beb328a4e",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -558,17 +558,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_ardougne_west/configs/manhole.loc",
+      "path": "patcher/src/main/kotlin/org/openrs2/patcher/transform/MacResizeTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_ardougne_west/configs/manhole.loc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-41f16719383b2afadf24"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/transform/MacResizeTransformer.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-ce814923fd3beb328a4e"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "a43f64f1d9d99beb0bc2",
+      "candidate_id": "a67ff88525f368744dba",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -576,17 +576,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_ardougne_west/configs/mourner.npc",
+      "path": "patcher/src/main/kotlin/org/openrs2/patcher/transform/MemoryAllocationTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_ardougne_west/configs/mourner.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-a43f64f1d9d99beb0bc2"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/transform/MemoryAllocationTransformer.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-a67ff88525f368744dba"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "32b354be7756ab5010a6",
+      "candidate_id": "765bab3c19696a33adcc",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -594,17 +594,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_ardougne_west/configs/nurse_sarah.npc",
+      "path": "patcher/src/main/kotlin/org/openrs2/patcher/transform/NameTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_ardougne_west/configs/nurse_sarah.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-32b354be7756ab5010a6"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/transform/NameTransformer.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-765bab3c19696a33adcc"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "5c238f27efa5de58a76d",
+      "candidate_id": "8369516a72e66f91fb35",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -612,17 +612,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_ardougne_west/configs/omart.npc",
+      "path": "patcher/src/main/kotlin/org/openrs2/patcher/transform/PlatformDetectionTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_ardougne_west/configs/omart.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-5c238f27efa5de58a76d"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/transform/PlatformDetectionTransformer.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-8369516a72e66f91fb35"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "f739eef2e69db9dbdd71",
+      "candidate_id": "c90f18d9073b2b46def9",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -630,17 +630,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_ardougne_west/configs/priest.npc",
+      "path": "patcher/src/main/kotlin/org/openrs2/patcher/transform/PublicKeyTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_ardougne_west/configs/priest.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-f739eef2e69db9dbdd71"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/transform/PublicKeyTransformer.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-c90f18d9073b2b46def9"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "aa5100a83eb25bf1d056",
+      "candidate_id": "5d6829cd82e6df19374a",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -648,17 +648,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_ardougne_west/configs/recruiter.npc",
+      "path": "patcher/src/main/kotlin/org/openrs2/patcher/transform/ResourceTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_ardougne_west/configs/recruiter.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-aa5100a83eb25bf1d056"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/transform/ResourceTransformer.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-5d6829cd82e6df19374a"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "a0d609017bcb2bba3d57",
+      "candidate_id": "86d07d3b9b3f1198521a",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -666,17 +666,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_ardougne_west/configs/woman.npc",
+      "path": "patcher/src/main/kotlin/org/openrs2/patcher/transform/RightClickTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_ardougne_west/configs/woman.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-a0d609017bcb2bba3d57"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/transform/RightClickTransformer.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-86d07d3b9b3f1198521a"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "d5604830747c63ddcbb7",
+      "candidate_id": "0f8969e6a8acb5f133e2",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -684,17 +684,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_barbarian_outpost/configs/barbarian_outpost.loc",
+      "path": "patcher/src/main/kotlin/org/openrs2/patcher/transform/TypoTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_barbarian_outpost/configs/barbarian_outpost.loc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-d5604830747c63ddcbb7"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/transform/TypoTransformer.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-0f8969e6a8acb5f133e2"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "116caecabd1eb37c7f99",
+      "candidate_id": "3fde7aea7989fd256e0d",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -702,17 +702,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_barbarian_outpost/configs/barbarian_outpost.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/EmptyPacketCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_barbarian_outpost/configs/barbarian_outpost.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-116caecabd1eb37c7f99"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/EmptyPacketCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-3fde7aea7989fd256e0d"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "b7fc27479ec14d4fd055",
+      "candidate_id": "bc4f5aef5738d1719e93",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -720,17 +720,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_barbarian_village/configs/barbarian_village.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/FixedPacketCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_barbarian_village/configs/barbarian_village.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-b7fc27479ec14d4fd055"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/FixedPacketCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-bc4f5aef5738d1719e93"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "22254b0549195feeed04",
+      "candidate_id": "a648c3bb94413410a251",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -738,17 +738,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_brimhaven/configs/brimhaven.loc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/Packet.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_brimhaven/configs/brimhaven.loc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-22254b0549195feeed04"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/Packet.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-a648c3bb94413410a251"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "a6ecd68966fa2ef2bc2e",
+      "candidate_id": "664dd6924fc7b8a3c8ce",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -756,17 +756,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_brimhaven/configs/brimhaven.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/PacketCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_brimhaven/configs/brimhaven.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-a6ecd68966fa2ef2bc2e"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/PacketCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-664dd6924fc7b8a3c8ce"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "5b1e51d5c78a5c6baa09",
+      "candidate_id": "aaec88cfcc1ffb0d20df",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -774,17 +774,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_camelot/configs/camelot.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/Protocol.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_camelot/configs/camelot.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-5b1e51d5c78a5c6baa09"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/Protocol.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-aaec88cfcc1ffb0d20df"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "f3d018d8a67fb7c8ba66",
+      "candidate_id": "6e21454d34e61f57f976",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -792,17 +792,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_canifis/configs/canifis.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/ProtocolModule.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_canifis/configs/canifis.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-f3d018d8a67fb7c8ba66"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/ProtocolModule.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-6e21454d34e61f57f976"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "638d5bd3ac4ea5879791",
+      "candidate_id": "69ec4458218d0accd40b",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -810,17 +810,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_canifis/configs/canifis.obj",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/Rs2Decoder.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_canifis/configs/canifis.obj",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-638d5bd3ac4ea5879791"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/Rs2Decoder.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-69ec4458218d0accd40b"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "89a8b00a77d3ee57a7d8",
+      "candidate_id": "b652e6856afc75cb72f3",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -828,17 +828,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_catherby/configs/catherby.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/Rs2Encoder.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_catherby/configs/catherby.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-89a8b00a77d3ee57a7d8"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/Rs2Encoder.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-b652e6856afc75cb72f3"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "aa926dc045e3e2e0eafc",
+      "candidate_id": "ce0763464f3216ef16f2",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -846,17 +846,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_combat_training/configs/combat_training_camp.loc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/VariableBytePacketCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_combat_training/configs/combat_training_camp.loc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-aa926dc045e3e2e0eafc"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/VariableBytePacketCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-ce0763464f3216ef16f2"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "7e9b613f975bf1a6e7e0",
+      "candidate_id": "68768e21d71ba7d71cb4",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -864,17 +864,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_combat_training/configs/combat_training_camp.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/VariableShortPacketCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_combat_training/configs/combat_training_camp.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-7e9b613f975bf1a6e7e0"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/VariableShortPacketCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-68768e21d71ba7d71cb4"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "5a64c06ae2f3e34958a9",
+      "candidate_id": "86f9b05e31a74215183a",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -882,17 +882,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_desert/configs/bedabincamp.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/common/AntiAliasingMode.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_desert/configs/bedabincamp.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-5a64c06ae2f3e34958a9"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/common/AntiAliasingMode.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-86f9b05e31a74215183a"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "67b9d7c08c555d43940d",
+      "candidate_id": "5d7d0ef4ffada0b341f4",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -900,17 +900,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_desert/configs/desert.loc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/common/DisplayMode.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_desert/configs/desert.loc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-67b9d7c08c555d43940d"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/common/DisplayMode.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-5d7d0ef4ffada0b341f4"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "4576705d3a14598f84b6",
+      "candidate_id": "b4d0ef282d58637a666b",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -918,17 +918,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_desert/configs/desert.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/common/Uid.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_desert/configs/desert.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-4576705d3a14598f84b6"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/common/Uid.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-b4d0ef282d58637a666b"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "7ab3528e3ef527583c91",
+      "candidate_id": "ea5b92b48e82848af6cc",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -936,17 +936,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_desert/configs/shantaypass.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CannotCreateAtThisTimeCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_desert/configs/shantaypass.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-7ab3528e3ef527583c91"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CannotCreateAtThisTimeCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-ea5b92b48e82848af6cc"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "ca71ec6547fd48367dce",
+      "candidate_id": "65394892b6a5fdc188b5",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -954,17 +954,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_draynor/configs/draynor.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CountryInvalidCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_draynor/configs/draynor.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-ca71ec6547fd48367dce"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CountryInvalidCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-65394892b6a5fdc188b5"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "387cd600e863c43e4c3b",
+      "candidate_id": "d4fcc5e34d133d669cd8",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -972,17 +972,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_edgeville/configs/edgeville.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CreateClientOutOfDateCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_edgeville/configs/edgeville.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-387cd600e863c43e4c3b"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CreateClientOutOfDateCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-d4fcc5e34d133d669cd8"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "3ea6e47cac27383c5e55",
+      "candidate_id": "99e7d96b900880d69fc1",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -990,17 +990,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_entrana/configs/entrana.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CreateDownstream.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_entrana/configs/entrana.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-3ea6e47cac27383c5e55"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CreateDownstream.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-99e7d96b900880d69fc1"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "ab954ab39d65ea5d680c",
+      "candidate_id": "97dc15360f21287e77c5",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1008,17 +1008,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_falador/configs/dwarven_mine.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CreateIpLimitCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_falador/configs/dwarven_mine.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-ab954ab39d65ea5d680c"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CreateIpLimitCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-97dc15360f21287e77c5"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "be1a92dff759f48634d6",
+      "candidate_id": "5f7521e664ae9f088009",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1026,17 +1026,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_falador/configs/falador.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CreateOkCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_falador/configs/falador.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-be1a92dff759f48634d6"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CreateOkCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-5f7521e664ae9f088009"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "1f43a57a24ee3fb0a3d6",
+      "candidate_id": "3f242636a0ec6778b3fe",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1044,17 +1044,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_falador/configs/goblin_village/goblin_village.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CreateResponse.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_falador/configs/goblin_village/goblin_village.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-1f43a57a24ee3fb0a3d6"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CreateResponse.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-3f242636a0ec6778b3fe"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "2f1fc8337120dee78467",
+      "candidate_id": "3f062766dcb111de94ef",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1062,17 +1062,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_fishing_platform/configs/fishing_platform.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CreateServerFullCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_fishing_platform/configs/fishing_platform.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-2f1fc8337120dee78467"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CreateServerFullCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-3f062766dcb111de94ef"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "e7606f372c41beceaab0",
+      "candidate_id": "f22e3853bf92363597a8",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1080,17 +1080,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_gnome/configs/brimstail_cave.loc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CreateServerOfflineCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_gnome/configs/brimstail_cave.loc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-e7606f372c41beceaab0"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CreateServerOfflineCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-f22e3853bf92363597a8"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "180f6ffdbe4167f2a589",
+      "candidate_id": "2956147fe1967cc83eb6",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1098,17 +1098,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_gnome/configs/child.obj",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/DateOfBirthFutureCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_gnome/configs/child.obj",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-180f6ffdbe4167f2a589"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/DateOfBirthFutureCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-2956147fe1967cc83eb6"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "9a5561296842dde63e80",
+      "candidate_id": "c5dc76df92f0fe604468",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1116,17 +1116,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_gnome/configs/gnome.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/DateOfBirthInvalidCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_gnome/configs/gnome.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-9a5561296842dde63e80"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/DateOfBirthInvalidCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-c5dc76df92f0fe604468"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "c9c35691e59dfb54e4ab",
+      "candidate_id": "1afb806f507c8e14ab8a",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1134,17 +1134,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_gnome/configs/gnome_gate.loc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/DateOfBirthLastYearCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_gnome/configs/gnome_gate.loc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-c9c35691e59dfb54e4ab"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/DateOfBirthLastYearCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-1afb806f507c8e14ab8a"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "a76ceb3774d3ed370485",
+      "candidate_id": "1bf8e1a700bb646afc44",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1152,17 +1152,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_gnome/configs/rometti.obj",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/DateOfBirthThisYearCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_gnome/configs/rometti.obj",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-a76ceb3774d3ed370485"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/DateOfBirthThisYearCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-1bf8e1a700bb646afc44"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "c7a80a751abbbfc024d7",
+      "candidate_id": "756cb6d0d007cd476ee5",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1170,17 +1170,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_gnome/configs/spirit_tree.loc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/EmailInvalid1Codec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_gnome/configs/spirit_tree.loc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-c7a80a751abbbfc024d7"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/EmailInvalid1Codec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-756cb6d0d007cd476ee5"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "b0a4aa49e95dd265c33f",
+      "candidate_id": "0ece66859a8bd0aa568b",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1188,17 +1188,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_kalphite/configs/kalphite.loc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/EmailInvalid2Codec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_kalphite/configs/kalphite.loc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-b0a4aa49e95dd265c33f"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/EmailInvalid2Codec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-0ece66859a8bd0aa568b"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "cd4c17fd2869d85ffec6",
+      "candidate_id": "fb2123e5f889f8205bc1",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1206,17 +1206,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_kalphite/configs/kalphite.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/EmailInvalidCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_kalphite/configs/kalphite.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-cd4c17fd2869d85ffec6"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/EmailInvalidCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-fb2123e5f889f8205bc1"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "9d6ad3ff940fb1b78252",
+      "candidate_id": "06315f88d005384f01eb",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1224,17 +1224,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_kalphite/configs/kalphite.seq",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/NameInvalidCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_kalphite/configs/kalphite.seq",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-9d6ad3ff940fb1b78252"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/NameInvalidCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-06315f88d005384f01eb"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "5f811290ae8e6a9ff4b8",
+      "candidate_id": "0bdb55bf62cc08f1c212",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1242,17 +1242,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_karamja/configs/karamja.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/NameSuggestionsCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_karamja/configs/karamja.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-5f811290ae8e6a9ff4b8"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/NameSuggestionsCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-0bdb55bf62cc08f1c212"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "e70fe1c3be31cc4a0294",
+      "candidate_id": "4e1a5f49883c2fda3574",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1260,17 +1260,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_karamja/configs/plantation.loc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/NameUnavailableCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_karamja/configs/plantation.loc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-e70fe1c3be31cc4a0294"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/NameUnavailableCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-4e1a5f49883c2fda3574"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "c21e07ca8194e8e70528",
+      "candidate_id": "914dbc3765ad629236b8",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1278,17 +1278,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_lostcity/configs/lostcity.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/PasswordGuessable1Codec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_lostcity/configs/lostcity.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-c21e07ca8194e8e70528"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/PasswordGuessable1Codec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-914dbc3765ad629236b8"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "0dfcba6b4c9bcf1d3757",
+      "candidate_id": "5eebf39c9ed3ea887281",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1296,17 +1296,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_lumbridge/configs/lumbridge.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/PasswordGuessableCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_lumbridge/configs/lumbridge.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-0dfcba6b4c9bcf1d3757"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/PasswordGuessableCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-5eebf39c9ed3ea887281"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "42f3e2ee73eb72138c4b",
+      "candidate_id": "28b398bcc65cdb1f9f4a",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1314,17 +1314,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_mage_arena/configs/mage_arena.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/PasswordInvalidCharsCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_mage_arena/configs/mage_arena.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-42f3e2ee73eb72138c4b"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/PasswordInvalidCharsCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-28b398bcc65cdb1f9f4a"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "c9d213e2a4eda34462c9",
+      "candidate_id": "88a96b5e81fe8b92d32b",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1332,17 +1332,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_mage_arena/configs/mage_arena.obj",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/PasswordInvalidLengthCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_mage_arena/configs/mage_arena.obj",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-c9d213e2a4eda34462c9"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/PasswordInvalidLengthCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-88a96b5e81fe8b92d32b"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "0f7e8cadc000496d732f",
+      "candidate_id": "3c398cd1876cef30e390",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1350,17 +1350,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_mortmyre/configs/mortmyre.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/PasswordSimilarToName1Codec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_mortmyre/configs/mortmyre.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-0f7e8cadc000496d732f"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/PasswordSimilarToName1Codec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-3c398cd1876cef30e390"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "3c22ea15650b30d68deb",
+      "candidate_id": "0fe3f92c39d1494d695d",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1368,17 +1368,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_paterdomus/configs/paterdomus.loc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/PasswordSimilarToName2Codec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_paterdomus/configs/paterdomus.loc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-3c22ea15650b30d68deb"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/PasswordSimilarToName2Codec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-0fe3f92c39d1494d695d"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "76793a64360ce566eee3",
+      "candidate_id": "89827a06d4dd9ab03188",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1386,17 +1386,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_port_sarim/configs/port_sarim.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/PasswordSimilarToNameCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_port_sarim/configs/port_sarim.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-76793a64360ce566eee3"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/PasswordSimilarToNameCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-89827a06d4dd9ab03188"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "d8144af5675c27a1c1f6",
+      "candidate_id": "e2b285e163b7c2fdc36e",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1404,17 +1404,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_rimmington/configs/rimmington.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/jaggrab/upstream/JaggrabRequest.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_rimmington/configs/rimmington.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-d8144af5675c27a1c1f6"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/jaggrab/upstream/JaggrabRequest.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-e2b285e163b7c2fdc36e"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "00697c1472c531cba01e",
+      "candidate_id": "45efa3c026abdeb7bfd9",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1422,17 +1422,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_seers/configs/bees.loc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/jaggrab/upstream/JaggrabRequestDecoder.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_seers/configs/bees.loc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-00697c1472c531cba01e"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/jaggrab/upstream/JaggrabRequestDecoder.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-45efa3c026abdeb7bfd9"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "3052c94e5e0c70605e7a",
+      "candidate_id": "6b3565f280b349d69ac0",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1440,17 +1440,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_seers/configs/bees.obj",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/jaggrab/upstream/JaggrabRequestEncoder.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_seers/configs/bees.obj",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-3052c94e5e0c70605e7a"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/jaggrab/upstream/JaggrabRequestEncoder.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-6b3565f280b349d69ac0"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "f5c01f115da81f29b662",
+      "candidate_id": "10dc902cf552399caede",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1458,17 +1458,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_seers/configs/coal_truck.loc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5ClientOutOfDateCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_seers/configs/coal_truck.loc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-f5c01f115da81f29b662"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5ClientOutOfDateCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-10dc902cf552399caede"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "cfb8885d1324dc09454b",
+      "candidate_id": "6c61ea8e97cf7a4421ad",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1476,17 +1476,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_seers/configs/hemenster/hemenster.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5IpLimitCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_seers/configs/hemenster/hemenster.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-cfb8885d1324dc09454b"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5IpLimitCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-6c61ea8e97cf7a4421ad"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "ae85ddfefab0523f0a2a",
+      "candidate_id": "bdc7455e85ca19ae49ad",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1494,17 +1494,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_seers/configs/mcgrubors_wood.loc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5LoginResponse.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_seers/configs/mcgrubors_wood.loc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-ae85ddfefab0523f0a2a"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5LoginResponse.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-bdc7455e85ca19ae49ad"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "56e5b65fadafe6aaa4ea",
+      "candidate_id": "40e2f907de17ef3cd105",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1512,17 +1512,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_seers/configs/seers.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5OkCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_seers/configs/seers.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-56e5b65fadafe6aaa4ea"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5OkCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-40e2f907de17ef3cd105"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "8130b9f5ee921ba0a20f",
+      "candidate_id": "6b9ac39de1c9b3f3205e",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1530,17 +1530,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_seers/configs/stankers.obj",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5RemoteDownstream.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_seers/configs/stankers.obj",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-8130b9f5ee921ba0a20f"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5RemoteDownstream.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-6b9ac39de1c9b3f3205e"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "eee8a567b86edbd8d92e",
+      "candidate_id": "c7147ded66a478e46db0",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1548,17 +1548,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_shilo/configs/shilo.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5Response.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_shilo/configs/shilo.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-eee8a567b86edbd8d92e"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5Response.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-c7147ded66a478e46db0"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "88dd6288d71a0f1e0324",
+      "candidate_id": "77bd33eed3f89590fac0",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1566,17 +1566,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_shilo/configs/shilo.obj",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5ResponseDecoder.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_shilo/configs/shilo.obj",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-88dd6288d71a0f1e0324"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5ResponseDecoder.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-77bd33eed3f89590fac0"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "2a4b380f53b4ea4b40fb",
+      "candidate_id": "aa82ecd8edb52a8b74dd",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1584,17 +1584,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_taverly/configs/taverly.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5ResponseEncoder.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_taverly/configs/taverly.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-2a4b380f53b4ea4b40fb"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5ResponseEncoder.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-aa82ecd8edb52a8b74dd"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "440f3f7d96b445ff1167",
+      "candidate_id": "878c8ba9a0fa4ef09fea",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1602,17 +1602,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_taverly/dungeon/configs/taverly_dungeon.loc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5ServerFullCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_taverly/dungeon/configs/taverly_dungeon.loc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-440f3f7d96b445ff1167"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5ServerFullCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-878c8ba9a0fa4ef09fea"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "bd6d348185a31b23486f",
+      "candidate_id": "b27cdf4cc4e688ab0689",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1620,17 +1620,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_taverly/dungeon/configs/taverly_dungeon.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/XorDecoder.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_taverly/dungeon/configs/taverly_dungeon.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-bd6d348185a31b23486f"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/XorDecoder.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-b27cdf4cc4e688ab0689"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "a5a9bfce18a3d642d6c3",
+      "candidate_id": "2f23a37b32823ce4a3d8",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1638,17 +1638,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_varrock/configs/apothecary.obj",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/XorEncoder.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_varrock/configs/apothecary.obj",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-a5a9bfce18a3d642d6c3"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/XorEncoder.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-2f23a37b32823ce4a3d8"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "b62438c95b8b72c36ab1",
+      "candidate_id": "2425105de132d0fb777b",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1656,17 +1656,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_varrock/configs/champions_guild.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/XorExtensions.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_varrock/configs/champions_guild.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-b62438c95b8b72c36ab1"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/XorExtensions.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-2425105de132d0fb777b"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "d7d5d5b8c922e6016784",
+      "candidate_id": "fa828bde0b4172e26512",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1674,17 +1674,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_varrock/configs/varrock.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/js5/upstream/Js5Request.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/8fd627a8ad615f8742e3aa82ae8a065be27d5ee8/scripts/areas/area_varrock/configs/varrock.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "8fd627a8ad615f8742e3aa82ae8a065be27d5ee8",
-      "status": "blocked_rights_review",
-      "work_id": "377-d7d5d5b8c922e6016784"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/js5/upstream/Js5Request.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-fa828bde0b4172e26512"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "f1b50a4dc56a57c56ad1",
+      "candidate_id": "20119091763a6f9f5743",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1692,17 +1692,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_white_wolf_mountain/configs/white_wolf_mountain.loc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/js5/upstream/Js5RequestDecoder.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/566282ba2d8d072cd8244e9126e9766fedeadbf7/scripts/areas/area_white_wolf_mountain/configs/white_wolf_mountain.loc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "566282ba2d8d072cd8244e9126e9766fedeadbf7",
-      "status": "blocked_rights_review",
-      "work_id": "377-f1b50a4dc56a57c56ad1"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/js5/upstream/Js5RequestDecoder.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-20119091763a6f9f5743"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "02855b4fb096be622536",
+      "candidate_id": "8b06558a3f285b4fd3c6",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1710,17 +1710,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_white_wolf_mountain/configs/white_wolf_mountain.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/js5/upstream/Js5RequestEncoder.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/566282ba2d8d072cd8244e9126e9766fedeadbf7/scripts/areas/area_white_wolf_mountain/configs/white_wolf_mountain.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "566282ba2d8d072cd8244e9126e9766fedeadbf7",
-      "status": "blocked_rights_review",
-      "work_id": "377-02855b4fb096be622536"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/js5/upstream/Js5RequestEncoder.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-8b06558a3f285b4fd3c6"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "8a9e421310f19de050c5",
+      "candidate_id": "b31118dae7193ea6f2a4",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1728,17 +1728,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_wilderness/configs/bandit_camp.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/login/downstream/BadSessionIdCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/566282ba2d8d072cd8244e9126e9766fedeadbf7/scripts/areas/area_wilderness/configs/bandit_camp.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "566282ba2d8d072cd8244e9126e9766fedeadbf7",
-      "status": "blocked_rights_review",
-      "work_id": "377-8a9e421310f19de050c5"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/login/downstream/BadSessionIdCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-b31118dae7193ea6f2a4"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "88c06048a45d508ffbc2",
+      "candidate_id": "b36c9f2057b34f257164",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1746,17 +1746,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_wilderness/configs/king_dragon.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/login/downstream/BannedCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/de75d2b8eef71eec9f839ebb0998317b3a1c2ef5/scripts/areas/area_wilderness/configs/king_dragon.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "de75d2b8eef71eec9f839ebb0998317b3a1c2ef5",
-      "status": "blocked_rights_review",
-      "work_id": "377-88c06048a45d508ffbc2"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/login/downstream/BannedCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-b36c9f2057b34f257164"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "58879bd43cdb4e33340b",
+      "candidate_id": "fb832243f12140d59f35",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1764,17 +1764,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_wizard_tower/configs/wizard_tower.npc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/login/downstream/ClientMembersOnlyCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/de75d2b8eef71eec9f839ebb0998317b3a1c2ef5/scripts/areas/area_wizard_tower/configs/wizard_tower.npc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "de75d2b8eef71eec9f839ebb0998317b3a1c2ef5",
-      "status": "blocked_rights_review",
-      "work_id": "377-58879bd43cdb4e33340b"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/login/downstream/ClientMembersOnlyCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-fb832243f12140d59f35"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "6292292507f303acdabf",
+      "candidate_id": "fb414caa91466dfafad8",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1782,17 +1782,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_yanille/configs/agility_dungeon.loc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/login/downstream/ClientOutOfDateCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/de75d2b8eef71eec9f839ebb0998317b3a1c2ef5/scripts/areas/area_yanille/configs/agility_dungeon.loc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "de75d2b8eef71eec9f839ebb0998317b3a1c2ef5",
-      "status": "blocked_rights_review",
-      "work_id": "377-6292292507f303acdabf"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/login/downstream/ClientOutOfDateCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-fb414caa91466dfafad8"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "17a4887799d470ed4a5d",
+      "candidate_id": "695a99f3b48d5c66e375",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1800,13 +1800,13 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "scripts/areas/area_yanille/configs/magic_guild/magic_guild.loc",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/login/downstream/DisallowedByScriptCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/LostCityRS/Content/blob/de75d2b8eef71eec9f839ebb0998317b3a1c2ef5/scripts/areas/area_yanille/configs/magic_guild/magic_guild.loc",
-      "source": "LostCityRS/Content",
-      "source_commit_sha": "de75d2b8eef71eec9f839ebb0998317b3a1c2ef5",
-      "status": "blocked_rights_review",
-      "work_id": "377-17a4887799d470ed4a5d"
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/login/downstream/DisallowedByScriptCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
+      "status": "awaiting_agent_review",
+      "work_id": "377-695a99f3b48d5c66e375"
     }
   ]
 }
