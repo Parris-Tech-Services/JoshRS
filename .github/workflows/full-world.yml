@@ -38,6 +38,7 @@ jobs:
           name: full-world-client-screenshots
           path: full-world-*.png
           if-no-files-found: ignore
+          retention-days: 1
       - name: Backup, isolated restore and original-world restart
         run: |
           docker compose -f deploy/server/compose.yaml exec -T world sh -c 'printf "restore-check-274\n" > /data/restore-probe.txt'
