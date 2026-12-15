@@ -1,16 +1,16 @@
 {
-  "candidate_pool": 4354,
-  "deduplicated_reference_versions": 909,
-  "next_rotation_offset": 1454,
+  "candidate_pool": 4817,
+  "deduplicated_reference_versions": 1389,
+  "next_rotation_offset": 1554,
   "note": "Work orders only. Agents must implement and test; zero third-party assets copied.",
-  "raw_reference_versions": 5263,
-  "rotation_offset": 1354,
+  "raw_reference_versions": 6206,
+  "rotation_offset": 1454,
   "schema": 1,
   "target": "JoshRS local 377-wip",
   "tasks": [
     {
       "automatically_installed": false,
-      "candidate_id": "1759acd993fbfbae577d",
+      "candidate_id": "245f11db18665bbffbf0",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -18,17 +18,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "http/src/main/kotlin/org/openrs2/http/HttpModule.kt",
+      "path": "decompiler/src/main/kotlin/org/openrs2/decompiler/DecompileCommand.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/http/src/main/kotlin/org/openrs2/http/HttpModule.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/decompiler/src/main/kotlin/org/openrs2/decompiler/DecompileCommand.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-1759acd993fbfbae577d"
+      "work_id": "377-245f11db18665bbffbf0"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "eaa4872225f600adf0a4",
+      "candidate_id": "154801b803240cb245a4",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -36,17 +36,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "http/src/main/kotlin/org/openrs2/http/HttpResponseExtensions.kt",
+      "path": "decompiler/src/main/kotlin/org/openrs2/decompiler/Decompiler.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/http/src/main/kotlin/org/openrs2/http/HttpResponseExtensions.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/decompiler/src/main/kotlin/org/openrs2/decompiler/Decompiler.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-eaa4872225f600adf0a4"
+      "work_id": "377-154801b803240cb245a4"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "43fbd3f59d8ea92f7ce7",
+      "candidate_id": "668030adfba34bde0ba2",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -54,17 +54,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "http/src/main/kotlin/org/openrs2/http/NetrcAuthenticator.kt",
+      "path": "decompiler/src/main/kotlin/org/openrs2/decompiler/DecompilerIo.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/http/src/main/kotlin/org/openrs2/http/NetrcAuthenticator.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/decompiler/src/main/kotlin/org/openrs2/decompiler/DecompilerIo.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-43fbd3f59d8ea92f7ce7"
+      "work_id": "377-668030adfba34bde0ba2"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "7e5642bb35669348cd7b",
+      "candidate_id": "6e2dc94e32fa3471615a",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -72,17 +72,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "http/src/main/kotlin/org/openrs2/http/NetrcReader.kt",
+      "path": "decompiler/src/main/kotlin/org/openrs2/decompiler/Library.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/http/src/main/kotlin/org/openrs2/http/NetrcReader.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/decompiler/src/main/kotlin/org/openrs2/decompiler/Library.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-7e5642bb35669348cd7b"
+      "work_id": "377-6e2dc94e32fa3471615a"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "ed6cb3b22fc949d1b76c",
+      "candidate_id": "b98f5c5de080d124ec9a",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -90,17 +90,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "inject/src/main/kotlin/org/openrs2/inject/CloseableInjector.kt",
+      "path": "decompiler/src/main/kotlin/org/openrs2/decompiler/Slf4jFernflowerLogger.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/inject/src/main/kotlin/org/openrs2/inject/CloseableInjector.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/decompiler/src/main/kotlin/org/openrs2/decompiler/Slf4jFernflowerLogger.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-ed6cb3b22fc949d1b76c"
+      "work_id": "377-b98f5c5de080d124ec9a"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "fdaea0d468677f0af94c",
+      "candidate_id": "cc119b08a62b47a86d55",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -108,17 +108,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "jsobject/src/main/java/org/openrs2/jsobject/JSObject.java",
+      "path": "deob-annotations/src/main/java/org/openrs2/deob/annotation/OriginalArg.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/jsobject/src/main/java/org/openrs2/jsobject/JSObject.java",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-annotations/src/main/java/org/openrs2/deob/annotation/OriginalArg.java",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-fdaea0d468677f0af94c"
+      "work_id": "377-cc119b08a62b47a86d55"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "9dd3db178d36d069f24d",
+      "candidate_id": "d0e7f818211c0511c841",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -126,17 +126,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "json/src/main/kotlin/org/openrs2/json/Json.kt",
+      "path": "deob-annotations/src/main/java/org/openrs2/deob/annotation/OriginalClass.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/json/src/main/kotlin/org/openrs2/json/Json.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-annotations/src/main/java/org/openrs2/deob/annotation/OriginalClass.java",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-9dd3db178d36d069f24d"
+      "work_id": "377-d0e7f818211c0511c841"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "4f44fa1085a332795c7f",
+      "candidate_id": "f6cccea12b2bdb7a462c",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -144,17 +144,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "json/src/main/kotlin/org/openrs2/json/JsonModule.kt",
+      "path": "deob-annotations/src/main/java/org/openrs2/deob/annotation/OriginalMember.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/json/src/main/kotlin/org/openrs2/json/JsonModule.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-annotations/src/main/java/org/openrs2/deob/annotation/OriginalMember.java",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-4f44fa1085a332795c7f"
+      "work_id": "377-f6cccea12b2bdb7a462c"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "653a21d63f17feb646c0",
+      "candidate_id": "ed782d61001884edb7eb",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -162,17 +162,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "json/src/main/kotlin/org/openrs2/json/JsonPrettyPrinter.kt",
+      "path": "deob-annotations/src/main/java/org/openrs2/deob/annotation/Pc.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/json/src/main/kotlin/org/openrs2/json/JsonPrettyPrinter.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-annotations/src/main/java/org/openrs2/deob/annotation/Pc.java",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-653a21d63f17feb646c0"
+      "work_id": "377-ed782d61001884edb7eb"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "3b6bd8eefc48de4f0340",
+      "candidate_id": "a169e90bb24849d2188a",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -180,17 +180,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "json/src/main/kotlin/org/openrs2/json/ObjectMapperProvider.kt",
+      "path": "deob-ast/src/main/kotlin/org/openrs2/deob/ast/AstDeobfuscator.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/json/src/main/kotlin/org/openrs2/json/ObjectMapperProvider.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-ast/src/main/kotlin/org/openrs2/deob/ast/AstDeobfuscator.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-3b6bd8eefc48de4f0340"
+      "work_id": "377-a169e90bb24849d2188a"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "ba5e46119eebe2ff2ee8",
+      "candidate_id": "685d9a2abf625e997c46",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -198,17 +198,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "net/src/main/kotlin/org/openrs2/net/BootstrapFactory.kt",
+      "path": "deob-ast/src/main/kotlin/org/openrs2/deob/ast/AstDeobfuscatorModule.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/net/src/main/kotlin/org/openrs2/net/BootstrapFactory.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-ast/src/main/kotlin/org/openrs2/deob/ast/AstDeobfuscatorModule.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-ba5e46119eebe2ff2ee8"
+      "work_id": "377-685d9a2abf625e997c46"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "2e7d89b4575d0a376ce5",
+      "candidate_id": "526f7c43e5b08fff9010",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -216,17 +216,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "net/src/main/kotlin/org/openrs2/net/FutureExtensions.kt",
+      "path": "deob-ast/src/main/kotlin/org/openrs2/deob/ast/DeobfuscateAstCommand.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/net/src/main/kotlin/org/openrs2/net/FutureExtensions.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-ast/src/main/kotlin/org/openrs2/deob/ast/DeobfuscateAstCommand.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-2e7d89b4575d0a376ce5"
+      "work_id": "377-526f7c43e5b08fff9010"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "e4598fdcfedb3a66bc1e",
+      "candidate_id": "577460cb857a7877adf3",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -234,17 +234,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "net/src/main/kotlin/org/openrs2/net/NetworkModule.kt",
+      "path": "deob-ast/src/main/kotlin/org/openrs2/deob/ast/Library.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/net/src/main/kotlin/org/openrs2/net/NetworkModule.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-ast/src/main/kotlin/org/openrs2/deob/ast/Library.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-e4598fdcfedb3a66bc1e"
+      "work_id": "377-577460cb857a7877adf3"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "9f93524c76b068cccab6",
+      "candidate_id": "0e7f5355a877cefb5c56",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -252,17 +252,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "net/src/main/kotlin/org/openrs2/net/Transport.kt",
+      "path": "deob-ast/src/main/kotlin/org/openrs2/deob/ast/LibraryGroup.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/net/src/main/kotlin/org/openrs2/net/Transport.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-ast/src/main/kotlin/org/openrs2/deob/ast/LibraryGroup.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-9f93524c76b068cccab6"
+      "work_id": "377-0e7f5355a877cefb5c56"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "93f7534de6b7bb2de13b",
+      "candidate_id": "67eb7ffa407bf11087fb",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -270,17 +270,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "net/src/main/kotlin/org/openrs2/net/TransportProvider.kt",
+      "path": "deob-ast/src/main/kotlin/org/openrs2/deob/ast/gl/GlRegistry.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/net/src/main/kotlin/org/openrs2/net/TransportProvider.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-ast/src/main/kotlin/org/openrs2/deob/ast/gl/GlRegistry.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-93f7534de6b7bb2de13b"
+      "work_id": "377-67eb7ffa407bf11087fb"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "4c3109b82f6506746c9a",
+      "candidate_id": "be6aa25c45512f4ea9cf",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -288,17 +288,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "pack200/src/main/java/org/openrs2/pack200/Pack200.java",
+      "path": "deob-ast/src/main/kotlin/org/openrs2/deob/ast/gl/GlRegistryProvider.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/pack200/src/main/java/org/openrs2/pack200/Pack200.java",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-ast/src/main/kotlin/org/openrs2/deob/ast/gl/GlRegistryProvider.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-4c3109b82f6506746c9a"
+      "work_id": "377-be6aa25c45512f4ea9cf"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "b160938969e12baaa91a",
+      "candidate_id": "b0760c7cd8bc58040e1b",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -306,17 +306,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "patcher/src/main/kotlin/org/openrs2/patcher/Architecture.kt",
+      "path": "deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/AddSubTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/Architecture.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/AddSubTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-b160938969e12baaa91a"
+      "work_id": "377-b0760c7cd8bc58040e1b"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "c21001dd4cb026209977",
+      "candidate_id": "1fd2a67cb1845ae80560",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -324,17 +324,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "patcher/src/main/kotlin/org/openrs2/patcher/OperatingSystem.kt",
+      "path": "deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/BinaryExprOrderTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/OperatingSystem.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/BinaryExprOrderTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-c21001dd4cb026209977"
+      "work_id": "377-1fd2a67cb1845ae80560"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "7e41fb0d01ac06eb85bf",
+      "candidate_id": "dace010c8916db9cc8aa",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -342,17 +342,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "patcher/src/main/kotlin/org/openrs2/patcher/PatchCommand.kt",
+      "path": "deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/BitMaskTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/PatchCommand.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/BitMaskTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-7e41fb0d01ac06eb85bf"
+      "work_id": "377-dace010c8916db9cc8aa"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "bd2493bb3f9850f33bf0",
+      "candidate_id": "7bced8f4b34fd56f8007",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -360,17 +360,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "patcher/src/main/kotlin/org/openrs2/patcher/Patcher.kt",
+      "path": "deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/CharLiteralTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/Patcher.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/CharLiteralTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-bd2493bb3f9850f33bf0"
+      "work_id": "377-7bced8f4b34fd56f8007"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "cea50f54aba60a1f39db",
+      "candidate_id": "9157fbedc8862edb2e85",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -378,17 +378,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "patcher/src/main/kotlin/org/openrs2/patcher/PatcherModule.kt",
+      "path": "deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/ComplementTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/PatcherModule.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/ComplementTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-cea50f54aba60a1f39db"
+      "work_id": "377-9157fbedc8862edb2e85"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "72e659c6813242fa6bc2",
+      "candidate_id": "01cafabdb64379d2d710",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -396,17 +396,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "patcher/src/main/kotlin/org/openrs2/patcher/PatcherQualifier.kt",
+      "path": "deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/EncloseTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/PatcherQualifier.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/EncloseTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-72e659c6813242fa6bc2"
+      "work_id": "377-01cafabdb64379d2d710"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "b9d9115c7e2677d9c456",
+      "candidate_id": "cf734156ff424e1799e5",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -414,17 +414,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "patcher/src/main/kotlin/org/openrs2/patcher/Resource.kt",
+      "path": "deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/ForLoopConditionTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/Resource.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/ForLoopConditionTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-b9d9115c7e2677d9c456"
+      "work_id": "377-cf734156ff424e1799e5"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "6a1651b5f12e50bd0e62",
+      "candidate_id": "20046dbb468ca5db0682",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -432,17 +432,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "patcher/src/main/kotlin/org/openrs2/patcher/transform/BufferSizeTransformer.kt",
+      "path": "deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/GlTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/transform/BufferSizeTransformer.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/GlTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-6a1651b5f12e50bd0e62"
+      "work_id": "377-20046dbb468ca5db0682"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "243e62c0ca6d3bd4add7",
+      "candidate_id": "f591831480c8de144b4a",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -450,17 +450,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "patcher/src/main/kotlin/org/openrs2/patcher/transform/CachePathTransformer.kt",
+      "path": "deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/HexLiteralTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/transform/CachePathTransformer.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/HexLiteralTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-243e62c0ca6d3bd4add7"
+      "work_id": "377-f591831480c8de144b4a"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "854816c4b4cf9d502e2e",
+      "candidate_id": "0e69acc8f3bf9d649726",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -468,17 +468,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "patcher/src/main/kotlin/org/openrs2/patcher/transform/DomainTransformer.kt",
+      "path": "deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/IdentityTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/transform/DomainTransformer.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/IdentityTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-854816c4b4cf9d502e2e"
+      "work_id": "377-0e69acc8f3bf9d649726"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "11fbcca6e019e895d8e1",
+      "candidate_id": "0cef9d3997754d4aa5e9",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -486,17 +486,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "patcher/src/main/kotlin/org/openrs2/patcher/transform/HighDpiTransformer.kt",
+      "path": "deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/IfElseTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/transform/HighDpiTransformer.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/IfElseTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-11fbcca6e019e895d8e1"
+      "work_id": "377-0cef9d3997754d4aa5e9"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "ad33499350f7e6608b93",
+      "candidate_id": "bc33645b21c17d79ea5b",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -504,17 +504,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "patcher/src/main/kotlin/org/openrs2/patcher/transform/HostCheckTransformer.kt",
+      "path": "deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/IncrementTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/transform/HostCheckTransformer.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/IncrementTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-ad33499350f7e6608b93"
+      "work_id": "377-bc33645b21c17d79ea5b"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "a3e0cb236e0ab58fb862",
+      "candidate_id": "28afe890a4cbaac87106",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -522,17 +522,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "patcher/src/main/kotlin/org/openrs2/patcher/transform/InvalidKeyTransformer.kt",
+      "path": "deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/NegativeLiteralTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/transform/InvalidKeyTransformer.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/NegativeLiteralTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-a3e0cb236e0ab58fb862"
+      "work_id": "377-28afe890a4cbaac87106"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "adbcc23bb4b824276a94",
+      "candidate_id": "a17d3e3917098a89f1b4",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -540,17 +540,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "patcher/src/main/kotlin/org/openrs2/patcher/transform/LoadLibraryTransformer.kt",
+      "path": "deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/NewInstanceTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/transform/LoadLibraryTransformer.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/NewInstanceTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-adbcc23bb4b824276a94"
+      "work_id": "377-a17d3e3917098a89f1b4"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "ce814923fd3beb328a4e",
+      "candidate_id": "b0bfd5b84efa81bbaadd",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -558,17 +558,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "patcher/src/main/kotlin/org/openrs2/patcher/transform/MacResizeTransformer.kt",
+      "path": "deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/NotTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/transform/MacResizeTransformer.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/NotTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-ce814923fd3beb328a4e"
+      "work_id": "377-b0bfd5b84efa81bbaadd"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "a67ff88525f368744dba",
+      "candidate_id": "ccf7c56c1f14ad88afdd",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -576,17 +576,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "patcher/src/main/kotlin/org/openrs2/patcher/transform/MemoryAllocationTransformer.kt",
+      "path": "deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/RedundantCastTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/transform/MemoryAllocationTransformer.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/RedundantCastTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-a67ff88525f368744dba"
+      "work_id": "377-ccf7c56c1f14ad88afdd"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "765bab3c19696a33adcc",
+      "candidate_id": "fc354974a3122d68c164",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -594,17 +594,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "patcher/src/main/kotlin/org/openrs2/patcher/transform/NameTransformer.kt",
+      "path": "deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/TernaryTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/transform/NameTransformer.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/TernaryTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-765bab3c19696a33adcc"
+      "work_id": "377-fc354974a3122d68c164"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "8369516a72e66f91fb35",
+      "candidate_id": "028ea27a0df450c33df7",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -612,17 +612,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "patcher/src/main/kotlin/org/openrs2/patcher/transform/PlatformDetectionTransformer.kt",
+      "path": "deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/Transformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/transform/PlatformDetectionTransformer.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/Transformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-8369516a72e66f91fb35"
+      "work_id": "377-028ea27a0df450c33df7"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "c90f18d9073b2b46def9",
+      "candidate_id": "81d80dcc5641b9722f28",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -630,17 +630,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "patcher/src/main/kotlin/org/openrs2/patcher/transform/PublicKeyTransformer.kt",
+      "path": "deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/UnencloseTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/transform/PublicKeyTransformer.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/UnencloseTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-c90f18d9073b2b46def9"
+      "work_id": "377-81d80dcc5641b9722f28"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "5d6829cd82e6df19374a",
+      "candidate_id": "eddd09010ef0e1b1fdd5",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -648,17 +648,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "patcher/src/main/kotlin/org/openrs2/patcher/transform/ResourceTransformer.kt",
+      "path": "deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/ValueOfTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/transform/ResourceTransformer.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-ast/src/main/kotlin/org/openrs2/deob/ast/transform/ValueOfTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-5d6829cd82e6df19374a"
+      "work_id": "377-eddd09010ef0e1b1fdd5"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "86d07d3b9b3f1198521a",
+      "candidate_id": "03218c49cbc954d5089e",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -666,17 +666,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "patcher/src/main/kotlin/org/openrs2/patcher/transform/RightClickTransformer.kt",
+      "path": "deob-ast/src/main/kotlin/org/openrs2/deob/ast/util/ExprUtils.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/transform/RightClickTransformer.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-ast/src/main/kotlin/org/openrs2/deob/ast/util/ExprUtils.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-86d07d3b9b3f1198521a"
+      "work_id": "377-03218c49cbc954d5089e"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "0f8969e6a8acb5f133e2",
+      "candidate_id": "e30477715d438233c6dd",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -684,17 +684,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "patcher/src/main/kotlin/org/openrs2/patcher/transform/TypoTransformer.kt",
+      "path": "deob-ast/src/main/kotlin/org/openrs2/deob/ast/util/NodeUtils.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/patcher/src/main/kotlin/org/openrs2/patcher/transform/TypoTransformer.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-ast/src/main/kotlin/org/openrs2/deob/ast/util/NodeUtils.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-0f8969e6a8acb5f133e2"
+      "work_id": "377-e30477715d438233c6dd"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "3fde7aea7989fd256e0d",
+      "candidate_id": "97181bd7fa6b52198c40",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -702,17 +702,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/EmptyPacketCodec.kt",
+      "path": "deob-ast/src/main/kotlin/org/openrs2/deob/ast/util/TypeUtils.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/EmptyPacketCodec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-ast/src/main/kotlin/org/openrs2/deob/ast/util/TypeUtils.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-3fde7aea7989fd256e0d"
+      "work_id": "377-97181bd7fa6b52198c40"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "bc4f5aef5738d1719e93",
+      "candidate_id": "bef4000cc9b27133bf5f",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -720,17 +720,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/FixedPacketCodec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/ArgPartition.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/FixedPacketCodec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/ArgPartition.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-bc4f5aef5738d1719e93"
+      "work_id": "377-bef4000cc9b27133bf5f"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "a648c3bb94413410a251",
+      "candidate_id": "9a1a29ffa8a4e11d2d0f",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -738,17 +738,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/Packet.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/ArgRef.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/Packet.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/ArgRef.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-a648c3bb94413410a251"
+      "work_id": "377-9a1a29ffa8a4e11d2d0f"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "664dd6924fc7b8a3c8ce",
+      "candidate_id": "6513687cab46619050a9",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -756,17 +756,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/PacketCodec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/BytecodeDeobfuscator.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/PacketCodec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/BytecodeDeobfuscator.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-664dd6924fc7b8a3c8ce"
+      "work_id": "377-6513687cab46619050a9"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "aaec88cfcc1ffb0d20df",
+      "candidate_id": "a5917ba69eadb7dd4c9c",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -774,17 +774,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/Protocol.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/BytecodeDeobfuscatorModule.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/Protocol.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/BytecodeDeobfuscatorModule.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-aaec88cfcc1ffb0d20df"
+      "work_id": "377-a5917ba69eadb7dd4c9c"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "6e21454d34e61f57f976",
+      "candidate_id": "3a11382a4e7238e4caf9",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -792,17 +792,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/ProtocolModule.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/DeobfuscateBytecodeCommand.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/ProtocolModule.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/DeobfuscateBytecodeCommand.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-6e21454d34e61f57f976"
+      "work_id": "377-3a11382a4e7238e4caf9"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "69ec4458218d0accd40b",
+      "candidate_id": "969776a62c339fb24e09",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -810,17 +810,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/Rs2Decoder.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/DeobfuscatorQualifier.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/Rs2Decoder.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/DeobfuscatorQualifier.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-69ec4458218d0accd40b"
+      "work_id": "377-969776a62c339fb24e09"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "b652e6856afc75cb72f3",
+      "candidate_id": "f63a74352b40e61476a8",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -828,17 +828,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/Rs2Encoder.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/OriginalPcTable.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/Rs2Encoder.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/OriginalPcTable.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-b652e6856afc75cb72f3"
+      "work_id": "377-f63a74352b40e61476a8"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "ce0763464f3216ef16f2",
+      "candidate_id": "4c30a9cd7b74a657371c",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -846,17 +846,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/VariableBytePacketCodec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/Profile.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/VariableBytePacketCodec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/Profile.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-ce0763464f3216ef16f2"
+      "work_id": "377-4c30a9cd7b74a657371c"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "68768e21d71ba7d71cb4",
+      "candidate_id": "ef6d0d7fed356a8d7971",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -864,17 +864,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/VariableShortPacketCodec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/ProfileProvider.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/VariableShortPacketCodec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/ProfileProvider.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-68768e21d71ba7d71cb4"
+      "work_id": "377-ef6d0d7fed356a8d7971"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "86f9b05e31a74215183a",
+      "candidate_id": "ef3f1c43e85ad3f475e8",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -882,17 +882,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/common/AntiAliasingMode.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/SignedClassUtils.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/common/AntiAliasingMode.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/SignedClassUtils.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-86f9b05e31a74215183a"
+      "work_id": "377-ef3f1c43e85ad3f475e8"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "5d7d0ef4ffada0b341f4",
+      "candidate_id": "3bded61ef80a03636975",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -900,17 +900,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/common/DisplayMode.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/ConstSourceInterpreter.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/common/DisplayMode.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/ConstSourceInterpreter.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-5d7d0ef4ffada0b341f4"
+      "work_id": "377-3bded61ef80a03636975"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "b4d0ef282d58637a666b",
+      "candidate_id": "149334a2968e8ad91c6b",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -918,17 +918,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/common/Uid.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/ConstSourceValue.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/common/Uid.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/ConstSourceValue.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-b4d0ef282d58637a666b"
+      "work_id": "377-149334a2968e8ad91c6b"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "ea5b92b48e82848af6cc",
+      "candidate_id": "206f425ec886dc48d0dc",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -936,17 +936,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CannotCreateAtThisTimeCodec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/ControlFlowAnalyzer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CannotCreateAtThisTimeCodec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/ControlFlowAnalyzer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-ea5b92b48e82848af6cc"
+      "work_id": "377-206f425ec886dc48d0dc"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "65394892b6a5fdc188b5",
+      "candidate_id": "b24a7c0e1188505b189d",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -954,17 +954,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CountryInvalidCodec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/ControlFlowGraph.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CountryInvalidCodec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/ControlFlowGraph.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-65394892b6a5fdc188b5"
+      "work_id": "377-b24a7c0e1188505b189d"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "d4fcc5e34d133d669cd8",
+      "candidate_id": "5d26cfbc85c54cca38bc",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -972,17 +972,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CreateClientOutOfDateCodec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/CopyAssignment.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CreateClientOutOfDateCodec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/CopyAssignment.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-d4fcc5e34d133d669cd8"
+      "work_id": "377-5d26cfbc85c54cca38bc"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "99e7d96b900880d69fc1",
+      "candidate_id": "1d88186af72b84e85cfa",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -990,17 +990,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CreateDownstream.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/CopyPropagationAnalyzer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CreateDownstream.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/CopyPropagationAnalyzer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-99e7d96b900880d69fc1"
+      "work_id": "377-1d88186af72b84e85cfa"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "97dc15360f21287e77c5",
+      "candidate_id": "2eb124310be56ef8ebae",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1008,17 +1008,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CreateIpLimitCodec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/DataFlowAnalyzer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CreateIpLimitCodec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/DataFlowAnalyzer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-97dc15360f21287e77c5"
+      "work_id": "377-2eb124310be56ef8ebae"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "5f7521e664ae9f088009",
+      "candidate_id": "0362979159c9259ccaf5",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1026,17 +1026,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CreateOkCodec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/FieldWriteAnalyzer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CreateOkCodec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/FieldWriteAnalyzer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-5f7521e664ae9f088009"
+      "work_id": "377-0362979159c9259ccaf5"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "3f242636a0ec6778b3fe",
+      "candidate_id": "19565705e300757ced9a",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1044,17 +1044,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CreateResponse.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/FieldWriteCount.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CreateResponse.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/FieldWriteCount.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-3f242636a0ec6778b3fe"
+      "work_id": "377-19565705e300757ced9a"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "3f062766dcb111de94ef",
+      "candidate_id": "96e89a27e798ed79bc93",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1062,17 +1062,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CreateServerFullCodec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/IntBranch.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CreateServerFullCodec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/IntBranch.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-3f062766dcb111de94ef"
+      "work_id": "377-96e89a27e798ed79bc93"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "f22e3853bf92363597a8",
+      "candidate_id": "8ddb555d67167f45d504",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1080,17 +1080,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CreateServerOfflineCodec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/IntBranchResult.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/CreateServerOfflineCodec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/IntBranchResult.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-f22e3853bf92363597a8"
+      "work_id": "377-8ddb555d67167f45d504"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "2956147fe1967cc83eb6",
+      "candidate_id": "85938dee09de1c725cba",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1098,17 +1098,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/DateOfBirthFutureCodec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/IntInterpreter.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/DateOfBirthFutureCodec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/IntInterpreter.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-2956147fe1967cc83eb6"
+      "work_id": "377-85938dee09de1c725cba"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "c5dc76df92f0fe604468",
+      "candidate_id": "c8858708c36165d3f056",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1116,17 +1116,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/DateOfBirthInvalidCodec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/IntValue.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/DateOfBirthInvalidCodec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/IntValue.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-c5dc76df92f0fe604468"
+      "work_id": "377-c8858708c36165d3f056"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "1afb806f507c8e14ab8a",
+      "candidate_id": "326c0a4839b8fb2ccbe7",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1134,17 +1134,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/DateOfBirthLastYearCodec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/IntValueSet.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/DateOfBirthLastYearCodec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/IntValueSet.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-1afb806f507c8e14ab8a"
+      "work_id": "377-326c0a4839b8fb2ccbe7"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "1bf8e1a700bb646afc44",
+      "candidate_id": "f2e96ab2f9b95bf5b6f6",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1152,17 +1152,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/DateOfBirthThisYearCodec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/LiveVariableAnalyzer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/DateOfBirthThisYearCodec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/LiveVariableAnalyzer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-1bf8e1a700bb646afc44"
+      "work_id": "377-f2e96ab2f9b95bf5b6f6"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "756cb6d0d007cd476ee5",
+      "candidate_id": "460c25e4bad7824fec6f",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1170,17 +1170,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/EmailInvalid1Codec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/ThisInterpreter.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/EmailInvalid1Codec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/ThisInterpreter.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-756cb6d0d007cd476ee5"
+      "work_id": "377-460c25e4bad7824fec6f"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "0ece66859a8bd0aa568b",
+      "candidate_id": "66143167621ed80d9a28",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1188,17 +1188,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/EmailInvalid2Codec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/ThisValue.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/EmailInvalid2Codec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/analysis/ThisValue.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-0ece66859a8bd0aa568b"
+      "work_id": "377-66143167621ed80d9a28"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "fb2123e5f889f8205bc1",
+      "candidate_id": "385a79ff21d39638e367",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1206,17 +1206,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/EmailInvalidCodec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/filter/ReflectedConstructorFilter.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/EmailInvalidCodec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/filter/ReflectedConstructorFilter.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-fb2123e5f889f8205bc1"
+      "work_id": "377-385a79ff21d39638e367"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "06315f88d005384f01eb",
+      "candidate_id": "ea9e253007b9d0f26bb9",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1224,17 +1224,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/NameInvalidCodec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/remap/ArgumentMappingGenerator.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/NameInvalidCodec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/remap/ArgumentMappingGenerator.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-06315f88d005384f01eb"
+      "work_id": "377-ea9e253007b9d0f26bb9"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "0bdb55bf62cc08f1c212",
+      "candidate_id": "9cc2a019273ce63cbfb7",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1242,17 +1242,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/NameSuggestionsCodec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/remap/ClassMappingGenerator.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/NameSuggestionsCodec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/remap/ClassMappingGenerator.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-0bdb55bf62cc08f1c212"
+      "work_id": "377-9cc2a019273ce63cbfb7"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "4e1a5f49883c2fda3574",
+      "candidate_id": "586ec8f4bf36b118d966",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1260,17 +1260,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/NameUnavailableCodec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/remap/ClassNamePrefix.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/NameUnavailableCodec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/remap/ClassNamePrefix.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-4e1a5f49883c2fda3574"
+      "work_id": "377-586ec8f4bf36b118d966"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "914dbc3765ad629236b8",
+      "candidate_id": "34e9235a0bbb93d2d582",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1278,17 +1278,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/PasswordGuessable1Codec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/remap/FieldMappingGenerator.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/PasswordGuessable1Codec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/remap/FieldMappingGenerator.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-914dbc3765ad629236b8"
+      "work_id": "377-34e9235a0bbb93d2d582"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "5eebf39c9ed3ea887281",
+      "candidate_id": "7402063ba97f028bd8d9",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1296,17 +1296,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/PasswordGuessableCodec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/remap/MethodMappingGenerator.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/PasswordGuessableCodec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/remap/MethodMappingGenerator.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-5eebf39c9ed3ea887281"
+      "work_id": "377-7402063ba97f028bd8d9"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "28b398bcc65cdb1f9f4a",
+      "candidate_id": "229b87f0346dcd779807",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1314,17 +1314,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/PasswordInvalidCharsCodec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/remap/NameGenerator.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/PasswordInvalidCharsCodec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/remap/NameGenerator.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-28b398bcc65cdb1f9f4a"
+      "work_id": "377-229b87f0346dcd779807"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "88a96b5e81fe8b92d32b",
+      "candidate_id": "b7ac2801e1100c67f61e",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1332,17 +1332,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/PasswordInvalidLengthCodec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/remap/StaticClassMapping.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/PasswordInvalidLengthCodec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/remap/StaticClassMapping.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-88a96b5e81fe8b92d32b"
+      "work_id": "377-b7ac2801e1100c67f61e"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "3c398cd1876cef30e390",
+      "candidate_id": "e54c016fdedeca52c7b1",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1350,17 +1350,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/PasswordSimilarToName1Codec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/remap/StaticField.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/PasswordSimilarToName1Codec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/remap/StaticField.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-3c398cd1876cef30e390"
+      "work_id": "377-e54c016fdedeca52c7b1"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "0fe3f92c39d1494d695d",
+      "candidate_id": "ed3e0ad6ba6d825d3763",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1368,17 +1368,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/PasswordSimilarToName2Codec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/remap/StaticFieldUnscrambler.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/PasswordSimilarToName2Codec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/remap/StaticFieldUnscrambler.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-0fe3f92c39d1494d695d"
+      "work_id": "377-ed3e0ad6ba6d825d3763"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "89827a06d4dd9ab03188",
+      "candidate_id": "469d9cfab8bf829f8be3",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1386,17 +1386,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/PasswordSimilarToNameCodec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/remap/StaticMethodUnscrambler.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/create/downstream/PasswordSimilarToNameCodec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/remap/StaticMethodUnscrambler.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-89827a06d4dd9ab03188"
+      "work_id": "377-469d9cfab8bf829f8be3"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "e2b285e163b7c2fdc36e",
+      "candidate_id": "709f84217839d8791bf5",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1404,17 +1404,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/jaggrab/upstream/JaggrabRequest.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/remap/TypedRemapper.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/jaggrab/upstream/JaggrabRequest.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/remap/TypedRemapper.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-e2b285e163b7c2fdc36e"
+      "work_id": "377-709f84217839d8791bf5"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "45efa3c026abdeb7bfd9",
+      "candidate_id": "2c3d96f1f4b1d07b767c",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1422,17 +1422,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/jaggrab/upstream/JaggrabRequestDecoder.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/BitShiftTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/jaggrab/upstream/JaggrabRequestDecoder.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/BitShiftTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-45efa3c026abdeb7bfd9"
+      "work_id": "377-2c3d96f1f4b1d07b767c"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "6b3565f280b349d69ac0",
+      "candidate_id": "31e6974127179cb1e014",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1440,17 +1440,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/jaggrab/upstream/JaggrabRequestEncoder.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/BitwiseOpTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/jaggrab/upstream/JaggrabRequestEncoder.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/BitwiseOpTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-6b3565f280b349d69ac0"
+      "work_id": "377-31e6974127179cb1e014"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "10dc902cf552399caede",
+      "candidate_id": "79efbc596b29cdebf14c",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1458,17 +1458,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5ClientOutOfDateCodec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/CanvasTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5ClientOutOfDateCodec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/CanvasTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-10dc902cf552399caede"
+      "work_id": "377-79efbc596b29cdebf14c"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "6c61ea8e97cf7a4421ad",
+      "candidate_id": "9473280eb4df345a46f0",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1476,17 +1476,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5IpLimitCodec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/ClassLiteralTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5IpLimitCodec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/ClassLiteralTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-6c61ea8e97cf7a4421ad"
+      "work_id": "377-9473280eb4df345a46f0"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "bdc7455e85ca19ae49ad",
+      "candidate_id": "58121a3cc179c94894a9",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1494,17 +1494,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5LoginResponse.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/ConstantArgTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5LoginResponse.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/ConstantArgTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-bdc7455e85ca19ae49ad"
+      "work_id": "377-58121a3cc179c94894a9"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "40e2f907de17ef3cd105",
+      "candidate_id": "21af253770fc402b7df5",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1512,17 +1512,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5OkCodec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/CopyPropagationTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5OkCodec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/CopyPropagationTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-40e2f907de17ef3cd105"
+      "work_id": "377-21af253770fc402b7df5"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "6b9ac39de1c9b3f3205e",
+      "candidate_id": "066d557107a359597e52",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1530,17 +1530,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5RemoteDownstream.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/CounterTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5RemoteDownstream.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/CounterTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-6b9ac39de1c9b3f3205e"
+      "work_id": "377-066d557107a359597e52"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "c7147ded66a478e46db0",
+      "candidate_id": "e81fe8d127beb2b54051",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1548,17 +1548,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5Response.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/EmptyClassTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5Response.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/EmptyClassTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-c7147ded66a478e46db0"
+      "work_id": "377-e81fe8d127beb2b54051"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "77bd33eed3f89590fac0",
+      "candidate_id": "768aef44dedf62140849",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1566,17 +1566,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5ResponseDecoder.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/ExceptionObfuscationTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5ResponseDecoder.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/ExceptionObfuscationTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-77bd33eed3f89590fac0"
+      "work_id": "377-768aef44dedf62140849"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "aa82ecd8edb52a8b74dd",
+      "candidate_id": "84bffc7a5e9d3e099ce2",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1584,17 +1584,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5ResponseEncoder.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/ExceptionTracingTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5ResponseEncoder.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/ExceptionTracingTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-aa82ecd8edb52a8b74dd"
+      "work_id": "377-84bffc7a5e9d3e099ce2"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "878c8ba9a0fa4ef09fea",
+      "candidate_id": "e466638135ac9c0e8aea",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1602,17 +1602,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5ServerFullCodec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/FernflowerExceptionTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/Js5ServerFullCodec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/FernflowerExceptionTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-878c8ba9a0fa4ef09fea"
+      "work_id": "377-e466638135ac9c0e8aea"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "b27cdf4cc4e688ab0689",
+      "candidate_id": "3ee04061629c93c25ffb",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1620,17 +1620,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/XorDecoder.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/FieldOrderTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/XorDecoder.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/FieldOrderTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-b27cdf4cc4e688ab0689"
+      "work_id": "377-3ee04061629c93c25ffb"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "2f23a37b32823ce4a3d8",
+      "candidate_id": "dd7ecc466baa30ed3b2d",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1638,17 +1638,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/XorEncoder.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/FinalClassTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/XorEncoder.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/FinalClassTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-2f23a37b32823ce4a3d8"
+      "work_id": "377-dd7ecc466baa30ed3b2d"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "2425105de132d0fb777b",
+      "candidate_id": "55a95d69e69e30f641fa",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1656,17 +1656,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/XorExtensions.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/FinalFieldTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/js5/downstream/XorExtensions.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/FinalFieldTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-2425105de132d0fb777b"
+      "work_id": "377-55a95d69e69e30f641fa"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "fa828bde0b4172e26512",
+      "candidate_id": "8643991e92399cd239d9",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1674,17 +1674,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/js5/upstream/Js5Request.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/FinalMethodTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/js5/upstream/Js5Request.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/FinalMethodTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-fa828bde0b4172e26512"
+      "work_id": "377-8643991e92399cd239d9"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "20119091763a6f9f5743",
+      "candidate_id": "391ae7c64a27ddc8e0b1",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1692,17 +1692,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/js5/upstream/Js5RequestDecoder.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/InvokeSpecialTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/js5/upstream/Js5RequestDecoder.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/InvokeSpecialTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-20119091763a6f9f5743"
+      "work_id": "377-391ae7c64a27ddc8e0b1"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "8b06558a3f285b4fd3c6",
+      "candidate_id": "f436115d092e8c40553b",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1710,17 +1710,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/js5/upstream/Js5RequestEncoder.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/MethodOrderTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/js5/upstream/Js5RequestEncoder.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/MethodOrderTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-8b06558a3f285b4fd3c6"
+      "work_id": "377-f436115d092e8c40553b"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "b31118dae7193ea6f2a4",
+      "candidate_id": "69ee6b698df752d1e03f",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1728,17 +1728,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/login/downstream/BadSessionIdCodec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/MonitorTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/login/downstream/BadSessionIdCodec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/MonitorTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-b31118dae7193ea6f2a4"
+      "work_id": "377-69ee6b698df752d1e03f"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "b36c9f2057b34f257164",
+      "candidate_id": "377d84a8528472afffdd",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1746,17 +1746,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/login/downstream/BannedCodec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/MultipleAssignmentTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/login/downstream/BannedCodec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/MultipleAssignmentTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-b36c9f2057b34f257164"
+      "work_id": "377-377d84a8528472afffdd"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "fb832243f12140d59f35",
+      "candidate_id": "3ebcde450a4776e665b2",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1764,17 +1764,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/login/downstream/ClientMembersOnlyCodec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/OpaquePredicateTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/login/downstream/ClientMembersOnlyCodec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/OpaquePredicateTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-fb832243f12140d59f35"
+      "work_id": "377-3ebcde450a4776e665b2"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "fb414caa91466dfafad8",
+      "candidate_id": "b704c9a1dc36918d40d8",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1782,17 +1782,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/login/downstream/ClientOutOfDateCodec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/OriginalNameTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/login/downstream/ClientOutOfDateCodec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/OriginalNameTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-fb414caa91466dfafad8"
+      "work_id": "377-b704c9a1dc36918d40d8"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "695a99f3b48d5c66e375",
+      "candidate_id": "ad26b22de7c17093e265",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1800,13 +1800,13 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "protocol/src/main/kotlin/org/openrs2/protocol/login/downstream/DisallowedByScriptCodec.kt",
+      "path": "deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/OriginalPcRestoreTransformer.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/login/downstream/DisallowedByScriptCodec.kt",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/deob-bytecode/src/main/kotlin/org/openrs2/deob/bytecode/transform/OriginalPcRestoreTransformer.kt",
       "source": "openrs2/openrs2",
       "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-695a99f3b48d5c66e375"
+      "work_id": "377-ad26b22de7c17093e265"
     }
   ]
 }
