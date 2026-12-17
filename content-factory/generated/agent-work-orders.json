@@ -1,16 +1,16 @@
 {
-  "candidate_pool": 5423,
-  "deduplicated_reference_versions": 1823,
-  "next_rotation_offset": 1654,
+  "candidate_pool": 5235,
+  "deduplicated_reference_versions": 1026,
+  "next_rotation_offset": 1754,
   "note": "Work orders only. Agents must implement and test; zero third-party assets copied.",
-  "raw_reference_versions": 7246,
-  "rotation_offset": 1554,
+  "raw_reference_versions": 6261,
+  "rotation_offset": 1654,
   "schema": 1,
   "target": "JoshRS local 377-wip",
   "tasks": [
     {
       "automatically_installed": false,
-      "candidate_id": "353a8892ce76fad2985f",
+      "candidate_id": "7611a5609bfd972ffc4f",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -18,17 +18,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotFoodDemand.kt",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/login/upstream/LoginRequest.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotFoodDemand.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/login/upstream/LoginRequest.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-353a8892ce76fad2985f"
+      "work_id": "377-7611a5609bfd972ffc4f"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "91e29f6cf831f5dbeb48",
+      "candidate_id": "7abf3f901073f3b11760",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -36,17 +36,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotGearDemand.kt",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/login/upstream/LoginUpstream.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotGearDemand.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/login/upstream/LoginUpstream.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-91e29f6cf831f5dbeb48"
+      "work_id": "377-7abf3f901073f3b11760"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "f9b4b15b7ea967e9d770",
+      "candidate_id": "9d7d014eb27196d165da",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -54,17 +54,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotMarketCooldown.kt",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/login/upstream/RequestWorldListCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotMarketCooldown.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/login/upstream/RequestWorldListCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-f9b4b15b7ea967e9d770"
+      "work_id": "377-9d7d014eb27196d165da"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "bfee1f60ab2c23b83054",
+      "candidate_id": "63ce26de9629e06875db",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -72,17 +72,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotMarketExperience.kt",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/world/downstream/WorldListDownstream.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotMarketExperience.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/world/downstream/WorldListDownstream.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-bfee1f60ab2c23b83054"
+      "work_id": "377-63ce26de9629e06875db"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "5aa10066c6808edeb452",
+      "candidate_id": "c0a95e7d6d29c7c4bddf",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -90,17 +90,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotMarketPreference.kt",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/world/downstream/WorldListResponse.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotMarketPreference.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/world/downstream/WorldListResponse.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-5aa10066c6808edeb452"
+      "work_id": "377-c0a95e7d6d29c7c4bddf"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "c680d01e09ada598ebd3",
+      "candidate_id": "4c3ba4c6cfba52fe2048",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -108,17 +108,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotMarketplace.kt",
+      "path": "protocol/src/main/kotlin/org/openrs2/protocol/world/downstream/WorldListResponseCodec.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotMarketplace.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/protocol/src/main/kotlin/org/openrs2/protocol/world/downstream/WorldListResponseCodec.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-c680d01e09ada598ebd3"
+      "work_id": "377-4c3ba4c6cfba52fe2048"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "37991777bd2c22fb92e9",
+      "candidate_id": "28066d66d94f76ce2341",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -126,17 +126,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotMarketplaceSpotPool.kt",
+      "path": "share/deob/map/client.yaml",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotMarketplaceSpotPool.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/share/deob/map/client.yaml",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-37991777bd2c22fb92e9"
+      "work_id": "377-28066d66d94f76ce2341"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "e88fa883585f43120bb2",
+      "candidate_id": "d9f4b1221b7675d79139",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -144,17 +144,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotMerchantCapital.kt",
+      "path": "share/deob/map/gl.yaml",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotMerchantCapital.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/share/deob/map/gl.yaml",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-e88fa883585f43120bb2"
+      "work_id": "377-d9f4b1221b7675d79139"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "4ecfbfbe368588621b92",
+      "candidate_id": "5662f7bde908e3a59f9b",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -162,17 +162,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotMerchantMarket.kt",
+      "path": "share/deob/map/loader.yaml",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotMerchantMarket.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/share/deob/map/loader.yaml",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-4ecfbfbe368588621b92"
+      "work_id": "377-5662f7bde908e3a59f9b"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "1afc20d241887b321b67",
+      "candidate_id": "894cd8790f89a780aba7",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -180,17 +180,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotMerchantProceeds.kt",
+      "path": "share/deob/map/signlink.yaml",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotMerchantProceeds.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/share/deob/map/signlink.yaml",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-1afc20d241887b321b67"
+      "work_id": "377-894cd8790f89a780aba7"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "e6fa117928c78527a31c",
+      "candidate_id": "21aafbe61e87338965d1",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -198,17 +198,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotMerchantSpecialty.kt",
+      "path": "share/deob/map/unpack.yaml",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotMerchantSpecialty.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/share/deob/map/unpack.yaml",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-e6fa117928c78527a31c"
+      "work_id": "377-21aafbe61e87338965d1"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "b17b3ab644376f9508f0",
+      "candidate_id": "524fd3ca37c136b916b4",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -216,17 +216,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotMerchantValuation.kt",
+      "path": "share/deob/map/unpackclass.yaml",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotMerchantValuation.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/share/deob/map/unpackclass.yaml",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-b17b3ab644376f9508f0"
+      "work_id": "377-524fd3ca37c136b916b4"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "e49bed2c47c6bf19ecbe",
+      "candidate_id": "468dcfdb36c321055b4c",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -234,17 +234,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotOwnPrices.kt",
+      "path": "share/deob/profile.yaml",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotOwnPrices.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/share/deob/profile.yaml",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-e49bed2c47c6bf19ecbe"
+      "work_id": "377-468dcfdb36c321055b4c"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "632f43951e705e42767c",
+      "candidate_id": "89794828d113c8549317",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -252,17 +252,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotPotionDemand.kt",
+      "path": "util/src/main/kotlin/org/openrs2/util/Base37.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotPotionDemand.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/util/src/main/kotlin/org/openrs2/util/Base37.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-632f43951e705e42767c"
+      "work_id": "377-89794828d113c8549317"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "953c50148b7ac29b1156",
+      "candidate_id": "a36934dbb5a8799a0a18",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -270,17 +270,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotReusableItems.kt",
+      "path": "util/src/main/kotlin/org/openrs2/util/StringUtils.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotReusableItems.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/util/src/main/kotlin/org/openrs2/util/StringUtils.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-953c50148b7ac29b1156"
+      "work_id": "377-a36934dbb5a8799a0a18"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "dd744f1f858584323781",
+      "candidate_id": "97f2e99f76535e2e211f",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -288,17 +288,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotSeasonalItems.kt",
+      "path": "util/src/main/kotlin/org/openrs2/util/charset/Cp1252Charset.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotSeasonalItems.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/util/src/main/kotlin/org/openrs2/util/charset/Cp1252Charset.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-dd744f1f858584323781"
+      "work_id": "377-97f2e99f76535e2e211f"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "0d9656ce7274de2e3fd2",
+      "candidate_id": "3ae52b2bff47aebeddba",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -306,17 +306,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotShopResale.kt",
+      "path": "util/src/main/kotlin/org/openrs2/util/charset/ModifiedUtf8Charset.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotShopResale.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/util/src/main/kotlin/org/openrs2/util/charset/ModifiedUtf8Charset.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-0d9656ce7274de2e3fd2"
+      "work_id": "377-3ae52b2bff47aebeddba"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "39130e8fd123d5c3dea7",
+      "candidate_id": "1ca7a37a07cc547a31b2",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -324,17 +324,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotStoreSales.kt",
+      "path": "util/src/main/kotlin/org/openrs2/util/collect/DisjointSet.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotStoreSales.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/util/src/main/kotlin/org/openrs2/util/collect/DisjointSet.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-39130e8fd123d5c3dea7"
+      "work_id": "377-1ca7a37a07cc547a31b2"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "789648f1c8d267253859",
+      "candidate_id": "6d07d834090e98d11891",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -342,17 +342,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotSupplyLots.kt",
+      "path": "util/src/main/kotlin/org/openrs2/util/collect/ForestDisjointSet.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotSupplyLots.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/util/src/main/kotlin/org/openrs2/util/collect/ForestDisjointSet.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-789648f1c8d267253859"
+      "work_id": "377-6d07d834090e98d11891"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "e3a815e04a7ac166089e",
+      "candidate_id": "16260d72d3363c81636b",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -360,17 +360,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotTradeAutotyper.kt",
+      "path": "util/src/main/kotlin/org/openrs2/util/collect/UniqueQueue.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotTradeAutotyper.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/util/src/main/kotlin/org/openrs2/util/collect/UniqueQueue.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-e3a815e04a7ac166089e"
+      "work_id": "377-16260d72d3363c81636b"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "17bf39093d554c15c7b5",
+      "candidate_id": "fbae2cacd44784b61254",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -378,17 +378,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotTradeBuyingPolicy.kt",
+      "path": "util/src/main/kotlin/org/openrs2/util/io/DeterministicJarOutputStream.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotTradeBuyingPolicy.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/util/src/main/kotlin/org/openrs2/util/io/DeterministicJarOutputStream.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-17bf39093d554c15c7b5"
+      "work_id": "377-fbae2cacd44784b61254"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "c7519ebc3317debb45c5",
+      "candidate_id": "0bb39ce9ce2046fb6270",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -396,17 +396,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotTradeConfirmStage.kt",
+      "path": "util/src/main/kotlin/org/openrs2/util/io/InputStreamExtensions.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotTradeConfirmStage.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/util/src/main/kotlin/org/openrs2/util/io/InputStreamExtensions.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-c7519ebc3317debb45c5"
+      "work_id": "377-0bb39ce9ce2046fb6270"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "a96ce186319e6fad0dcf",
+      "candidate_id": "2f4ae383f4648ec95ac2",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -414,17 +414,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotTradeFeedback.kt",
+      "path": "util/src/main/kotlin/org/openrs2/util/io/JarInputStreamExtensions.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotTradeFeedback.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/util/src/main/kotlin/org/openrs2/util/io/JarInputStreamExtensions.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-a96ce186319e6fad0dcf"
+      "work_id": "377-2f4ae383f4648ec95ac2"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "4290335f951d9662db0b",
+      "candidate_id": "77f0911eb51e030125dc",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -432,17 +432,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotTradeIntentions.kt",
+      "path": "util/src/main/kotlin/org/openrs2/util/io/PathExtensions.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotTradeIntentions.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/util/src/main/kotlin/org/openrs2/util/io/PathExtensions.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-4290335f951d9662db0b"
+      "work_id": "377-77f0911eb51e030125dc"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "68a536e8acc9413d06d4",
+      "candidate_id": "3f3e9c3d19ae48579a9c",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -450,17 +450,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotTradeItem.kt",
+      "path": "util/src/main/kotlin/org/openrs2/util/io/SkipOutputStream.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotTradeItem.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/util/src/main/kotlin/org/openrs2/util/io/SkipOutputStream.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-68a536e8acc9413d06d4"
+      "work_id": "377-3f3e9c3d19ae48579a9c"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "6ce7999edc4b99069b09",
+      "candidate_id": "f1e404773fdabb4194f6",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -468,17 +468,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotTradeManager.kt",
+      "path": "util/src/main/kotlin/org/openrs2/util/io/ZipInputStreamExtensions.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotTradeManager.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/util/src/main/kotlin/org/openrs2/util/io/ZipInputStreamExtensions.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-6ce7999edc4b99069b09"
+      "work_id": "377-f1e404773fdabb4194f6"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "8f9f2147f7f01fea29d4",
+      "candidate_id": "69fb26a1653677bc4c50",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -486,17 +486,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotTradeMessage.kt",
+      "path": "yaml/src/main/kotlin/org/openrs2/yaml/ObjectMapperProvider.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotTradeMessage.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/yaml/src/main/kotlin/org/openrs2/yaml/ObjectMapperProvider.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-8f9f2147f7f01fea29d4"
+      "work_id": "377-69fb26a1653677bc4c50"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "3c0b4c50a6e325090063",
+      "candidate_id": "bde3e96b12a3ce153008",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -504,17 +504,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotTradeOfferStage.kt",
+      "path": "yaml/src/main/kotlin/org/openrs2/yaml/Yaml.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotTradeOfferStage.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/yaml/src/main/kotlin/org/openrs2/yaml/Yaml.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-3c0b4c50a6e325090063"
+      "work_id": "377-bde3e96b12a3ce153008"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "01790b65efe3a00aa81e",
+      "candidate_id": "4760481e7e4ff09b0312",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -522,17 +522,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotTradeOfferTiming.kt",
+      "path": "yaml/src/main/kotlin/org/openrs2/yaml/YamlModule.kt",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotTradeOfferTiming.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
+      "reference_url": "https://github.com/openrs2/openrs2/blob/86ffcbe22258187c8da3552a70dc0d29cad24762/yaml/src/main/kotlin/org/openrs2/yaml/YamlModule.kt",
+      "source": "openrs2/openrs2",
+      "source_commit_sha": "86ffcbe22258187c8da3552a70dc0d29cad24762",
       "status": "awaiting_agent_review",
-      "work_id": "377-01790b65efe3a00aa81e"
+      "work_id": "377-4760481e7e4ff09b0312"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "bbacf907217d5dcbbe21",
+      "candidate_id": "b7545e7730b60180b26b",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -540,17 +540,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotTradePartnerSearch.kt",
+      "path": "pack/anim.pack",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotTradePartnerSearch.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-bbacf907217d5dcbbe21"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/pack/anim.pack",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-b7545e7730b60180b26b"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "d9ace446fe0dc52312f4",
+      "candidate_id": "9fca831b5e365b123305",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -558,17 +558,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotTradePrice.kt",
+      "path": "pack/animset.pack",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotTradePrice.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-d9ace446fe0dc52312f4"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/pack/animset.pack",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-9fca831b5e365b123305"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "eda39f9d37b1558894c9",
+      "candidate_id": "b027b16acf57f2de5be2",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -576,17 +576,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotTradePurpose.kt",
+      "path": "pack/base.pack",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotTradePurpose.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-eda39f9d37b1558894c9"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/pack/base.pack",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-b027b16acf57f2de5be2"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "3af1a635db41ff3a26af",
+      "candidate_id": "72ace12feb7f7d91bdd3",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -594,17 +594,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotTradeRequestHandler.kt",
+      "path": "pack/flo.pack",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotTradeRequestHandler.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-3af1a635db41ff3a26af"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/pack/flo.pack",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-72ace12feb7f7d91bdd3"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "312e2ca5996c6ad7b0f3",
+      "candidate_id": "acd978f86f2cab84fbf2",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -612,17 +612,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotTradeRequestStage.kt",
+      "path": "pack/idk.pack",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotTradeRequestStage.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-312e2ca5996c6ad7b0f3"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/pack/idk.pack",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-acd978f86f2cab84fbf2"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "5d6c7f50893a80dc593f",
+      "candidate_id": "d9299e104bc68e99d0fa",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -630,17 +630,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotTradeScrutiny.kt",
+      "path": "pack/interface.pack",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotTradeScrutiny.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-5d6c7f50893a80dc593f"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/pack/interface.pack",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-d9299e104bc68e99d0fa"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "277696515b23cb192e16",
+      "candidate_id": "613d1636e3cdcad07a0b",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -648,17 +648,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotTradeSelection.kt",
+      "path": "pack/inv.pack",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotTradeSelection.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-277696515b23cb192e16"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/pack/inv.pack",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-613d1636e3cdcad07a0b"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "02e2be0e927665cbcccd",
+      "candidate_id": "d5c749fdc1dc21ebc933",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -666,17 +666,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotTradeSpeechPool.kt",
+      "path": "pack/loc.pack",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotTradeSpeechPool.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-02e2be0e927665cbcccd"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/pack/loc.pack",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-d5c749fdc1dc21ebc933"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "84b579140e4dcc0984f1",
+      "candidate_id": "07277839c7b2acdbbb1c",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -684,17 +684,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotTradeStage.kt",
+      "path": "pack/map.pack",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotTradeStage.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-84b579140e4dcc0984f1"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/pack/map.pack",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-07277839c7b2acdbbb1c"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "1e399eb59c935a218e45",
+      "candidate_id": "3a0251ac33affb5dd1c6",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -702,17 +702,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotTradeVisitBudget.kt",
+      "path": "pack/midi.pack",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotTradeVisitBudget.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-1e399eb59c935a218e45"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/pack/midi.pack",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-3a0251ac33affb5dd1c6"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "7e07bf9e85d11789e22c",
+      "candidate_id": "9d81b459c312402b3bde",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -720,17 +720,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotTrainingSupplies.kt",
+      "path": "pack/model.pack",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotTrainingSupplies.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-7e07bf9e85d11789e22c"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/pack/model.pack",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-9d81b459c312402b3bde"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "30c92f805d60480c9d65",
+      "candidate_id": "71bc650ae330e03c774d",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -738,17 +738,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/BotUtilityPurchases.kt",
+      "path": "pack/npc.pack",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/BotUtilityPurchases.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-30c92f805d60480c9d65"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/pack/npc.pack",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-71bc650ae330e03c774d"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "59d4f6c3f0a4c98b7f54",
+      "candidate_id": "205086f8d977b56066e5",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -756,17 +756,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/GatheringLiquidity.kt",
+      "path": "pack/obj.pack",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/GatheringLiquidity.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-59d4f6c3f0a4c98b7f54"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/pack/obj.pack",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-205086f8d977b56066e5"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "7a64bbeedf0bbccb0c11",
+      "candidate_id": "00d81fff37d0d8605c34",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -774,17 +774,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/MerchantStoreBargains.kt",
+      "path": "pack/seq.pack",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/MerchantStoreBargains.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-7a64bbeedf0bbccb0c11"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/pack/seq.pack",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-00d81fff37d0d8605c34"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "e8dc56419cd7d27df975",
+      "candidate_id": "0a739132e90b1cebf289",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -792,17 +792,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/NativeOutputDemand.kt",
+      "path": "pack/spotanim.pack",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/NativeOutputDemand.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-e8dc56419cd7d27df975"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/pack/spotanim.pack",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-0a739132e90b1cebf289"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "8c59f94477cc0a9fee36",
+      "candidate_id": "34a779ffdd49ebef8880",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -810,17 +810,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/NativeShopOpportunities.kt",
+      "path": "pack/synth.pack",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/NativeShopOpportunities.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-8c59f94477cc0a9fee36"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/pack/synth.pack",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-34a779ffdd49ebef8880"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "40eeca57ae4775103c13",
+      "candidate_id": "3db667c5f211630b9530",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -828,17 +828,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/PlayerTradeAdvertisement.kt",
+      "path": "pack/texture.pack",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/PlayerTradeAdvertisement.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-40eeca57ae4775103c13"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/pack/texture.pack",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-3db667c5f211630b9530"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "09e061ad1a51f97945a7",
+      "candidate_id": "4b4edf4bc81db6780580",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -846,17 +846,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/PlayerTradeAdvertisementMarket.kt",
+      "path": "pack/varbit.pack",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/PlayerTradeAdvertisementMarket.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-09e061ad1a51f97945a7"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/pack/varbit.pack",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-4b4edf4bc81db6780580"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "0dee2d0c73e6c572c1a3",
+      "candidate_id": "fa90e833d60204544bc5",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -864,17 +864,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/PlayerTradeAdvertisementMessages.kt",
+      "path": "pack/varp.pack",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/PlayerTradeAdvertisementMessages.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-0dee2d0c73e6c572c1a3"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/pack/varp.pack",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-fa90e833d60204544bc5"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "539f7b6a7b87f1160aff",
+      "candidate_id": "43f1fabdc0fedeb52f92",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -882,17 +882,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/PlayerTradeAdvertisementParser.kt",
+      "path": "scripts/areas/area_alkharid/configs/alkharid.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/PlayerTradeAdvertisementParser.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-539f7b6a7b87f1160aff"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_alkharid/configs/alkharid.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-43f1fabdc0fedeb52f92"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "cde623fdde12b0b7e305",
+      "candidate_id": "51edeeac082323c9686e",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -900,17 +900,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/PlayerTradeAdvertisementPayment.kt",
+      "path": "scripts/areas/area_alkharid/configs/border_gate.loc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/PlayerTradeAdvertisementPayment.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-cde623fdde12b0b7e305"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_alkharid/configs/border_gate.loc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-51edeeac082323c9686e"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "2de09e5df28153a37ff8",
+      "candidate_id": "4ebdfe4a5cb6d5ce3365",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -918,17 +918,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/PlayerTradeAdvertisementPolicy.kt",
+      "path": "scripts/areas/area_alkharid/configs/border_guard.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/PlayerTradeAdvertisementPolicy.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-2de09e5df28153a37ff8"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_alkharid/configs/border_guard.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-4ebdfe4a5cb6d5ce3365"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "c87684a5817f81e1153e",
+      "candidate_id": "5b658d821e0265a28d53",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -936,17 +936,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/PlayerTradeAdvertisementRegistry.kt",
+      "path": "scripts/areas/area_alkharid/configs/shantay_pass.loc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/PlayerTradeAdvertisementRegistry.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-c87684a5817f81e1153e"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_alkharid/configs/shantay_pass.loc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-5b658d821e0265a28d53"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "4a1b8c13a933f4b7470e",
+      "candidate_id": "b1d3be230feb055b2299",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -954,17 +954,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/PlayerTradeAdvertisementSelection.kt",
+      "path": "scripts/areas/area_ardougne_east/configs/ardougne_east.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/PlayerTradeAdvertisementSelection.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-4a1b8c13a933f4b7470e"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_ardougne_east/configs/ardougne_east.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-b1d3be230feb055b2299"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "58f20d6eff4a47f09c8c",
+      "candidate_id": "cb8c317a59f79389237e",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -972,17 +972,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/PlayerTradeArea.kt",
+      "path": "scripts/areas/area_ardougne_east/configs/doors.loc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/PlayerTradeArea.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-58f20d6eff4a47f09c8c"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_ardougne_east/configs/doors.loc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-cb8c317a59f79389237e"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "fd3471ad67c727e373b5",
+      "candidate_id": "8a2f03be54b763e678f9",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -990,17 +990,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/PlayerTradeEquipmentRequests.kt",
+      "path": "scripts/areas/area_ardougne_east/configs/legends_guild/legends_guild.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/PlayerTradeEquipmentRequests.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-fd3471ad67c727e373b5"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_ardougne_east/configs/legends_guild/legends_guild.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-8a2f03be54b763e678f9"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "5aabe265663c6194aa21",
+      "candidate_id": "986a72360025039dd5bc",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1008,17 +1008,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/PlayerTradeSaleStock.kt",
+      "path": "scripts/areas/area_ardougne_east/configs/port_khazard/port_khazard.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/PlayerTradeSaleStock.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-5aabe265663c6194aa21"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_ardougne_east/configs/port_khazard/port_khazard.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-986a72360025039dd5bc"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "a603e0e8cca6fbf3ae89",
+      "candidate_id": "f81bd63e9963a85b3368",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1026,17 +1026,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/ProfitGatheringDemand.kt",
+      "path": "scripts/areas/area_ardougne_east/configs/wilderness_lever.loc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/ProfitGatheringDemand.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-a603e0e8cca6fbf3ae89"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_ardougne_east/configs/wilderness_lever.loc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-f81bd63e9963a85b3368"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "7f287deb91177ddb9cee",
+      "candidate_id": "b4677a7b6fa2021d7cea",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1044,17 +1044,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/RuneRunningTrade.kt",
+      "path": "scripts/areas/area_ardougne_west/configs/carla.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/RuneRunningTrade.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-7f287deb91177ddb9cee"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_ardougne_west/configs/carla.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-b4677a7b6fa2021d7cea"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "7a8816d8218ff3927082",
+      "candidate_id": "d1de7764debb593b4518",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1062,17 +1062,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/action/trading/TradeBasket.kt",
+      "path": "scripts/areas/area_ardougne_west/configs/chadwell.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/action/trading/TradeBasket.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-7a8816d8218ff3927082"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_ardougne_west/configs/chadwell.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-d1de7764debb593b4518"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "af88ce92436c0d10d6cb",
+      "candidate_id": "5077ba7b9c1164a3e5d1",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1080,17 +1080,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/bank/BankBuildings.kt",
+      "path": "scripts/areas/area_ardougne_west/configs/child.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/bank/BankBuildings.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-af88ce92436c0d10d6cb"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_ardougne_west/configs/child.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-5077ba7b9c1164a3e5d1"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "16bb58800c79e5ae1de2",
+      "candidate_id": "7e9d4dad3f9c18cbc30b",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1098,17 +1098,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/bank/BankChoice.kt",
+      "path": "scripts/areas/area_ardougne_west/configs/civilian.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/bank/BankChoice.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-16bb58800c79e5ae1de2"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_ardougne_west/configs/civilian.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-7e9d4dad3f9c18cbc30b"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "d613fedabf04539aaaf7",
+      "candidate_id": "031afa6d130711920293",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1116,17 +1116,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/bank/BankScope.kt",
+      "path": "scripts/areas/area_ardougne_west/configs/clerk.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/bank/BankScope.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-d613fedabf04539aaaf7"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_ardougne_west/configs/clerk.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-031afa6d130711920293"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "7460ff678cf29ebf6bdc",
+      "candidate_id": "d817c4cbbf830ddf1507",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1134,17 +1134,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/bank/BankTaste.kt",
+      "path": "scripts/areas/area_ardougne_west/configs/darkmage.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/bank/BankTaste.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-7460ff678cf29ebf6bdc"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_ardougne_west/configs/darkmage.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-d817c4cbbf830ddf1507"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "3365ce1db0ebe2fcd416",
+      "candidate_id": "c0326eb98de5220cd92b",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1152,17 +1152,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/boss/BossAttendance.kt",
+      "path": "scripts/areas/area_ardougne_west/configs/doors.loc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/boss/BossAttendance.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-3365ce1db0ebe2fcd416"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_ardougne_west/configs/doors.loc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-c0326eb98de5220cd92b"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "b5a4ab3ace9d2abfa765",
+      "candidate_id": "618d523b0a11ca212ab9",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1170,17 +1170,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/boss/BossEncounterLearning.kt",
+      "path": "scripts/areas/area_ardougne_west/configs/doubledoors.loc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/boss/BossEncounterLearning.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-b5a4ab3ace9d2abfa765"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_ardougne_west/configs/doubledoors.loc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-618d523b0a11ca212ab9"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "071cd24fd383821eace5",
+      "candidate_id": "24648c70416471063e68",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1188,17 +1188,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/boss/BossFood.kt",
+      "path": "scripts/areas/area_ardougne_west/configs/fence.loc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/boss/BossFood.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-071cd24fd383821eace5"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_ardougne_west/configs/fence.loc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-24648c70416471063e68"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "9a5b0e1f466496a1a50e",
+      "candidate_id": "9f6eea4e8954c0718dc4",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1206,17 +1206,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/boss/BossOutingDefence.kt",
+      "path": "scripts/areas/area_ardougne_west/configs/jethick.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/boss/BossOutingDefence.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-9a5b0e1f466496a1a50e"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_ardougne_west/configs/jethick.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-9f6eea4e8954c0718dc4"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "a0c53ce6c67b909cf601",
+      "candidate_id": "03d46c6cda928f4dc49f",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1224,17 +1224,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/boss/BossOutingSpeechPool.kt",
+      "path": "scripts/areas/area_ardougne_west/configs/kilron.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/boss/BossOutingSpeechPool.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-a0c53ce6c67b909cf601"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_ardougne_west/configs/kilron.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-03d46c6cda928f4dc49f"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "a34de780d113d8a73d1a",
+      "candidate_id": "5f04cf4d0e5bab7d164f",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1242,17 +1242,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/boss/BossOutingTravel.kt",
+      "path": "scripts/areas/area_ardougne_west/configs/man.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/boss/BossOutingTravel.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-a34de780d113d8a73d1a"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_ardougne_west/configs/man.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-5f04cf4d0e5bab7d164f"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "a6f1698f305151886b38",
+      "candidate_id": "1128b36b89130fe6c6d9",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1260,17 +1260,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/boss/BossOutings.kt",
+      "path": "scripts/areas/area_ardougne_west/configs/manhole.loc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/boss/BossOutings.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-a6f1698f305151886b38"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_ardougne_west/configs/manhole.loc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-1128b36b89130fe6c6d9"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "becc8e0024a58043a706",
+      "candidate_id": "6cb7866eb594e8ef6b2a",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1278,17 +1278,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/boss/BossReadiness.kt",
+      "path": "scripts/areas/area_ardougne_west/configs/mourner.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/boss/BossReadiness.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-becc8e0024a58043a706"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_ardougne_west/configs/mourner.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-6cb7866eb594e8ef6b2a"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "177e822af0823690dafc",
+      "candidate_id": "8ff1b97eb4970174384c",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1296,17 +1296,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/boss/BossRecruitment.kt",
+      "path": "scripts/areas/area_ardougne_west/configs/nurse_sarah.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/boss/BossRecruitment.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-177e822af0823690dafc"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_ardougne_west/configs/nurse_sarah.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-8ff1b97eb4970174384c"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "ce4a658bc3a1a41b972a",
+      "candidate_id": "9b87cce12d121957c401",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1314,17 +1314,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/boss/BossTarget.kt",
+      "path": "scripts/areas/area_ardougne_west/configs/omart.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/boss/BossTarget.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-ce4a658bc3a1a41b972a"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_ardougne_west/configs/omart.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-9b87cce12d121957c401"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "2e7e4e3dc18e1120f9ff",
+      "candidate_id": "6621123e3ab8237ac496",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1332,17 +1332,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/boss/BossTripSupplies.kt",
+      "path": "scripts/areas/area_ardougne_west/configs/priest.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/boss/BossTripSupplies.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-2e7e4e3dc18e1120f9ff"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_ardougne_west/configs/priest.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-6621123e3ab8237ac496"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "1fdf8653b87f0c48b8e6",
+      "candidate_id": "e2b84f24f925ff3b05cf",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1350,17 +1350,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/boss/MoleTravelSupplies.kt",
+      "path": "scripts/areas/area_ardougne_west/configs/recruiter.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/boss/MoleTravelSupplies.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-1fdf8653b87f0c48b8e6"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_ardougne_west/configs/recruiter.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-e2b84f24f925ff3b05cf"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "60be740bc759904869e4",
+      "candidate_id": "d3d7c4ff75d30520e838",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1368,17 +1368,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/dsl/ActionContextInjectorReceiver.kt",
+      "path": "scripts/areas/area_ardougne_west/configs/woman.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/dsl/ActionContextInjectorReceiver.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-60be740bc759904869e4"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_ardougne_west/configs/woman.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-d3d7c4ff75d30520e838"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "c1dbf4def4874d8c9db9",
+      "candidate_id": "59841aabea89a3d7be03",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1386,17 +1386,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/dsl/BotInjectorWrapper.kt",
+      "path": "scripts/areas/area_barbarian_outpost/configs/barbarian_outpost.loc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/dsl/BotInjectorWrapper.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-c1dbf4def4874d8c9db9"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_barbarian_outpost/configs/barbarian_outpost.loc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-59841aabea89a3d7be03"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "107edba7e868c9dee4c3",
+      "candidate_id": "a8cd595d5eeae63f9ade",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1404,17 +1404,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/dsl/FilteredContextInjectorReceiver.kt",
+      "path": "scripts/areas/area_barbarian_outpost/configs/barbarian_outpost.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/dsl/FilteredContextInjectorReceiver.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-107edba7e868c9dee4c3"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_barbarian_outpost/configs/barbarian_outpost.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-a8cd595d5eeae63f9ade"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "5cd6aba0f8dad0a7b95a",
+      "candidate_id": "26abf78a06ba0831cab1",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1422,17 +1422,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/script/AbstractBotScript.kt",
+      "path": "scripts/areas/area_barbarian_village/configs/barbarian_village.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/script/AbstractBotScript.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-5cd6aba0f8dad0a7b95a"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_barbarian_village/configs/barbarian_village.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-26abf78a06ba0831cab1"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "b22ecb4b7b581a9f69bd",
+      "candidate_id": "d553b00ecdec57459d80",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1440,17 +1440,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/script/AlchemyPolicy.kt",
+      "path": "scripts/areas/area_brimhaven/configs/brimhaven.loc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/script/AlchemyPolicy.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-b22ecb4b7b581a9f69bd"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_brimhaven/configs/brimhaven.loc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-d553b00ecdec57459d80"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "1214b09056b6845de9a8",
+      "candidate_id": "8721b76da593224e476f",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1458,17 +1458,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/script/AlchemyShopOpportunities.kt",
+      "path": "scripts/areas/area_brimhaven/configs/brimhaven.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/script/AlchemyShopOpportunities.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-1214b09056b6845de9a8"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_brimhaven/configs/brimhaven.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-8721b76da593224e476f"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "8814c077a042a3ffbb21",
+      "candidate_id": "d6e1e4ed20234fedafbe",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1476,17 +1476,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/script/BotAim.kt",
+      "path": "scripts/areas/area_camelot/configs/camelot.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/script/BotAim.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-8814c077a042a3ffbb21"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_camelot/configs/camelot.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-d6e1e4ed20234fedafbe"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "82467313b276590290b0",
+      "candidate_id": "06d7fe3728719babc88b",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1494,17 +1494,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/script/BotDiary.kt",
+      "path": "scripts/areas/area_canifis/configs/canifis.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/script/BotDiary.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-82467313b276590290b0"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_canifis/configs/canifis.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-06d7fe3728719babc88b"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "bf31a4cc8881cd2308e1",
+      "candidate_id": "f37dbd7f1798e23db801",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1512,17 +1512,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/script/BotEscape.kt",
+      "path": "scripts/areas/area_canifis/configs/canifis.obj",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/script/BotEscape.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-bf31a4cc8881cd2308e1"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_canifis/configs/canifis.obj",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-f37dbd7f1798e23db801"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "be9b1189c4a5e84279e1",
+      "candidate_id": "a54f488c92bceddc51b0",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1530,17 +1530,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/script/BotGoals.kt",
+      "path": "scripts/areas/area_catherby/configs/catherby.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/script/BotGoals.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-be9b1189c4a5e84279e1"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_catherby/configs/catherby.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-a54f488c92bceddc51b0"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "0f62949885a63f440da2",
+      "candidate_id": "e470b410138dc995c458",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1548,17 +1548,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/script/BotPlaces.kt",
+      "path": "scripts/areas/area_combat_training/configs/combat_training_camp.loc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/script/BotPlaces.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-0f62949885a63f440da2"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_combat_training/configs/combat_training_camp.loc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-e470b410138dc995c458"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "6fe0eccf9892f59ee4a8",
+      "candidate_id": "2af7f4eab842bc04890a",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1566,17 +1566,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/script/BotScript.kt",
+      "path": "scripts/areas/area_combat_training/configs/combat_training_camp.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/script/BotScript.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-6fe0eccf9892f59ee4a8"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_combat_training/configs/combat_training_camp.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-2af7f4eab842bc04890a"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "633e36d30dabc9dde125",
+      "candidate_id": "021447f290913d363ba4",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1584,17 +1584,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/script/BotScriptData.kt",
+      "path": "scripts/areas/area_desert/configs/bedabincamp.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/script/BotScriptData.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-633e36d30dabc9dde125"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_desert/configs/bedabincamp.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-021447f290913d363ba4"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "5b033577b34182887daa",
+      "candidate_id": "096ca5105afcc57096e4",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1602,17 +1602,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/script/DynamicBotScript.kt",
+      "path": "scripts/areas/area_desert/configs/desert.loc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/script/DynamicBotScript.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-5b033577b34182887daa"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_desert/configs/desert.loc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-096ca5105afcc57096e4"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "2683691e01704a0f0d44",
+      "candidate_id": "56bc7e67ff237d6f3c57",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1620,17 +1620,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/script/EquipmentDropPlan.kt",
+      "path": "scripts/areas/area_desert/configs/desert.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/script/EquipmentDropPlan.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-2683691e01704a0f0d44"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_desert/configs/desert.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-56bc7e67ff237d6f3c57"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "3314908cb2eef7c0e0e5",
+      "candidate_id": "ab370f7b8958aa9c0ff0",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1638,17 +1638,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/script/InventoryBotScript.kt",
+      "path": "scripts/areas/area_desert/configs/shantaypass.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/script/InventoryBotScript.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-3314908cb2eef7c0e0e5"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_desert/configs/shantaypass.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-ab370f7b8958aa9c0ff0"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "8ae79effc92574e6bba8",
+      "candidate_id": "75fdb8883f30fbcb0688",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1656,17 +1656,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/script/InventoryProduction.kt",
+      "path": "scripts/areas/area_draynor/configs/draynor.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/script/InventoryProduction.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-8ae79effc92574e6bba8"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_draynor/configs/draynor.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-75fdb8883f30fbcb0688"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "69f3dc0529a2088b0cd5",
+      "candidate_id": "ca64a4dd0985a8e85040",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1674,17 +1674,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/script/MagicProduction.kt",
+      "path": "scripts/areas/area_edgeville/configs/edgeville.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/script/MagicProduction.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-69f3dc0529a2088b0cd5"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_edgeville/configs/edgeville.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-ca64a4dd0985a8e85040"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "ac0a983fdbc48cf996ab",
+      "candidate_id": "55246a645746b71f5a49",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1692,17 +1692,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/script/ProductionChainEconomics.kt",
+      "path": "scripts/areas/area_entrana/configs/entrana.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/script/ProductionChainEconomics.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-ac0a983fdbc48cf996ab"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_entrana/configs/entrana.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-55246a645746b71f5a49"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "6fa7475eb1154d58370f",
+      "candidate_id": "b782fa234f31bbcec8e0",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1710,17 +1710,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/script/ProductionEconomics.kt",
+      "path": "scripts/areas/area_falador/configs/dwarven_mine.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/script/ProductionEconomics.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-6fa7475eb1154d58370f"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_falador/configs/dwarven_mine.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-b782fa234f31bbcec8e0"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "e5556921185f44606b42",
+      "candidate_id": "350fd50d78a878b78121",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1728,17 +1728,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/script/ProductionMode.kt",
+      "path": "scripts/areas/area_falador/configs/falador.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/script/ProductionMode.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-e5556921185f44606b42"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_falador/configs/falador.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-350fd50d78a878b78121"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "549f057ee0671ad13ddb",
+      "candidate_id": "372a6196c9ce04772a80",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1746,17 +1746,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/script/ProductionPlan.kt",
+      "path": "scripts/areas/area_falador/configs/goblin_village/goblin_village.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/script/ProductionPlan.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-549f057ee0671ad13ddb"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_falador/configs/goblin_village/goblin_village.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-372a6196c9ce04772a80"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "d300ec6b28d617f0787a",
+      "candidate_id": "955b4a064a2df02def9d",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1764,17 +1764,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/script/ProductionSaleGuard.kt",
+      "path": "scripts/areas/area_fishing_platform/configs/fishing_platform.npc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/script/ProductionSaleGuard.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-d300ec6b28d617f0787a"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_fishing_platform/configs/fishing_platform.npc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-955b4a064a2df02def9d"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "4958d9f2c202bf477ea7",
+      "candidate_id": "6464d12c3a1889e806ee",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1782,17 +1782,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/script/ProfitGatheringGoal.kt",
+      "path": "scripts/areas/area_gnome/configs/brimstail_cave.loc",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/script/ProfitGatheringGoal.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-4958d9f2c202bf477ea7"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_gnome/configs/brimstail_cave.loc",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-6464d12c3a1889e806ee"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "b1d5b8d5eeb3d1be7237",
+      "candidate_id": "4c7303509f3eb1a70149",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1800,13 +1800,13 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "src/main/kotlin/api/api/bot/script/ReflexBotScript.kt",
+      "path": "scripts/areas/area_gnome/configs/child.obj",
       "playable_in_377": false,
-      "reference_url": "https://github.com/luna-rs/luna/blob/01ffabf98ec052f8f142beb3b41ff3d08d6086e2/src/main/kotlin/api/api/bot/script/ReflexBotScript.kt",
-      "source": "luna-rs/luna",
-      "source_commit_sha": "01ffabf98ec052f8f142beb3b41ff3d08d6086e2",
-      "status": "awaiting_agent_review",
-      "work_id": "377-b1d5b8d5eeb3d1be7237"
+      "reference_url": "https://github.com/LostCityRS/Content/blob/d774bf6b7167685f29d82a5b549112a1d13e4b7e/scripts/areas/area_gnome/configs/child.obj",
+      "source": "LostCityRS/Content",
+      "source_commit_sha": "d774bf6b7167685f29d82a5b549112a1d13e4b7e",
+      "status": "blocked_rights_review",
+      "work_id": "377-4c7303509f3eb1a70149"
     }
   ]
 }
