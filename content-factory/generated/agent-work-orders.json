@@ -1,13 +1,337 @@
 {
-  "candidate_pool": 4951,
-  "deduplicated_reference_versions": 1414,
-  "next_rotation_offset": 2654,
+  "candidate_pool": 5069,
+  "deduplicated_reference_versions": 1869,
+  "next_rotation_offset": 2754,
   "note": "Work orders only. Agents must implement and test; zero third-party assets copied.",
-  "raw_reference_versions": 6365,
-  "rotation_offset": 2554,
+  "raw_reference_versions": 6938,
+  "rotation_offset": 2654,
   "schema": 1,
   "target": "JoshRS local 377-wip",
   "tasks": [
+    {
+      "automatically_installed": false,
+      "candidate_id": "120dc6da4ec9af3d8bbf",
+      "implementation_instructions": [
+        "Verify licence and provenance; do not import Jagex-owned assets",
+        "Compare pinned 377 engine/content/client and local user customisations",
+        "Create or port only rights-cleared 377-compatible source scripts and configs",
+        "Repack and compile; test gameplay and save safety in the local client",
+        "Record verified proof or mark blocked; never claim untested work as ready"
+      ],
+      "path": "2006Scape Server/src/main/java/com/rs2/event/impl/CommandEvent.java",
+      "playable_in_377": false,
+      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/event/impl/CommandEvent.java",
+      "source": "2006-Scape/2006Scape",
+      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "status": "blocked_rights_review",
+      "work_id": "377-120dc6da4ec9af3d8bbf"
+    },
+    {
+      "automatically_installed": false,
+      "candidate_id": "61f65bb47d26c84feee3",
+      "implementation_instructions": [
+        "Verify licence and provenance; do not import Jagex-owned assets",
+        "Compare pinned 377 engine/content/client and local user customisations",
+        "Create or port only rights-cleared 377-compatible source scripts and configs",
+        "Repack and compile; test gameplay and save safety in the local client",
+        "Record verified proof or mark blocked; never claim untested work as ready"
+      ],
+      "path": "2006Scape Server/src/main/java/com/rs2/event/impl/DeveloperCommandEvent.java",
+      "playable_in_377": false,
+      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/event/impl/DeveloperCommandEvent.java",
+      "source": "2006-Scape/2006Scape",
+      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "status": "blocked_rights_review",
+      "work_id": "377-61f65bb47d26c84feee3"
+    },
+    {
+      "automatically_installed": false,
+      "candidate_id": "35c65c1f6e228aac2853",
+      "implementation_instructions": [
+        "Verify licence and provenance; do not import Jagex-owned assets",
+        "Compare pinned 377 engine/content/client and local user customisations",
+        "Create or port only rights-cleared 377-compatible source scripts and configs",
+        "Repack and compile; test gameplay and save safety in the local client",
+        "Record verified proof or mark blocked; never claim untested work as ready"
+      ],
+      "path": "2006Scape Server/src/main/java/com/rs2/event/impl/DialogueEvent.java",
+      "playable_in_377": false,
+      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/event/impl/DialogueEvent.java",
+      "source": "2006-Scape/2006Scape",
+      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "status": "blocked_rights_review",
+      "work_id": "377-35c65c1f6e228aac2853"
+    },
+    {
+      "automatically_installed": false,
+      "candidate_id": "2c2128fab37f3bd50ad5",
+      "implementation_instructions": [
+        "Verify licence and provenance; do not import Jagex-owned assets",
+        "Compare pinned 377 engine/content/client and local user customisations",
+        "Create or port only rights-cleared 377-compatible source scripts and configs",
+        "Repack and compile; test gameplay and save safety in the local client",
+        "Record verified proof or mark blocked; never claim untested work as ready"
+      ],
+      "path": "2006Scape Server/src/main/java/com/rs2/event/impl/DoorEvent.java",
+      "playable_in_377": false,
+      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/event/impl/DoorEvent.java",
+      "source": "2006-Scape/2006Scape",
+      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "status": "blocked_rights_review",
+      "work_id": "377-2c2128fab37f3bd50ad5"
+    },
+    {
+      "automatically_installed": false,
+      "candidate_id": "b1f7af99d1237a38e047",
+      "implementation_instructions": [
+        "Verify licence and provenance; do not import Jagex-owned assets",
+        "Compare pinned 377 engine/content/client and local user customisations",
+        "Create or port only rights-cleared 377-compatible source scripts and configs",
+        "Repack and compile; test gameplay and save safety in the local client",
+        "Record verified proof or mark blocked; never claim untested work as ready"
+      ],
+      "path": "2006Scape Server/src/main/java/com/rs2/event/impl/EmoteEvent.java",
+      "playable_in_377": false,
+      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/event/impl/EmoteEvent.java",
+      "source": "2006-Scape/2006Scape",
+      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "status": "blocked_rights_review",
+      "work_id": "377-b1f7af99d1237a38e047"
+    },
+    {
+      "automatically_installed": false,
+      "candidate_id": "b3d0bd4da4ab5af7b20c",
+      "implementation_instructions": [
+        "Verify licence and provenance; do not import Jagex-owned assets",
+        "Compare pinned 377 engine/content/client and local user customisations",
+        "Create or port only rights-cleared 377-compatible source scripts and configs",
+        "Repack and compile; test gameplay and save safety in the local client",
+        "Record verified proof or mark blocked; never claim untested work as ready"
+      ],
+      "path": "2006Scape Server/src/main/java/com/rs2/event/impl/ItemDropEvent.java",
+      "playable_in_377": false,
+      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/event/impl/ItemDropEvent.java",
+      "source": "2006-Scape/2006Scape",
+      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "status": "blocked_rights_review",
+      "work_id": "377-b3d0bd4da4ab5af7b20c"
+    },
+    {
+      "automatically_installed": false,
+      "candidate_id": "b85672f8d48b9be93fdc",
+      "implementation_instructions": [
+        "Verify licence and provenance; do not import Jagex-owned assets",
+        "Compare pinned 377 engine/content/client and local user customisations",
+        "Create or port only rights-cleared 377-compatible source scripts and configs",
+        "Repack and compile; test gameplay and save safety in the local client",
+        "Record verified proof or mark blocked; never claim untested work as ready"
+      ],
+      "path": "2006Scape Server/src/main/java/com/rs2/event/impl/ItemFirstClickEvent.java",
+      "playable_in_377": false,
+      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/event/impl/ItemFirstClickEvent.java",
+      "source": "2006-Scape/2006Scape",
+      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "status": "blocked_rights_review",
+      "work_id": "377-b85672f8d48b9be93fdc"
+    },
+    {
+      "automatically_installed": false,
+      "candidate_id": "7e700ac51abd279ad504",
+      "implementation_instructions": [
+        "Verify licence and provenance; do not import Jagex-owned assets",
+        "Compare pinned 377 engine/content/client and local user customisations",
+        "Create or port only rights-cleared 377-compatible source scripts and configs",
+        "Repack and compile; test gameplay and save safety in the local client",
+        "Record verified proof or mark blocked; never claim untested work as ready"
+      ],
+      "path": "2006Scape Server/src/main/java/com/rs2/event/impl/ItemOnGroundItemEvent.java",
+      "playable_in_377": false,
+      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/event/impl/ItemOnGroundItemEvent.java",
+      "source": "2006-Scape/2006Scape",
+      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "status": "blocked_rights_review",
+      "work_id": "377-7e700ac51abd279ad504"
+    },
+    {
+      "automatically_installed": false,
+      "candidate_id": "621be0b1c42ad59763bf",
+      "implementation_instructions": [
+        "Verify licence and provenance; do not import Jagex-owned assets",
+        "Compare pinned 377 engine/content/client and local user customisations",
+        "Create or port only rights-cleared 377-compatible source scripts and configs",
+        "Repack and compile; test gameplay and save safety in the local client",
+        "Record verified proof or mark blocked; never claim untested work as ready"
+      ],
+      "path": "2006Scape Server/src/main/java/com/rs2/event/impl/ItemOnItemEvent.java",
+      "playable_in_377": false,
+      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/event/impl/ItemOnItemEvent.java",
+      "source": "2006-Scape/2006Scape",
+      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "status": "blocked_rights_review",
+      "work_id": "377-621be0b1c42ad59763bf"
+    },
+    {
+      "automatically_installed": false,
+      "candidate_id": "78d5f15da97c3ae277c1",
+      "implementation_instructions": [
+        "Verify licence and provenance; do not import Jagex-owned assets",
+        "Compare pinned 377 engine/content/client and local user customisations",
+        "Create or port only rights-cleared 377-compatible source scripts and configs",
+        "Repack and compile; test gameplay and save safety in the local client",
+        "Record verified proof or mark blocked; never claim untested work as ready"
+      ],
+      "path": "2006Scape Server/src/main/java/com/rs2/event/impl/ItemOnNpcEvent.java",
+      "playable_in_377": false,
+      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/event/impl/ItemOnNpcEvent.java",
+      "source": "2006-Scape/2006Scape",
+      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "status": "blocked_rights_review",
+      "work_id": "377-78d5f15da97c3ae277c1"
+    },
+    {
+      "automatically_installed": false,
+      "candidate_id": "c6cbbc5e29364d24d578",
+      "implementation_instructions": [
+        "Verify licence and provenance; do not import Jagex-owned assets",
+        "Compare pinned 377 engine/content/client and local user customisations",
+        "Create or port only rights-cleared 377-compatible source scripts and configs",
+        "Repack and compile; test gameplay and save safety in the local client",
+        "Record verified proof or mark blocked; never claim untested work as ready"
+      ],
+      "path": "2006Scape Server/src/main/java/com/rs2/event/impl/ItemOnObjectEvent.java",
+      "playable_in_377": false,
+      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/event/impl/ItemOnObjectEvent.java",
+      "source": "2006-Scape/2006Scape",
+      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "status": "blocked_rights_review",
+      "work_id": "377-c6cbbc5e29364d24d578"
+    },
+    {
+      "automatically_installed": false,
+      "candidate_id": "ef5c1860d262b5c60053",
+      "implementation_instructions": [
+        "Verify licence and provenance; do not import Jagex-owned assets",
+        "Compare pinned 377 engine/content/client and local user customisations",
+        "Create or port only rights-cleared 377-compatible source scripts and configs",
+        "Repack and compile; test gameplay and save safety in the local client",
+        "Record verified proof or mark blocked; never claim untested work as ready"
+      ],
+      "path": "2006Scape Server/src/main/java/com/rs2/event/impl/ItemOnPlayerEvent.java",
+      "playable_in_377": false,
+      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/event/impl/ItemOnPlayerEvent.java",
+      "source": "2006-Scape/2006Scape",
+      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "status": "blocked_rights_review",
+      "work_id": "377-ef5c1860d262b5c60053"
+    },
+    {
+      "automatically_installed": false,
+      "candidate_id": "ab5a1cc663a7c9315293",
+      "implementation_instructions": [
+        "Verify licence and provenance; do not import Jagex-owned assets",
+        "Compare pinned 377 engine/content/client and local user customisations",
+        "Create or port only rights-cleared 377-compatible source scripts and configs",
+        "Repack and compile; test gameplay and save safety in the local client",
+        "Record verified proof or mark blocked; never claim untested work as ready"
+      ],
+      "path": "2006Scape Server/src/main/java/com/rs2/event/impl/ItemSecondClickEvent.java",
+      "playable_in_377": false,
+      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/event/impl/ItemSecondClickEvent.java",
+      "source": "2006-Scape/2006Scape",
+      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "status": "blocked_rights_review",
+      "work_id": "377-ab5a1cc663a7c9315293"
+    },
+    {
+      "automatically_installed": false,
+      "candidate_id": "c07c1428518b3df47a27",
+      "implementation_instructions": [
+        "Verify licence and provenance; do not import Jagex-owned assets",
+        "Compare pinned 377 engine/content/client and local user customisations",
+        "Create or port only rights-cleared 377-compatible source scripts and configs",
+        "Repack and compile; test gameplay and save safety in the local client",
+        "Record verified proof or mark blocked; never claim untested work as ready"
+      ],
+      "path": "2006Scape Server/src/main/java/com/rs2/event/impl/ItemThirdClickEvent.java",
+      "playable_in_377": false,
+      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/event/impl/ItemThirdClickEvent.java",
+      "source": "2006-Scape/2006Scape",
+      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "status": "blocked_rights_review",
+      "work_id": "377-c07c1428518b3df47a27"
+    },
+    {
+      "automatically_installed": false,
+      "candidate_id": "082c5de4857d7e54a83c",
+      "implementation_instructions": [
+        "Verify licence and provenance; do not import Jagex-owned assets",
+        "Compare pinned 377 engine/content/client and local user customisations",
+        "Create or port only rights-cleared 377-compatible source scripts and configs",
+        "Repack and compile; test gameplay and save safety in the local client",
+        "Record verified proof or mark blocked; never claim untested work as ready"
+      ],
+      "path": "2006Scape Server/src/main/java/com/rs2/event/impl/ItemWearEvent.java",
+      "playable_in_377": false,
+      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/event/impl/ItemWearEvent.java",
+      "source": "2006-Scape/2006Scape",
+      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "status": "blocked_rights_review",
+      "work_id": "377-082c5de4857d7e54a83c"
+    },
+    {
+      "automatically_installed": false,
+      "candidate_id": "b6c5860041d6d0d0ca7d",
+      "implementation_instructions": [
+        "Verify licence and provenance; do not import Jagex-owned assets",
+        "Compare pinned 377 engine/content/client and local user customisations",
+        "Create or port only rights-cleared 377-compatible source scripts and configs",
+        "Repack and compile; test gameplay and save safety in the local client",
+        "Record verified proof or mark blocked; never claim untested work as ready"
+      ],
+      "path": "2006Scape Server/src/main/java/com/rs2/event/impl/MagicOnItemEvent.java",
+      "playable_in_377": false,
+      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/event/impl/MagicOnItemEvent.java",
+      "source": "2006-Scape/2006Scape",
+      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "status": "blocked_rights_review",
+      "work_id": "377-b6c5860041d6d0d0ca7d"
+    },
+    {
+      "automatically_installed": false,
+      "candidate_id": "da5d72ebbc98bd9ffa22",
+      "implementation_instructions": [
+        "Verify licence and provenance; do not import Jagex-owned assets",
+        "Compare pinned 377 engine/content/client and local user customisations",
+        "Create or port only rights-cleared 377-compatible source scripts and configs",
+        "Repack and compile; test gameplay and save safety in the local client",
+        "Record verified proof or mark blocked; never claim untested work as ready"
+      ],
+      "path": "2006Scape Server/src/main/java/com/rs2/event/impl/ModeratorCommandEvent.java",
+      "playable_in_377": false,
+      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/event/impl/ModeratorCommandEvent.java",
+      "source": "2006-Scape/2006Scape",
+      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "status": "blocked_rights_review",
+      "work_id": "377-da5d72ebbc98bd9ffa22"
+    },
+    {
+      "automatically_installed": false,
+      "candidate_id": "c9008d9fbe3fa2ed3c23",
+      "implementation_instructions": [
+        "Verify licence and provenance; do not import Jagex-owned assets",
+        "Compare pinned 377 engine/content/client and local user customisations",
+        "Create or port only rights-cleared 377-compatible source scripts and configs",
+        "Repack and compile; test gameplay and save safety in the local client",
+        "Record verified proof or mark blocked; never claim untested work as ready"
+      ],
+      "path": "2006Scape Server/src/main/java/com/rs2/event/impl/NpcAttackEvent.java",
+      "playable_in_377": false,
+      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/event/impl/NpcAttackEvent.java",
+      "source": "2006-Scape/2006Scape",
+      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "status": "blocked_rights_review",
+      "work_id": "377-c9008d9fbe3fa2ed3c23"
+    },
     {
       "automatically_installed": false,
       "candidate_id": "aa3897f1c0688634d46a",
@@ -1483,330 +1807,6 @@
       "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
       "status": "blocked_rights_review",
       "work_id": "377-bd7b62d7cccfcc437353"
-    },
-    {
-      "automatically_installed": false,
-      "candidate_id": "9414577dc41f644d35a6",
-      "implementation_instructions": [
-        "Verify licence and provenance; do not import Jagex-owned assets",
-        "Compare pinned 377 engine/content/client and local user customisations",
-        "Create or port only rights-cleared 377-compatible source scripts and configs",
-        "Repack and compile; test gameplay and save safety in the local client",
-        "Record verified proof or mark blocked; never claim untested work as ready"
-      ],
-      "path": "2006Scape Server/src/main/java/com/rs2/game/content/minigames/trawler/Trawler.java",
-      "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/game/content/minigames/trawler/Trawler.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
-      "status": "blocked_rights_review",
-      "work_id": "377-9414577dc41f644d35a6"
-    },
-    {
-      "automatically_installed": false,
-      "candidate_id": "d47c1d05056858449e5e",
-      "implementation_instructions": [
-        "Verify licence and provenance; do not import Jagex-owned assets",
-        "Compare pinned 377 engine/content/client and local user customisations",
-        "Create or port only rights-cleared 377-compatible source scripts and configs",
-        "Repack and compile; test gameplay and save safety in the local client",
-        "Record verified proof or mark blocked; never claim untested work as ready"
-      ],
-      "path": "2006Scape Server/src/main/java/com/rs2/game/content/minigames/trawler/TrawlerWaitingRoom.java",
-      "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/game/content/minigames/trawler/TrawlerWaitingRoom.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
-      "status": "blocked_rights_review",
-      "work_id": "377-d47c1d05056858449e5e"
-    },
-    {
-      "automatically_installed": false,
-      "candidate_id": "1925016aa89b1f26f77b",
-      "implementation_instructions": [
-        "Verify licence and provenance; do not import Jagex-owned assets",
-        "Compare pinned 377 engine/content/client and local user customisations",
-        "Create or port only rights-cleared 377-compatible source scripts and configs",
-        "Repack and compile; test gameplay and save safety in the local client",
-        "Record verified proof or mark blocked; never claim untested work as ready"
-      ],
-      "path": "2006Scape Server/src/main/java/com/rs2/game/content/minigames/trawler/WaitingRoom.java",
-      "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/game/content/minigames/trawler/WaitingRoom.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
-      "status": "blocked_rights_review",
-      "work_id": "377-1925016aa89b1f26f77b"
-    },
-    {
-      "automatically_installed": false,
-      "candidate_id": "16f36078b91a1c4ac656",
-      "implementation_instructions": [
-        "Verify licence and provenance; do not import Jagex-owned assets",
-        "Compare pinned 377 engine/content/client and local user customisations",
-        "Create or port only rights-cleared 377-compatible source scripts and configs",
-        "Repack and compile; test gameplay and save safety in the local client",
-        "Record verified proof or mark blocked; never claim untested work as ready"
-      ],
-      "path": "2006Scape Server/src/main/java/com/rs2/game/content/quests/QuestAssistant.java",
-      "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/game/content/quests/QuestAssistant.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
-      "status": "blocked_rights_review",
-      "work_id": "377-16f36078b91a1c4ac656"
-    },
-    {
-      "automatically_installed": false,
-      "candidate_id": "a48cd13cb07d06662d4f",
-      "implementation_instructions": [
-        "Verify licence and provenance; do not import Jagex-owned assets",
-        "Compare pinned 377 engine/content/client and local user customisations",
-        "Create or port only rights-cleared 377-compatible source scripts and configs",
-        "Repack and compile; test gameplay and save safety in the local client",
-        "Record verified proof or mark blocked; never claim untested work as ready"
-      ],
-      "path": "2006Scape Server/src/main/java/com/rs2/game/content/quests/QuestRewards.java",
-      "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/game/content/quests/QuestRewards.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
-      "status": "blocked_rights_review",
-      "work_id": "377-a48cd13cb07d06662d4f"
-    },
-    {
-      "automatically_installed": false,
-      "candidate_id": "091a36d18a358d7f3d22",
-      "implementation_instructions": [
-        "Verify licence and provenance; do not import Jagex-owned assets",
-        "Compare pinned 377 engine/content/client and local user customisations",
-        "Create or port only rights-cleared 377-compatible source scripts and configs",
-        "Repack and compile; test gameplay and save safety in the local client",
-        "Record verified proof or mark blocked; never claim untested work as ready"
-      ],
-      "path": "2006Scape Server/src/main/java/com/rs2/game/content/quests/impl/BlackKnightsFortress.java",
-      "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/game/content/quests/impl/BlackKnightsFortress.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
-      "status": "blocked_rights_review",
-      "work_id": "377-091a36d18a358d7f3d22"
-    },
-    {
-      "automatically_installed": false,
-      "candidate_id": "c6872cf5bbc18383904f",
-      "implementation_instructions": [
-        "Verify licence and provenance; do not import Jagex-owned assets",
-        "Compare pinned 377 engine/content/client and local user customisations",
-        "Create or port only rights-cleared 377-compatible source scripts and configs",
-        "Repack and compile; test gameplay and save safety in the local client",
-        "Record verified proof or mark blocked; never claim untested work as ready"
-      ],
-      "path": "2006Scape Server/src/main/java/com/rs2/game/content/quests/impl/DoricsQuest.java",
-      "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/game/content/quests/impl/DoricsQuest.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
-      "status": "blocked_rights_review",
-      "work_id": "377-c6872cf5bbc18383904f"
-    },
-    {
-      "automatically_installed": false,
-      "candidate_id": "c20e3607e8fe846efbd6",
-      "implementation_instructions": [
-        "Verify licence and provenance; do not import Jagex-owned assets",
-        "Compare pinned 377 engine/content/client and local user customisations",
-        "Create or port only rights-cleared 377-compatible source scripts and configs",
-        "Repack and compile; test gameplay and save safety in the local client",
-        "Record verified proof or mark blocked; never claim untested work as ready"
-      ],
-      "path": "2006Scape Server/src/main/java/com/rs2/game/content/quests/impl/GertrudesCat.java",
-      "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/game/content/quests/impl/GertrudesCat.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
-      "status": "blocked_rights_review",
-      "work_id": "377-c20e3607e8fe846efbd6"
-    },
-    {
-      "automatically_installed": false,
-      "candidate_id": "bfec2eaa43b575a8ecf3",
-      "implementation_instructions": [
-        "Verify licence and provenance; do not import Jagex-owned assets",
-        "Compare pinned 377 engine/content/client and local user customisations",
-        "Create or port only rights-cleared 377-compatible source scripts and configs",
-        "Repack and compile; test gameplay and save safety in the local client",
-        "Record verified proof or mark blocked; never claim untested work as ready"
-      ],
-      "path": "2006Scape Server/src/main/java/com/rs2/game/content/quests/impl/ImpCatcher.java",
-      "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/game/content/quests/impl/ImpCatcher.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
-      "status": "blocked_rights_review",
-      "work_id": "377-bfec2eaa43b575a8ecf3"
-    },
-    {
-      "automatically_installed": false,
-      "candidate_id": "d2246f2c9837393e9618",
-      "implementation_instructions": [
-        "Verify licence and provenance; do not import Jagex-owned assets",
-        "Compare pinned 377 engine/content/client and local user customisations",
-        "Create or port only rights-cleared 377-compatible source scripts and configs",
-        "Repack and compile; test gameplay and save safety in the local client",
-        "Record verified proof or mark blocked; never claim untested work as ready"
-      ],
-      "path": "2006Scape Server/src/main/java/com/rs2/game/content/quests/impl/KnightsSword.java",
-      "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/game/content/quests/impl/KnightsSword.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
-      "status": "blocked_rights_review",
-      "work_id": "377-d2246f2c9837393e9618"
-    },
-    {
-      "automatically_installed": false,
-      "candidate_id": "a5f65c9f9a439a09e371",
-      "implementation_instructions": [
-        "Verify licence and provenance; do not import Jagex-owned assets",
-        "Compare pinned 377 engine/content/client and local user customisations",
-        "Create or port only rights-cleared 377-compatible source scripts and configs",
-        "Repack and compile; test gameplay and save safety in the local client",
-        "Record verified proof or mark blocked; never claim untested work as ready"
-      ],
-      "path": "2006Scape Server/src/main/java/com/rs2/game/content/quests/impl/LostCity.java",
-      "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/game/content/quests/impl/LostCity.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
-      "status": "blocked_rights_review",
-      "work_id": "377-a5f65c9f9a439a09e371"
-    },
-    {
-      "automatically_installed": false,
-      "candidate_id": "c4fdf7b66bdba12eab2f",
-      "implementation_instructions": [
-        "Verify licence and provenance; do not import Jagex-owned assets",
-        "Compare pinned 377 engine/content/client and local user customisations",
-        "Create or port only rights-cleared 377-compatible source scripts and configs",
-        "Repack and compile; test gameplay and save safety in the local client",
-        "Record verified proof or mark blocked; never claim untested work as ready"
-      ],
-      "path": "2006Scape Server/src/main/java/com/rs2/game/content/quests/impl/PiratesTreasure.java",
-      "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/game/content/quests/impl/PiratesTreasure.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
-      "status": "blocked_rights_review",
-      "work_id": "377-c4fdf7b66bdba12eab2f"
-    },
-    {
-      "automatically_installed": false,
-      "candidate_id": "e54b421f25270e11ab32",
-      "implementation_instructions": [
-        "Verify licence and provenance; do not import Jagex-owned assets",
-        "Compare pinned 377 engine/content/client and local user customisations",
-        "Create or port only rights-cleared 377-compatible source scripts and configs",
-        "Repack and compile; test gameplay and save safety in the local client",
-        "Record verified proof or mark blocked; never claim untested work as ready"
-      ],
-      "path": "2006Scape Server/src/main/java/com/rs2/game/content/quests/impl/RestlessGhost.java",
-      "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/game/content/quests/impl/RestlessGhost.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
-      "status": "blocked_rights_review",
-      "work_id": "377-e54b421f25270e11ab32"
-    },
-    {
-      "automatically_installed": false,
-      "candidate_id": "18142c3bb12584b497c8",
-      "implementation_instructions": [
-        "Verify licence and provenance; do not import Jagex-owned assets",
-        "Compare pinned 377 engine/content/client and local user customisations",
-        "Create or port only rights-cleared 377-compatible source scripts and configs",
-        "Repack and compile; test gameplay and save safety in the local client",
-        "Record verified proof or mark blocked; never claim untested work as ready"
-      ],
-      "path": "2006Scape Server/src/main/java/com/rs2/game/content/quests/impl/RomeoJuliet.java",
-      "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/game/content/quests/impl/RomeoJuliet.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
-      "status": "blocked_rights_review",
-      "work_id": "377-18142c3bb12584b497c8"
-    },
-    {
-      "automatically_installed": false,
-      "candidate_id": "eaf7a7f133c45ee14795",
-      "implementation_instructions": [
-        "Verify licence and provenance; do not import Jagex-owned assets",
-        "Compare pinned 377 engine/content/client and local user customisations",
-        "Create or port only rights-cleared 377-compatible source scripts and configs",
-        "Repack and compile; test gameplay and save safety in the local client",
-        "Record verified proof or mark blocked; never claim untested work as ready"
-      ],
-      "path": "2006Scape Server/src/main/java/com/rs2/game/content/quests/impl/RuneMysteries.java",
-      "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/game/content/quests/impl/RuneMysteries.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
-      "status": "blocked_rights_review",
-      "work_id": "377-eaf7a7f133c45ee14795"
-    },
-    {
-      "automatically_installed": false,
-      "candidate_id": "4ead308b432e87ada493",
-      "implementation_instructions": [
-        "Verify licence and provenance; do not import Jagex-owned assets",
-        "Compare pinned 377 engine/content/client and local user customisations",
-        "Create or port only rights-cleared 377-compatible source scripts and configs",
-        "Repack and compile; test gameplay and save safety in the local client",
-        "Record verified proof or mark blocked; never claim untested work as ready"
-      ],
-      "path": "2006Scape Server/src/main/java/com/rs2/game/content/quests/impl/SheepShearer.java",
-      "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/game/content/quests/impl/SheepShearer.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
-      "status": "blocked_rights_review",
-      "work_id": "377-4ead308b432e87ada493"
-    },
-    {
-      "automatically_installed": false,
-      "candidate_id": "81f502bf93f14dc62489",
-      "implementation_instructions": [
-        "Verify licence and provenance; do not import Jagex-owned assets",
-        "Compare pinned 377 engine/content/client and local user customisations",
-        "Create or port only rights-cleared 377-compatible source scripts and configs",
-        "Repack and compile; test gameplay and save safety in the local client",
-        "Record verified proof or mark blocked; never claim untested work as ready"
-      ],
-      "path": "2006Scape Server/src/main/java/com/rs2/game/content/quests/impl/ShieldArrav.java",
-      "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/game/content/quests/impl/ShieldArrav.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
-      "status": "blocked_rights_review",
-      "work_id": "377-81f502bf93f14dc62489"
-    },
-    {
-      "automatically_installed": false,
-      "candidate_id": "220f7fdda847badaa710",
-      "implementation_instructions": [
-        "Verify licence and provenance; do not import Jagex-owned assets",
-        "Compare pinned 377 engine/content/client and local user customisations",
-        "Create or port only rights-cleared 377-compatible source scripts and configs",
-        "Repack and compile; test gameplay and save safety in the local client",
-        "Record verified proof or mark blocked; never claim untested work as ready"
-      ],
-      "path": "2006Scape Server/src/main/java/com/rs2/game/content/quests/impl/VampyreSlayer.java",
-      "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/game/content/quests/impl/VampyreSlayer.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
-      "status": "blocked_rights_review",
-      "work_id": "377-220f7fdda847badaa710"
     }
   ]
 }
