@@ -313,6 +313,23 @@ Use `implementation_status` as a triage field; it is currently `NOT_STARTED_OR_N
 **Likely paths:** `research/rs377/`, `content-patches/rs377/`, `tools/rs377-npc-dialogue-audit/`.  
 **Evidence gate:** source/automated checks; a *real disposable player and save/relog test* for gameplay state, then reviewed promotion.
 
+**JR-037 numbered execution checklist (1 January 2027).** Stable subtasks of this existing task, not a new roadmap. Completion requires a justified final source classification for all 673 candidates; ordinary live client interaction testing is JR-038.
+
+| Subtask | Status | Deliverable / evidence |
+| --- | --- | --- |
+| JR-037.01 | VERIFIED | Reconcile all 673 original symbols with the dated NPC audit, quest cross-reference and existing candidate CSV; no missing or duplicate rows. |
+| JR-037.02 | VERIFIED | Check pinned NPC ID, definition and Talk-to option for all 673 against the revision-377 pack and configs. |
+| JR-037.03 | VERIFIED | Review all 21 pinned NPC configuration files (base plus 20 overrides) for applicable changes to candidate options, categories and morph links. |
+| JR-037.04 | VERIFIED | Assign each of the 673 rows an evidence-backed primary triage classification, reason and next check; commit and read back the existing register. Evidence: commit 2867eec167d9e7a0f87b6cd6d68ef7110cde6007. |
+| JR-037.05 | PARTIAL | Resolve direct, approach, inherited category and global fallback handlers against complete pinned source; pinned dispatch order and separate shop Trade handler reviewed, full trigger inventory and no-op analysis outstanding. |
+| JR-037.06 | PARTIAL | Resolve 103 primary morph candidates and any other morph-dependent interactions by reachable state, parent/child option visibility and actual dispatch; initial links recorded. |
+| JR-037.07 | PARTIAL | Resolve static/dynamic spawn, cutscene, instance and random-event contexts; historical spawn evidence recorded, script-driven reachability and intentional exclusions outstanding. |
+| JR-037.08 | PARTIAL | Resolve quest context, alternate services/activities and intentional no-op cases; initial quest/service classifications recorded, precise source-stage/interaction contracts outstanding. |
+| JR-037.09 | BLOCKED | Reconcile pinned findings with the exact selected private customised source and loaded script pack using read-only evidence; direct authorised host access is not available in the current chat. Do not restart or modify production to collect this evidence. Continue independent pinned-source work first. |
+| JR-037.10 | OPEN | Reconcile every row into a justified final disposition, verify denominator and evidence, update existing audit/roadmap, and hand off actual normal-client checks to JR-038. |
+
+Current count: 4 verified, 4 partial, 1 blocked, 1 open (6 remaining). These statuses describe subtasks, not the number of working NPCs.
+
 ### JR-038 — Verify 487 statically spawned NPC dialogue candidates
 
 **Phase:** P3 · **Priority:** P1 · **Size:** M (low-confidence initial estimate) · **Dependencies:** JR-037, JR-033  
