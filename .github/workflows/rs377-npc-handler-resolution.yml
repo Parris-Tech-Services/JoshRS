@@ -1,0 +1,47 @@
+name: JR-037 pinned NPC handler resolution
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/rs377-npc-dialogue-audit/resolve-pinned-handlers.mjs'
+      - '.github/workflows/rs377-npc-handler-resolution.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  resolve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify synthetic handler precedence and no-op fixtures
+        run: node tools/rs377-npc-dialogue-audit/resolve-pinned-handlers.mjs --self-test
+      - name: Read exact pinned public script and NPC configuration sources
+        uses: actions/checkout@v7
+        with:
+          repository: LostCityRS/Content
+          ref: 44eab09081ef0f6c5f3eaabd1897a588ad7d9e50
+          path: .jr037-reference
+          persist-credentials: false
+          sparse-checkout: |
+            /scripts/
+            /pack/npc.pack
+          sparse-checkout-cone-mode: false
+      - name: Resolve all 673 candidate handlers (metadata only)
+        run: |
+          node tools/rs377-npc-dialogue-audit/resolve-pinned-handlers.mjs \
+            --content .jr037-reference \
+            --audit research/rs377/npc_dialogue_audit_2026-11-08.json \
+            --output "$RUNNER_TEMP/jr037-handler-report.json"
+      - name: Publish metadata report only
+        uses: actions/upload-artifact@v7
+        with:
+          name: jr037-handler-metadata
+          path: ${{ runner.temp }}/jr037-handler-report.json
+          retention-days: 3
+          if-no-files-found: error
