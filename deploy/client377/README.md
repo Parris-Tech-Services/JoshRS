@@ -29,9 +29,9 @@ The resulting private archive includes a runtime, executable JAR, launch/install
 
 ## Installation prototype
 
-On enrolled Linux x64 test hardware, verify the outer archive hash using the trusted checksum before extraction, extract to a fresh directory, then execute the enclosed `install.sh`. The installer verifies file hashes, installs a per-user versioned release under `~/.local/share/joshrs377`, and adds a separate **JoshRS 377 (Portable)** application menu shortcut. It does not touch `~/Games/JoshRS` or system Java. Launch uses the bundled Java directly, not Gradle or Git. Diagnostic output is appended to `~/.local/state/joshrs377/client.log` (private permissions for new files; log rotation remains future work).
+On Linux x64 test hardware connected to the trusted home LAN, verify the outer archive hash using the trusted checksum before extraction, extract to a fresh directory, then execute the enclosed `install.sh`. The installer verifies file hashes, installs a per-user versioned release under `~/.local/share/joshrs377`, and adds a separate **JoshRS 377 (Portable)** application menu shortcut. It does not touch `~/Games/JoshRS` or system Java. Launch uses the bundled Java directly, not Gradle or Git. Diagnostic output is appended to `~/.local/state/joshrs377/client.log` (private permissions for new files; log rotation remains future work).
 
-This is deliberately a separate test installation. No root privileges, SSH, package-manager changes or firewall changes are needed on the client. It does not grant a device server access; existing LAN enrolment stays enforced. A true browser-to-click installer, signed releases, safe discovery, uninstall, update/rollback UI and Windows/macOS remain open.
+This is deliberately a separate test installation. No root privileges, SSH, package-manager changes or firewall changes are needed on the client. It does not change server access rules. The owner's 1 January 2027 policy is trusted home LAN access without per-device enrolment; until the live firewall is updated, the previous two-device rules remain in place. Keep game-account authentication and block non-LAN/internal-service access. A true browser-to-click installer, signed releases, safe discovery, uninstall, update/rollback UI and Windows/macOS remain open.
 
 ## Repeatable fixture test
 
