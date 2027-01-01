@@ -3,7 +3,7 @@
 // Never write into a selected live Content checkout or publish generated output.
 import { createHash } from 'node:crypto';
 import { readFileSync, readdirSync, realpathSync, writeFileSync } from 'node:fs';
-import { dirname, join, relative, resolve, isAbsolute } from 'node:path';
+import { basename, dirname, join, relative, resolve, isAbsolute, sep } from 'node:path';
 import { parseArgs } from 'node:util';
 import { pathToFileURL } from 'node:url';
 
@@ -34,6 +34,7 @@ function pinnedFile(root, path, expected) {
 }
 
 function scanHeaders(dir, headers = []) {
+  if (realpathSync(dir) !== dir) throw new Error('Noncanonical scripts directory; incomplete scan');
   for (const entry of readdirSync(dir, {withFileTypes:true})) {
     const p = join(dir, entry.name);
     if (entry.isSymbolicLink()) throw new Error('Symlink in scripts; incomplete scan');
@@ -54,9 +55,9 @@ function main() {
     throw new Error('Require --content isolated-source --out private-new-file.rs2 --rights-reviewed --dispatch-reviewed');
   }
   const root = realpathSync(v.content);
-  const out = join(realpathSync(dirname(resolve(v.out))), resolve(v.out).split(/[\\/]/).pop());
+  const out = join(realpathSync(dirname(resolve(v.out))), basename(resolve(v.out)));
   const rel = relative(root,out);
-  if (!rel || (!rel.startsWith('..') && !isAbsolute(rel))) throw new Error('Output must be outside source tree');
+  if (!rel || (rel !== '..' && !rel.startsWith('..' + sep) && !isAbsolute(rel))) throw new Error('Output must be outside source tree');
   const source = pinnedFile(root,SCRIPT,SCRIPT_BLOB);
   pinnedFile(root,MAP,MAP_BLOB);
   const pack = readFileSync(join(root,'pack/npc.pack'),'utf8').split(/\r?\n/);
