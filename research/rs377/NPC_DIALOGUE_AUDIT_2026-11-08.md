@@ -678,3 +678,16 @@
 ## 4. Dynamic / Cutscene / Unspawned `Talk-to` NPC Definitions
 
 The remaining definitions are cutscene actors, instanced quest spawns, or unspawned morph variants catalogued in `research/rs377/npc_dialogue_audit_2026-11-08.json`.
+
+
+## 5. JR-037–038 first interaction repair candidate — 1 January 2027
+
+Owner prioritises meaningful authentic NPC interactions in the existing private 377 game over additional installer work. Continue issue #36; do not create a parallel candidate registry.
+
+**Two source-gap candidates investigated:** NPC 2730 `shipmonk2_b` (2835,3336) and 2731 `shipmonk2_c` (2839,3335). The pinned upstream [map m44_52](https://github.com/LostCityRS/Content/blob/44eab09081ef0f6c5f3eaabd1897a588ad7d9e50/maps/m44_52.jm2) also places NPC 658 `shipmonk2` at (2830,3335). The existing [return-sailing handler](https://github.com/LostCityRS/Content/blob/44eab09081ef0f6c5f3eaabd1897a588ad7d9e50/scripts/areas/area_entrana/scripts/monk_of_entrana.rs2) provides a choice to return to Port Sarim or decline. The two variants were listed as unhandled by this dated audit; their actual selected runtime dispatch is not yet verified. Do not confuse the outbound Port Sarim equipment restrictions with the return trip.
+
+**Implementation prepared:** [private candidate generator](../../tools/rs377-npc-dialogue-audit/prepare-entrana-return.mjs) (source commit 0a3bc2c1c443b39d41e0609ad6b1183a39eb118d, path-hardening follow-up 228256b81002bcd9715af3c5985342b8e856f721). It requires pinned source/map Git blob identities, NPC pack mappings, an explicit rights and dispatch review, no existing competing direct/approach trigger, and no procedure-name collision. It prepares a new review file outside the source tree and never changes the active world. It refactors the existing local dialogue body into a shared procedure with three entry points; no historical dialogue transcript or protected game assets are checked into this repository. The actual morph/category resolution must be checked before using the candidate; the reviewed flags alone do not prove that check.
+
+**Evidence:** nine synthetic transformation assertions passed in the implementation session (three wrapper/unchanged body/single sailing assertions plus six rejection cases); [seven reproducible test cases](../../tools/rs377-npc-dialogue-audit/prepare-entrana-return.test.mjs) committed at 21b76379a22819fdb4146cb3f8416cb977e78e0f. Native RuneScript compilation, actual local source preflight, normal player clicks, correct acceptance/decline behaviour, sailing destination and both player persistence remain unverified. Two candidate definitions investigated and a candidate generator prepared; zero newly playable NPCs certified. Do not change the historical audit denominator or mark JR-037/038 complete.
+
+**Next agent-owned action:** check active authorised private source against the exact pinned candidate, including category/morph/default dispatch and rights review, compile a disposable copy and verify each NPC's real interaction. Do not ask the owner to reinstall working clients or restart the family world to test a candidate. Continue source-backed fixes in bounded useful batches; preserve working NPCs.
