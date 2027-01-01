@@ -691,3 +691,29 @@ Owner prioritises meaningful authentic NPC interactions in the existing private 
 **Evidence:** nine synthetic transformation assertions passed in the implementation session (three wrapper/unchanged body/single sailing assertions plus six rejection cases); [seven reproducible test cases](../../tools/rs377-npc-dialogue-audit/prepare-entrana-return.test.mjs) committed at 21b76379a22819fdb4146cb3f8416cb977e78e0f. Native RuneScript compilation, actual local source preflight, normal player clicks, correct acceptance/decline behaviour, sailing destination and both player persistence remain unverified. Two candidate definitions investigated and a candidate generator prepared; zero newly playable NPCs certified. Do not change the historical audit denominator or mark JR-037/038 complete.
 
 **Next agent-owned action:** check active authorised private source against the exact pinned candidate, including category/morph/default dispatch and rights review, compile a disposable copy and verify each NPC's real interaction. Do not ask the owner to reinstall working clients or restart the family world to test a candidate. Continue source-backed fixes in bounded useful batches; preserve working NPCs.
+
+
+## 6. JR-037 candidate-by-candidate classification — 1 January 2027
+
+**Status: classification register complete (673/673); JR-037 remains PARTIAL for final dispatch/role resolution.** Existing [673-row candidate register](../parity/data/rev377_673_npc_talkto_candidates_2026-11-08.csv) was updated in commit [2867eec](https://github.com/Parris-Tech-Services/JoshRS/commit/2867eec167d9e7a0f87b6cd6d68ef7110cde6007). Every original row was retained and four dated triage/evidence/next-verification columns appended. Read-back matched written contents; 673 unique historical symbols cross-referenced against the quest queue, 673 pinned config matches, 673 pinned ID matches and 673 pinned Talk-to option matches. Reviewed all 21 pinned .npc files (base and 20 overrides; applicable override fields checked), npc.pack, historical spawn and quest metadata, and pinned engine dispatch. The full current private content/packed scripts were not available, so this is not a new live-world or all-handler scan.
+
+| Primary triage classification | Candidates |
+|---|---:|
+| Quest context | 164 |
+| Morph dispatch | 103 |
+| No static spawn | 146 |
+| Static Talk-to source gap candidate | 144 |
+| Other alternate option | 30 |
+| Service option | 27 |
+| Category handler | 7 |
+| Explicit cutscene actor | 11 |
+| Random event | 28 |
+| Transport/activity | 11 |
+| Entrana return-ferry candidates | 2 |
+| **Total** | **673** |
+
+These are mutually exclusive primary review dispositions, not mutually exclusive NPC roles or a count of confirmed bugs. A morph can also be a quest or cutscene actor, for example. The quest cross-reference uses symbol/role heuristics and requires stage confirmation. Historical spawn counts are not fresh reachability proof.
+
+Pinned engine [OpNpcHandler](https://github.com/LostCityRS/Engine-TS/blob/b5ac859b47915afb545e60e4c1208f25d43cb3fb/src/network/game/client/handler/OpNpcHandler.ts) checks morph-dependent option visibility; [Player](https://github.com/LostCityRS/Engine-TS/blob/b5ac859b47915afb545e60e4c1208f25d43cb3fb/src/engine/entity/Player.ts#L986-L1052) resolves target type/category for operation/approach; [ScriptProvider](https://github.com/LostCityRS/Engine-TS/blob/b5ac859b47915afb545e60e4c1208f25d43cb3fb/src/engine/script/ScriptProvider.ts) selects type-specific, then category, then global triggers. The pinned [shop script](https://github.com/LostCityRS/Content/blob/44eab09081ef0f6c5f3eaabd1897a588ad7d9e50/scripts/shop/scripts/shop.rs2#L1-L21) explicitly implements category Trade at option 3. That is evidence of a separate service for the seven shop category candidates, not proof of their Talk-to dialogue. Preserve working services.
+
+**Outstanding:** verify complete selected private content source and loaded pack, global/category/approach triggers, morph states, dynamic spawns, no-op/cutscene intent, and actual role-specific interaction requirements; reconcile each row as existing handler, intentionally noninteractive, missing handler, or other justified disposition. JR-038 separately verifies reachable NPCs through normal client interaction. Do not count the 673 triaged records as 673 repaired NPCs. Highest-value next check: two Entrana variants plus seven existing shop-category cases; then populated quest/transport/service NPCs.
