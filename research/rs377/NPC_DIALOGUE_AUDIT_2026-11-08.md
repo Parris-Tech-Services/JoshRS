@@ -717,3 +717,27 @@ These are mutually exclusive primary review dispositions, not mutually exclusive
 Pinned engine [OpNpcHandler](https://github.com/LostCityRS/Engine-TS/blob/b5ac859b47915afb545e60e4c1208f25d43cb3fb/src/network/game/client/handler/OpNpcHandler.ts) checks morph-dependent option visibility; [Player](https://github.com/LostCityRS/Engine-TS/blob/b5ac859b47915afb545e60e4c1208f25d43cb3fb/src/engine/entity/Player.ts#L986-L1052) resolves target type/category for operation/approach; [ScriptProvider](https://github.com/LostCityRS/Engine-TS/blob/b5ac859b47915afb545e60e4c1208f25d43cb3fb/src/engine/script/ScriptProvider.ts) selects type-specific, then category, then global triggers. The pinned [shop script](https://github.com/LostCityRS/Content/blob/44eab09081ef0f6c5f3eaabd1897a588ad7d9e50/scripts/shop/scripts/shop.rs2#L1-L21) explicitly implements category Trade at option 3. That is evidence of a separate service for the seven shop category candidates, not proof of their Talk-to dialogue. Preserve working services.
 
 **Outstanding:** verify complete selected private content source and loaded pack, global/category/approach triggers, morph states, dynamic spawns, no-op/cutscene intent, and actual role-specific interaction requirements; reconcile each row as existing handler, intentionally noninteractive, missing handler, or other justified disposition. JR-038 separately verifies reachable NPCs through normal client interaction. Do not count the 673 triaged records as 673 repaired NPCs. Highest-value next check: two Entrana variants plus seven existing shop-category cases; then populated quest/transport/service NPCs.
+
+
+## 7. JR-037.05 — Complete pinned Talk-to handler resolution (1 January 2027)
+
+**VERIFIED COMPLETE, pinned source scope.** The [resolver](../../tools/rs377-npc-dialogue-audit/resolve-pinned-handlers.mjs) ran successfully against the exact Content revision 44eab09081ef0f6c5f3eaabd1897a588ad7d9e50 in [GitHub Actions run 53116410710](https://github.com/Parris-Tech-Services/JoshRS/actions/runs/53116410710). It verifies tracked Git blob identities, uses complete script/config coverage, masks dialogue text/comments, indexes trigger declarations, selects type/category/global matches separately for operation and approach, checks literal/delegated no-op and dialogue-body signals conservatively, and publishes metadata only.
+
+| Evidence | Result |
+| --- | ---: |
+| Synthetic regression assertions | 10 passed |
+| Pinned script files scanned | 1,381 |
+| Pinned NPC configuration files scanned | 21 |
+| Distinct script headers | 10,951 |
+| Non-UTF8 files | 0 |
+| Original candidates checked | 673 |
+| Candidates with matching OPNPC1/APNPC1 handlers | 0 |
+| Candidates with separate alternate-option handlers | 59 |
+| Option 2 handler candidates | 52 |
+| Option 3 handler candidates | 7 |
+
+The only global NPC trigger keys found were `apnpc2,_` and `opnpc2,_`. No candidate's own type/category/global lookup matched a Talk-to operation or approach handler; there were therefore no matched Talk-to bodies to classify as literal or delegated no-ops. This does not prove all 673 are bugs: morph-dependent dispatch, actual spawn/quest context, intentional behaviour and local customisations remain separate tasks. Alternate-option handlers include global combat, seven category shop services, and a type-specific option 2 dialogue delegate for Ungadulu. Preserve these interactions. The resolver does not claim to prove arbitrary delegated logic, native compilation or live gameplay.
+
+All 673 rows and the 59 alternate-option handler reference sets are retained in the [existing candidate CSV](../parity/data/rev377_673_npc_talkto_candidates_2026-11-08.csv), committed at [eda02e2](https://github.com/Parris-Tech-Services/JoshRS/commit/eda02e22042ae76f1b35e2deedef75692ddd7cad) and read back exactly. The workflow emitted only source metadata and a short-lived metadata artifact. No private runtime, source dialogue, protected assets or player saves were published or changed.
+
+**Next:** JR-037.06, resolve morph-dependent reachable NPC states and their actual dispatch. JR-037.09 remains blocked on direct access to the selected customised host; JR-038 remains normal-client verification.
