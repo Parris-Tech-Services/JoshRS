@@ -71,8 +71,24 @@ if ($Role -eq 'Server') {
         Push-Location -LiteralPath $s.engine
         try {
             Write-Host "Starting JoshRS revision 377 on TCP $($s.gamePort); press Ctrl+C to stop gracefully."
-            & npm.cmd run quickstart
-            if ($LASTEXITCODE -ne 0) { throw "Server exited with code $LASTEXITCODE" }
+            # JRC-006: Minecraft-first CPU scheduling. Windows child processes
+            # inherit BelowNormal when no explicit priority class is requested.
+            # Scope this to the server launcher; never change system-wide Node/Java.
+            $launcherProcess = [System.Diagnostics.Process]::GetCurrentProcess()
+            $previousPriority = $launcherProcess.PriorityClass
+            try {
+                $launcherProcess.PriorityClass = [System.Diagnostics.ProcessPriorityClass]::BelowNormal
+                $launcherProcess.Refresh()
+                if ($launcherProcess.PriorityClass -ne 'BelowNormal') {
+                    throw 'Could not establish JoshRS BelowNormal CPU priority.'
+                }
+                Write-Host 'Minecraft-first CPU priority: BelowNormal (server launcher and default-inheriting children).'
+                & npm.cmd run quickstart
+                if ($LASTEXITCODE -ne 0) { throw "Server exited with code $LASTEXITCODE" }
+            } finally {
+                $launcherProcess.PriorityClass = $previousPriority
+                $launcherProcess.Dispose()
+            }
         } finally { Pop-Location }
     } finally {
         if ($acquired) { $mutex.ReleaseMutex() }
