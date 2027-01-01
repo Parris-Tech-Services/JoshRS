@@ -305,6 +305,8 @@ Use `implementation_status` as a triage field; it is currently `NOT_STARTED_OR_N
 
 ### JR-037 — Classify 673 NPC Talk-to handler candidates
 
+**Execution checkpoint — 1 January 2027: PARTIALLY COMPLETE.** All 673 candidate records now have individual source-backed triage dispositions and next checks in the [existing register](data/rev377_673_npc_talkto_candidates_2026-11-08.csv), committed at `2867eec167d9e7a0f87b6cd6d68ef7110cde6007` and read-back verified. All 673 pinned ID/config/Talk-to matches confirmed; 21 pinned NPC configuration files reviewed. The [detailed findings](../../rs377/NPC_DIALOGUE_AUDIT_2026-11-08.md#6-jr-037-candidate-by-candidate-classification--1-january-2027) distinguish triage from final handler resolution. Current private source/loaded dispatch, global/category/approach handlers, reachability and intentional no-op cases remain unverified; do not automatically label the 673 broken or mark this task fully complete. JR-038 remains the separate actual-client interaction test.
+
 **Phase:** P3 · **Priority:** P1 · **Size:** M (low-confidence initial estimate) · **Dependencies:** JR-031  
 **Implement:** Resolve morphs, spawned state, inherited category, alternate handler and no-op actions.  
 **Acceptance:** Every candidate has a justified classification rather than automatically flagged broken.  
