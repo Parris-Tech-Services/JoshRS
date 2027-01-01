@@ -68,3 +68,38 @@ Prioritise living towns (bankers, cook, shopkeepers, guides, quests, service NPC
 ### Why the full programme is not "one or two months"
 
 Even modern OSRS-only has ~24 interrelated skills, hundreds of quests/miniquests across its lineage, a huge item/monster/area corpus and complex group encounters; RS3 adds a separate modern interface, six additional exclusive skill concepts, different combat and another decades-long content lineage. The total modern reference catalogue has **not been exhaustively paginated**. Without a production client sample and full content count, any exact completion date or percentage would be misleading. See [effort ranges](ESTIMATES_AND_RISKS.md).
+
+
+## Home revision-377 client distribution and hosting — 1 January 2027
+
+Owner priority: Download → Install → Play, not a developer environment on each laptop. This numbered operational sub-workstream supports P1/P10/P11 (JR-011–020, JR-097, JR-099–100), without replacing those tasks. Preserve the existing customised family world and separate editions. IDs JRC-001 onward are stable; update this section rather than create competing roadmaps.
+
+VERIFIED = specific stated evidence; PARTIAL = acceptance incomplete; OPEN = not implemented or tested.
+
+| ID | Status | Deliverable and acceptance |
+| --- | --- | --- |
+| JRC-001 | VERIFIED | Migrate private home 377 runtime to dedicated home game host. Operator evidence: source/destination archive SHA-256 matched, offline backup of ten player files verified, both existing accounts and saves checked, SQLite integrity checked; no pending migrations. Original retained. |
+| JRC-002 | VERIFIED | Start customised world on new host: world-ready log, custom portal hub, bank chest and guide, NPCs and bots loaded; bot save/relogin and one bot quest persistence observed. Not human gameplay proof. |
+| JRC-003 | PARTIAL | ASUS Linux client copied, built, desktop icon installed; operator confirmed client opens. Verify original character login, movement, interaction and logout/relogin. |
+| JRC-004 | PARTIAL | ThinkPad Linux client archive verified, private JDK 21 installed, Gradle build passed, desktop launcher installed, firewall filter corrected. Operator confirmed client running on 1 January 2027. Verify original character login, gameplay and persistence; no reinstall needed. |
+| JRC-005 | PARTIAL | Enrolled-device-only LAN rules configured; verify permitted game/update ports, blocked internal ports including login service, denied unknown-device access, firewall profiles and no WAN exposure. Do not open an entire subnet. |
+| JRC-006 | PARTIAL | Minecraft-first scheduling: running JoshRS Node process verified BelowNormal. Persist on every launch and reboot; leave Minecraft and system defaults unchanged. |
+| JRC-007 | OPEN | Audit exact customised client runtime classpath, Java entry point, required resources and rights. Use actual active client; never substitute upstream or include saves, database, passwords or server files. |
+| JRC-008 | OPEN | Build client once on authorised private host with pinned tools; version and checksum manifest; relocatable package without Gradle or compilation on target. Verify from fresh directory without developer tools. |
+| JRC-009 | OPEN | Bundle compatible licence-compliant Java runtime and notices; architecture-specific builds for Linux x64, Windows x64, macOS Intel/ARM where supported. No system Java changes. |
+| JRC-010 | OPEN | Linux installer and desktop/menu shortcut, private diagnostic log, uninstall preserving preferences; no admin or SSH for ordinary installation. Test on clean Linux Mint. |
+| JRC-011 | OPEN | Windows installer and Start menu/desktop shortcut; no developer tools, server install or system Java changes. Test clean Windows. |
+| JRC-012 | OPEN | macOS client package and launch UX, architecture and platform security/signing checks; test supported real hardware. |
+| JRC-013 | OPEN | Private LAN-only download page on existing host; no public tunnel or router forwarding; no protected binaries in public repo/CI. Rights-clear packages before distribution; authenticated or enrolled access, no arbitrary file serving. |
+| JRC-014 | OPEN | Simple device enrolment/revocation: one owner approval, stable DHCP reservation or equivalent authenticated identity, deny unknown clients. No repeated SSH passwords or persistent broad SSH trust required. |
+| JRC-015 | OPEN | Automatic server discovery among enrolled devices; validate identity and revision; manual local address fallback. Never connect to an untrusted discovered world. |
+| JRC-016 | OPEN | Versioned client updates, integrity verification, atomic installation and rollback; preserve settings, no server save writes, offline play with last compatible build. |
+| JRC-017 | OPEN | Minecraft-first CPU/RAM/disk and tick monitoring, conservative sustained-pressure thresholds, reduce optional bot activity when safe; no forced world termination. |
+| JRC-018 | OPEN | Graceful save/shutdown and recovery under resource pressure; prove save integrity, hysteresis, restart limits and no interruption to Minecraft; no automatic restart until safe. |
+| JRC-019 | OPEN | Dedicated host automatic startup, correct runtime path and account, no duplicate process; persist priority, log rotation, verify controlled reboot without disrupting Minecraft. |
+| JRC-020 | OPEN | Two real family clients join the same world, see each other, move/interact and save/relogin; test preserved inventory and progress without publishing account details. |
+| JRC-021 | OPEN | Clean-device acceptance: target 30–90 seconds on suitable LAN/hardware (measure, not guarantee), zero terminal commands, zero SSH passwords, zero per-device compilation, no admin for normal client install. Test upgrade, uninstall, offline restart, corrupted bundle rejection. |
+
+**Next execution:** JRC-020 human gameplay test on existing clients, then JRC-007–010 reusable Linux packaging prototype. In parallel verify JRC-005 and persist JRC-006 with JRC-019. No live restart merely for documentation or tests. Do not mark client distribution done from a successful source build or launcher window alone.
+
+**Evidence boundary:** January 1 operator logs and direct launch confirmations are the evidence for this migration, not GitHub CI. The source repository must not contain private logs, personal accounts, credentials, saves, private network details, game caches or protected assets. Actual host packaging and reboot tests require authorised local execution; do not claim deployment from a documentation commit.
