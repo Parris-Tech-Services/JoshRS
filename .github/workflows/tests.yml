@@ -69,3 +69,10 @@ jobs:
       - name: Verify synthetic family backup, recovery and port conflict safeguards
         shell: powershell
         run: '& .\deploy\jparris-windows\test-family-health.ps1'
+- uses: actions/setup-node@v4
+        with:
+          node-version: "26"
+      - name: Verify Minecraft-first Windows server priority inheritance
+        shell: powershell
+        run: '& .\deploy\jparris-windows\test-minecraft-first-priority.ps1'
+
