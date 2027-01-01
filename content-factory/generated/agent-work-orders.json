@@ -1,16 +1,16 @@
 {
-  "candidate_pool": 5742,
-  "deduplicated_reference_versions": 1869,
-  "next_rotation_offset": 3054,
+  "candidate_pool": 5587,
+  "deduplicated_reference_versions": 329,
+  "next_rotation_offset": 3154,
   "note": "Work orders only. Agents must implement and test; zero third-party assets copied.",
-  "raw_reference_versions": 7611,
-  "rotation_offset": 2954,
+  "raw_reference_versions": 5916,
+  "rotation_offset": 3054,
   "schema": 1,
   "target": "JoshRS local 377-wip",
   "tasks": [
     {
       "automatically_installed": false,
-      "candidate_id": "16d56797da848bcbc712",
+      "candidate_id": "8c1eb0d0360d85b63bdf",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -18,17 +18,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/AttackPlayer.java",
+      "path": "server/src/com/openrsc/server/database/struct/ItemDrop.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/AttackPlayer.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/database/struct/ItemDrop.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-16d56797da848bcbc712"
+      "work_id": "377-8c1eb0d0360d85b63bdf"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "a260af50cb9aff1efb9b",
+      "candidate_id": "791c7d3c5526e2dfd1bd",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -36,17 +36,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/Bank10.java",
+      "path": "server/src/com/openrsc/server/database/struct/ItemStore.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/Bank10.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/database/struct/ItemStore.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-a260af50cb9aff1efb9b"
+      "work_id": "377-791c7d3c5526e2dfd1bd"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "6ae882f1f7f623056ab8",
+      "candidate_id": "061cc0ea94b33406005f",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -54,17 +54,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/Bank5.java",
+      "path": "server/src/com/openrsc/server/database/struct/LinkedPlayer.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/Bank5.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/database/struct/LinkedPlayer.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-6ae882f1f7f623056ab8"
+      "work_id": "377-061cc0ea94b33406005f"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "6f402007d7198260d91f",
+      "candidate_id": "83dd76d6d28b97d7e413",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -72,17 +72,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/BankAll.java",
+      "path": "server/src/com/openrsc/server/database/struct/NpcDef.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/BankAll.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/database/struct/NpcDef.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-6f402007d7198260d91f"
+      "work_id": "377-83dd76d6d28b97d7e413"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "84a3850fe21eb6b1c265",
+      "candidate_id": "5afccb30b46777f22c3e",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -90,17 +90,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/BankX1.java",
+      "path": "server/src/com/openrsc/server/database/struct/NpcDrop.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/BankX1.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/database/struct/NpcDrop.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-84a3850fe21eb6b1c265"
+      "work_id": "377-5afccb30b46777f22c3e"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "610023d61b041764c02a",
+      "candidate_id": "e91a66f8014d12553f55",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -108,17 +108,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/ChallengePlayer.java",
+      "path": "server/src/com/openrsc/server/database/struct/NpcLocation.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/ChallengePlayer.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/database/struct/NpcLocation.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-610023d61b041764c02a"
+      "work_id": "377-e91a66f8014d12553f55"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "54290b42ba138d157eac",
+      "candidate_id": "732c421aaab818047f07",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -126,17 +126,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/ChangeAppearance.java",
+      "path": "server/src/com/openrsc/server/database/struct/PlayerAchievement.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/ChangeAppearance.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/database/struct/PlayerAchievement.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-54290b42ba138d157eac"
+      "work_id": "377-732c421aaab818047f07"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "7d8cc6574f56c027af23",
+      "candidate_id": "018caad6eb5d6e6f368b",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -144,17 +144,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/ChangeRegions.java",
+      "path": "server/src/com/openrsc/server/database/struct/PlayerBank.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/ChangeRegions.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/database/struct/PlayerBank.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-7d8cc6574f56c027af23"
+      "work_id": "377-018caad6eb5d6e6f368b"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "996e6e306af74b38a61e",
+      "candidate_id": "d2ad07cc503b51128e2c",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -162,17 +162,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/Chat.java",
+      "path": "server/src/com/openrsc/server/database/struct/PlayerBankPreset.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/Chat.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/database/struct/PlayerBankPreset.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-996e6e306af74b38a61e"
+      "work_id": "377-d2ad07cc503b51128e2c"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "5a7ac087f1a4c7428089",
+      "candidate_id": "7d63e623a6b43fa7d7e4",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -180,17 +180,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/ClickItem.java",
+      "path": "server/src/com/openrsc/server/database/struct/PlayerCache.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/ClickItem.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/database/struct/PlayerCache.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-5a7ac087f1a4c7428089"
+      "work_id": "377-7d63e623a6b43fa7d7e4"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "e0a4aabd1115298047c4",
+      "candidate_id": "3c796f91859d26d9c968",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -198,17 +198,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/ClickNPC.java",
+      "path": "server/src/com/openrsc/server/database/struct/PlayerContactDetails.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/ClickNPC.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/database/struct/PlayerContactDetails.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-e0a4aabd1115298047c4"
+      "work_id": "377-3c796f91859d26d9c968"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "9d41096b1a0c4332293e",
+      "candidate_id": "73ac5aafd8b3489da08f",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -216,17 +216,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/ClickObject.java",
+      "path": "server/src/com/openrsc/server/database/struct/PlayerData.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/ClickObject.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/database/struct/PlayerData.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-9d41096b1a0c4332293e"
+      "work_id": "377-73ac5aafd8b3489da08f"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "41d6eddbb454895abf8c",
+      "candidate_id": "7a298e93b0e084d95780",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -234,17 +234,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/ClickTab.java",
+      "path": "server/src/com/openrsc/server/database/struct/PlayerEquipped.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/ClickTab.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/database/struct/PlayerEquipped.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-41d6eddbb454895abf8c"
+      "work_id": "377-7a298e93b0e084d95780"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "c4afce00479e24e86fe8",
+      "candidate_id": "b12c4431bc7f886b62fc",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -252,17 +252,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/ClickingButtons.java",
+      "path": "server/src/com/openrsc/server/database/struct/PlayerExperience.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/ClickingButtons.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/database/struct/PlayerExperience.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-c4afce00479e24e86fe8"
+      "work_id": "377-b12c4431bc7f886b62fc"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "f2341e3e60427fe87047",
+      "candidate_id": "6a155ed2369a903004e6",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -270,17 +270,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/ClickingInGame.java",
+      "path": "server/src/com/openrsc/server/database/struct/PlayerExperienceCapped.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/ClickingInGame.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/database/struct/PlayerExperienceCapped.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-f2341e3e60427fe87047"
+      "work_id": "377-6a155ed2369a903004e6"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "5bbf108d68612c05d79b",
+      "candidate_id": "769163dce68be933ff6b",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -288,17 +288,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/ClickingStuff.java",
+      "path": "server/src/com/openrsc/server/database/struct/PlayerFriend.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/ClickingStuff.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/database/struct/PlayerFriend.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-5bbf108d68612c05d79b"
+      "work_id": "377-769163dce68be933ff6b"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "649490a93c372a4a124f",
+      "candidate_id": "f1ae834b947da7b948dd",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -306,17 +306,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/Commands.java",
+      "path": "server/src/com/openrsc/server/database/struct/PlayerIgnore.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/Commands.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/database/struct/PlayerIgnore.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-649490a93c372a4a124f"
+      "work_id": "377-f1ae834b947da7b948dd"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "bbd6cdeae4970378123f",
+      "candidate_id": "19de196da47aeb4a1b22",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -324,17 +324,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/DropItem.java",
+      "path": "server/src/com/openrsc/server/database/struct/PlayerInventory.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/DropItem.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/database/struct/PlayerInventory.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-bbd6cdeae4970378123f"
+      "work_id": "377-19de196da47aeb4a1b22"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "9971c0cd400999762b09",
+      "candidate_id": "91a320cd57f17e943dcf",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -342,17 +342,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/FollowPlayer.java",
+      "path": "server/src/com/openrsc/server/database/struct/PlayerIps.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/FollowPlayer.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/database/struct/PlayerIps.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-9971c0cd400999762b09"
+      "work_id": "377-91a320cd57f17e943dcf"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "bfe6c92fe97869fbc6e4",
+      "candidate_id": "46ad2eb61ca3bae7deb8",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -360,17 +360,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/IdleLogout.java",
+      "path": "server/src/com/openrsc/server/database/struct/PlayerLoginData.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/IdleLogout.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/database/struct/PlayerLoginData.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-bfe6c92fe97869fbc6e4"
+      "work_id": "377-46ad2eb61ca3bae7deb8"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "9a4a67cbd70f4e432fa8",
+      "candidate_id": "9c31d6ab15945089d9d1",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -378,17 +378,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/InterfaceX.java",
+      "path": "server/src/com/openrsc/server/database/struct/PlayerNpcKills.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/InterfaceX.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/database/struct/PlayerNpcKills.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-9a4a67cbd70f4e432fa8"
+      "work_id": "377-9c31d6ab15945089d9d1"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "f655cd89645520d8a8b6",
+      "candidate_id": "f5d1d15ba85f779687c7",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -396,17 +396,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/ItemClick2.java",
+      "path": "server/src/com/openrsc/server/database/struct/PlayerQuest.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/ItemClick2.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/database/struct/PlayerQuest.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-f655cd89645520d8a8b6"
+      "work_id": "377-f5d1d15ba85f779687c7"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "649004c9ca285adc8e16",
+      "candidate_id": "76566c2e99b521c740b9",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -414,17 +414,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/ItemClick2OnGroundItem.java",
+      "path": "server/src/com/openrsc/server/database/struct/PlayerRecoveryQuestions.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/ItemClick2OnGroundItem.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/database/struct/PlayerRecoveryQuestions.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-649004c9ca285adc8e16"
+      "work_id": "377-76566c2e99b521c740b9"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "d2e91271e25370ba3f3e",
+      "candidate_id": "25ce33c0e37a55ffd96a",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -432,17 +432,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/ItemClick3.java",
+      "path": "server/src/com/openrsc/server/database/struct/PlayerSkills.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/ItemClick3.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/database/struct/PlayerSkills.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-d2e91271e25370ba3f3e"
+      "work_id": "377-25ce33c0e37a55ffd96a"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "a8b0e9826d7de8869f65",
+      "candidate_id": "92100dc6411cf6a4c6e1",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -450,17 +450,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/ItemOnGroundItem.java",
+      "path": "server/src/com/openrsc/server/database/struct/SceneryObject.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/ItemOnGroundItem.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/database/struct/SceneryObject.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-a8b0e9826d7de8869f65"
+      "work_id": "377-92100dc6411cf6a4c6e1"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "20aef894717479b216f5",
+      "candidate_id": "9665a8da7aa9b26509de",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -468,17 +468,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/ItemOnItem.java",
+      "path": "server/src/com/openrsc/server/database/struct/UsernameChangeType.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/ItemOnItem.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/database/struct/UsernameChangeType.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-20aef894717479b216f5"
+      "work_id": "377-9665a8da7aa9b26509de"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "e17d8b6642b72d68a7fb",
+      "candidate_id": "736241fde5a41ad4be3f",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -486,17 +486,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/ItemOnNpc.java",
+      "path": "server/src/com/openrsc/server/database/utils/SQLUtils.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/ItemOnNpc.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/database/utils/SQLUtils.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-e17d8b6642b72d68a7fb"
+      "work_id": "377-736241fde5a41ad4be3f"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "bd45f1ca3aa6a8cd9a78",
+      "candidate_id": "32b795790f59605d520c",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -504,17 +504,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/ItemOnObject.java",
+      "path": "server/src/com/openrsc/server/event/DelayedEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/ItemOnObject.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/DelayedEvent.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-bd45f1ca3aa6a8cd9a78"
+      "work_id": "377-32b795790f59605d520c"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "d1984a2366df71afff6a",
+      "candidate_id": "ab17e8752706c8d22dad",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -522,17 +522,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/ItemOnPlayer.java",
+      "path": "server/src/com/openrsc/server/event/MiniEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/ItemOnPlayer.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/MiniEvent.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-d1984a2366df71afff6a"
+      "work_id": "377-ab17e8752706c8d22dad"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "bd1fa51f8aaa06586e2d",
+      "candidate_id": "0b4637a8ca4a82e23ce0",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -540,17 +540,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/MagicOnFloorItems.java",
+      "path": "server/src/com/openrsc/server/event/RestartableDelayedEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/MagicOnFloorItems.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/RestartableDelayedEvent.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-bd1fa51f8aaa06586e2d"
+      "work_id": "377-0b4637a8ca4a82e23ce0"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "ee430c2968e69cb4fccc",
+      "candidate_id": "2804297437e6130e9f8b",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -558,17 +558,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/MagicOnItems.java",
+      "path": "server/src/com/openrsc/server/event/SingleEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/MagicOnItems.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/SingleEvent.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-ee430c2968e69cb4fccc"
+      "work_id": "377-2804297437e6130e9f8b"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "fa4975abbe949c9fd0d8",
+      "candidate_id": "faaf818179ffc4bb43e2",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -576,17 +576,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/MagicOnObject.java",
+      "path": "server/src/com/openrsc/server/event/custom/DailyEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/MagicOnObject.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/custom/DailyEvent.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-fa4975abbe949c9fd0d8"
+      "work_id": "377-faaf818179ffc4bb43e2"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "d8b924d3b8d7450d4c61",
+      "candidate_id": "de2b04aad747639d8f8e",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -594,17 +594,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/MoveItems.java",
+      "path": "server/src/com/openrsc/server/event/custom/DailyShutdownEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/MoveItems.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/custom/DailyShutdownEvent.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-d8b924d3b8d7450d4c61"
+      "work_id": "377-de2b04aad747639d8f8e"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "07efa0f5230844bdb7b4",
+      "candidate_id": "0c8876168f58990f97c4",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -612,17 +612,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/PickupItem.java",
+      "path": "server/src/com/openrsc/server/event/custom/HolidayDropEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/PickupItem.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/custom/HolidayDropEvent.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-07efa0f5230844bdb7b4"
+      "work_id": "377-0c8876168f58990f97c4"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "0c30533c60d8813b22b9",
+      "candidate_id": "2207046cbc6077ec5662",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -630,17 +630,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/PrivateMessaging.java",
+      "path": "server/src/com/openrsc/server/event/custom/HourlyEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/PrivateMessaging.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/custom/HourlyEvent.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-0c30533c60d8813b22b9"
+      "work_id": "377-2207046cbc6077ec5662"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "e2abc65e6e47a5eb66b2",
+      "candidate_id": "aedacaa374c342061bc4",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -648,17 +648,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/RemoveItem.java",
+      "path": "server/src/com/openrsc/server/event/custom/HourlyNpcLootEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/RemoveItem.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/custom/HourlyNpcLootEvent.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-e2abc65e6e47a5eb66b2"
+      "work_id": "377-aedacaa374c342061bc4"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "8595318f939251619ef3",
+      "candidate_id": "a21fd2dba5108a4db2a8",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -666,17 +666,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/Report.java",
+      "path": "server/src/com/openrsc/server/event/custom/HourlyResetEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/Report.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/custom/HourlyResetEvent.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-8595318f939251619ef3"
+      "work_id": "377-a21fd2dba5108a4db2a8"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "e5c3143cd98c87441252",
+      "candidate_id": "b413f9cf5a43612e09fe",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -684,17 +684,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/ReportHandler.java",
+      "path": "server/src/com/openrsc/server/event/custom/NpcLootEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/ReportHandler.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/custom/NpcLootEvent.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-e5c3143cd98c87441252"
+      "work_id": "377-b413f9cf5a43612e09fe"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "799cc3c2c162b7a6d5be",
+      "candidate_id": "42f8ef31bad6e03b6e3c",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -702,17 +702,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/SilentPacket.java",
+      "path": "server/src/com/openrsc/server/event/custom/ShopRestockEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/SilentPacket.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/custom/ShopRestockEvent.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-799cc3c2c162b7a6d5be"
+      "work_id": "377-42f8ef31bad6e03b6e3c"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "3626958ea48c43e6adca",
+      "candidate_id": "49647d79ebb0ded1a02b",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -720,17 +720,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/Trade.java",
+      "path": "server/src/com/openrsc/server/event/custom/UndergroundPassMessages.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/Trade.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/custom/UndergroundPassMessages.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-3626958ea48c43e6adca"
+      "work_id": "377-49647d79ebb0ded1a02b"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "fe8d89b05bd5c1c72316",
+      "candidate_id": "425ee43a3fa8379b7933",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -738,17 +738,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/Walking.java",
+      "path": "server/src/com/openrsc/server/event/custom/WildernessCycleEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/Walking.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/custom/WildernessCycleEvent.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-fe8d89b05bd5c1c72316"
+      "work_id": "377-425ee43a3fa8379b7933"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "e4d0aeb3ba0d82ec0a9a",
+      "candidate_id": "3774a1cbf676ac28c797",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -756,17 +756,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/net/packets/impl/WearItem.java",
+      "path": "server/src/com/openrsc/server/event/rsc/DuplicationStrategy.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/net/packets/impl/WearItem.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/DuplicationStrategy.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-e4d0aeb3ba0d82ec0a9a"
+      "work_id": "377-3774a1cbf676ac28c797"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "6feca67c06ba391cbbca",
+      "candidate_id": "b7930c576fd20f8b3fce",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -774,17 +774,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/plugin/PluginModule.java",
+      "path": "server/src/com/openrsc/server/event/rsc/FinitePeriodicEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/plugin/PluginModule.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/FinitePeriodicEvent.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-6feca67c06ba391cbbca"
+      "work_id": "377-b7930c576fd20f8b3fce"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "a25e2d063dfec885f4ae",
+      "candidate_id": "36d53e27ee062dfffc75",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -792,17 +792,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/plugin/PluginService.java",
+      "path": "server/src/com/openrsc/server/event/rsc/GameNotifyEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/plugin/PluginService.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/GameNotifyEvent.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-a25e2d063dfec885f4ae"
+      "work_id": "377-36d53e27ee062dfffc75"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "561be21da9b22850c6a6",
+      "candidate_id": "200b7412ae606a4c7893",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -810,17 +810,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/util/ClassUtils.java",
+      "path": "server/src/com/openrsc/server/event/rsc/GameStateEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/util/ClassUtils.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/GameStateEvent.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-561be21da9b22850c6a6"
+      "work_id": "377-200b7412ae606a4c7893"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "2b9085e6c319e3f7afac",
+      "candidate_id": "a99546eadb53c037b628",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -828,17 +828,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/util/ConstantReplacer.java",
+      "path": "server/src/com/openrsc/server/event/rsc/GameTickEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/util/ConstantReplacer.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/GameTickEvent.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-2b9085e6c319e3f7afac"
+      "work_id": "377-a99546eadb53c037b628"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "26de2670051fd9fdf5d6",
+      "candidate_id": "1ebd123554d977856de9",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -846,17 +846,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/util/CustomPrintStream.java",
+      "path": "server/src/com/openrsc/server/event/rsc/ImmediateEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/util/CustomPrintStream.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/ImmediateEvent.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-26de2670051fd9fdf5d6"
+      "work_id": "377-1ebd123554d977856de9"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "5ed67a5c588443519d85",
+      "candidate_id": "699a9a2840a6af3e1e5e",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -864,17 +864,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/util/DoorData.java",
+      "path": "server/src/com/openrsc/server/event/rsc/PluginTask.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/util/DoorData.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/PluginTask.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-5ed67a5c588443519d85"
+      "work_id": "377-699a9a2840a6af3e1e5e"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "ccd8f8bf2919651036a2",
+      "candidate_id": "b5ce5d0e940c467f4136",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -882,17 +882,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/util/GameLogger.java",
+      "path": "server/src/com/openrsc/server/event/rsc/PluginTickEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/util/GameLogger.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/PluginTickEvent.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-ccd8f8bf2919651036a2"
+      "work_id": "377-b5ce5d0e940c467f4136"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "d3b7fe602237272ab92a",
+      "candidate_id": "73a7639723707fba4375",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -900,17 +900,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/util/GlobalDropData.java",
+      "path": "server/src/com/openrsc/server/event/rsc/SingleTickEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/util/GlobalDropData.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/SingleTickEvent.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-d3b7fe602237272ab92a"
+      "work_id": "377-73a7639723707fba4375"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "dc5dd99ade3ed909c42e",
+      "candidate_id": "518c9cbfd54d46e0c240",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -918,17 +918,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/util/HostBlacklist.java",
+      "path": "server/src/com/openrsc/server/event/rsc/handler/GameEventHandler.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/util/HostBlacklist.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/handler/GameEventHandler.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-dc5dd99ade3ed909c42e"
+      "work_id": "377-518c9cbfd54d46e0c240"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "faec3a45c69f1b785ee3",
+      "candidate_id": "1fcd6ef02aebd7a4e581",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -936,17 +936,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/util/LoggerUtils.java",
+      "path": "server/src/com/openrsc/server/event/rsc/handler/GameTickEventStore.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/util/LoggerUtils.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/handler/GameTickEventStore.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-faec3a45c69f1b785ee3"
+      "work_id": "377-1fcd6ef02aebd7a4e581"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "9e3ec15a781e520ade83",
+      "candidate_id": "15afb9d74d28299ec48d",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -954,17 +954,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/util/Misc.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/DesertHeatEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/util/Misc.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/DesertHeatEvent.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-9e3ec15a781e520ade83"
+      "work_id": "377-15afb9d74d28299ec48d"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "557a3218e488454ec0a7",
+      "candidate_id": "51a1de441cb09cacc9f4",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -972,17 +972,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/util/NpcData.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/ObjectRemover.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/util/NpcData.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/ObjectRemover.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-557a3218e488454ec0a7"
+      "work_id": "377-51a1de441cb09cacc9f4"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "3e3e0df03040d66bd8c9",
+      "candidate_id": "1f17549977d81bf13135",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -990,17 +990,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/util/NpcDrop.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/PoisonEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/util/NpcDrop.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/PoisonEvent.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-3e3e0df03040d66bd8c9"
+      "work_id": "377-1f17549977d81bf13135"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "6fff172161647fa95275",
+      "candidate_id": "e01b11d10a28972845ec",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1008,17 +1008,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/util/NpcSpawn.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/PrayerDrainEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/util/NpcSpawn.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/PrayerDrainEvent.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-6fff172161647fa95275"
+      "work_id": "377-e01b11d10a28972845ec"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "1e8521e8b4c49870408b",
+      "candidate_id": "3b0f5a202943905ff35e",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1026,17 +1026,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/util/ShopData.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/StatRestorationEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/util/ShopData.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/StatRestorationEvent.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-1e8521e8b4c49870408b"
+      "work_id": "377-3b0f5a202943905ff35e"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "85e3bfc88c2d2d42e50e",
+      "candidate_id": "13b0bb626d24ddc0bf2e",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1044,17 +1044,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/util/Stream.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/combat/AggroEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/util/Stream.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/combat/AggroEvent.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-85e3bfc88c2d2d42e50e"
+      "work_id": "377-13b0bb626d24ddc0bf2e"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "1f0f1e833ab676065b11",
+      "candidate_id": "f3880d58884d4b8454d1",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1062,17 +1062,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/util/XStreamUtil.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/combat/CombatEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/util/XStreamUtil.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/combat/CombatEvent.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-1f0f1e833ab676065b11"
+      "work_id": "377-f3880d58884d4b8454d1"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "21479773600773a49dc5",
+      "candidate_id": "4e83d5cf77eba1d7ab53",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1080,17 +1080,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/util/rsa/RSAKeyGen.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/combat/CombatFormula.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/util/rsa/RSAKeyGen.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/combat/CombatFormula.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-21479773600773a49dc5"
+      "work_id": "377-4e83d5cf77eba1d7ab53"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "85d3c1159446f9db64f9",
+      "candidate_id": "6a7aa05a834956c0be34",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1098,17 +1098,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/world/Boundary.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/combat/OSRSCombatFormula.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/world/Boundary.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/combat/OSRSCombatFormula.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-85d3c1159446f9db64f9"
+      "work_id": "377-6a7aa05a834956c0be34"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "1e420e8275d5cb2c009c",
+      "candidate_id": "08c7b3737bd09b570c5e",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1116,17 +1116,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/world/Coordinate.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/combat/scripts/CombatAggroScript.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/world/Coordinate.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/combat/scripts/CombatAggroScript.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-1e420e8275d5cb2c009c"
+      "work_id": "377-08c7b3737bd09b570c5e"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "946e0b83dab76514723b",
+      "candidate_id": "aea2d44eb42aecbdee5e",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1134,17 +1134,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/world/GameObject.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/combat/scripts/CombatScript.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/world/GameObject.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/combat/scripts/CombatScript.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-946e0b83dab76514723b"
+      "work_id": "377-aea2d44eb42aecbdee5e"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "4f4a735501705910a19f",
+      "candidate_id": "84621d63979cebdb2046",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1152,17 +1152,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/world/GlobalDropsHandler.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/combat/scripts/CombatScriptLoader.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/world/GlobalDropsHandler.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/combat/scripts/CombatScriptLoader.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-4f4a735501705910a19f"
+      "work_id": "377-84621d63979cebdb2046"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "e8433282818a13a3c07c",
+      "candidate_id": "fb04fbddab25b5f11abe",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1170,17 +1170,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/world/ItemHandler.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/combat/scripts/CombatSideEffectScript.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/world/ItemHandler.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/combat/scripts/CombatSideEffectScript.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-e8433282818a13a3c07c"
+      "work_id": "377-fb04fbddab25b5f11abe"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "7b4134c8ac908fd97521",
+      "candidate_id": "e7381389698e84e4c181",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1188,17 +1188,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/world/ObjectHandler.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/combat/scripts/OnCombatStartScript.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/world/ObjectHandler.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/combat/scripts/OnCombatStartScript.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-7b4134c8ac908fd97521"
+      "work_id": "377-e7381389698e84e4c181"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "8830f065bd6ec5b49c69",
+      "candidate_id": "64c257f054a5947d5ff8",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1206,17 +1206,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/world/ObjectManager.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/combat/scripts/all/Bandit.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/world/ObjectManager.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/combat/scripts/all/Bandit.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-8830f065bd6ec5b49c69"
+      "work_id": "377-64c257f054a5947d5ff8"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "0d9a0afa96e0c2b52443",
+      "candidate_id": "85eb4f4acc6fd3de02f4",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1224,17 +1224,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/world/Tile.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/combat/scripts/all/BlackKnight.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/world/Tile.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/combat/scripts/all/BlackKnight.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-0d9a0afa96e0c2b52443"
+      "work_id": "377-85eb4f4acc6fd3de02f4"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "efd6b64df8870d77c364",
+      "candidate_id": "bb5c301914dda1d2cb46",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1242,17 +1242,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/world/TileControl.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/combat/scripts/all/DragonFireBreath.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/world/TileControl.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/combat/scripts/all/DragonFireBreath.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-efd6b64df8870d77c364"
+      "work_id": "377-bb5c301914dda1d2cb46"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "32e1d2e58a152644c2a4",
+      "candidate_id": "859958a40959f98f1151",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1260,17 +1260,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/world/clip/ByteStream.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/combat/scripts/all/ElvargPrayerDrain.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/world/clip/ByteStream.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/combat/scripts/all/ElvargPrayerDrain.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-32e1d2e58a152644c2a4"
+      "work_id": "377-859958a40959f98f1151"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "80b478ef7a192003e587",
+      "candidate_id": "87bbc5e096f67d727977",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1278,17 +1278,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/world/clip/PathFinder.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/combat/scripts/all/KingBlackDragonPrayerDrain.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/world/clip/PathFinder.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/combat/scripts/all/KingBlackDragonPrayerDrain.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-80b478ef7a192003e587"
+      "work_id": "377-87bbc5e096f67d727977"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "d94a9a3366d655eb15b6",
+      "candidate_id": "f8ed23131e1fe503f599",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1296,17 +1296,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/world/clip/Region.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/combat/scripts/all/MonkZamorak.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/world/clip/Region.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/combat/scripts/all/MonkZamorak.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-d94a9a3366d655eb15b6"
+      "work_id": "377-f8ed23131e1fe503f599"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "8684b0ca2a96ef004bf5",
+      "candidate_id": "a1581224dfb32bf7d20c",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1314,17 +1314,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/com/rs2/world/clip/RegionFactory.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/combat/scripts/all/NpcPoisonPlayerScript.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/com/rs2/world/clip/RegionFactory.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/combat/scripts/all/NpcPoisonPlayerScript.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-8684b0ca2a96ef004bf5"
+      "work_id": "377-a1581224dfb32bf7d20c"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "40fb0fbe44b42b55b835",
+      "candidate_id": "794cb5e52724c4343c45",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1332,17 +1332,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/org/apollo/game/session/ApolloHandler.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/combat/scripts/all/PlayerPoisonScript.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/org/apollo/game/session/ApolloHandler.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/combat/scripts/all/PlayerPoisonScript.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-40fb0fbe44b42b55b835"
+      "work_id": "377-794cb5e52724c4343c45"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "d7ec3588b3b865cb2b6c",
+      "candidate_id": "e20551733cb8ead3058a",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1350,17 +1350,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/org/apollo/game/session/GameSession.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/combat/scripts/all/Rowdy.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/org/apollo/game/session/GameSession.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/combat/scripts/all/Rowdy.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-d7ec3588b3b865cb2b6c"
+      "work_id": "377-e20551733cb8ead3058a"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "2497d348bad035ee4ce4",
+      "candidate_id": "bee0df271f09b731fa21",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1368,17 +1368,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/org/apollo/game/session/LoginSession.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/combat/scripts/all/SalarinTheTwistedDrain.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/org/apollo/game/session/LoginSession.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/combat/scripts/all/SalarinTheTwistedDrain.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-2497d348bad035ee4ce4"
+      "work_id": "377-bee0df271f09b731fa21"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "6c06b6e0804f834515c8",
+      "candidate_id": "63250d902c10b21f719d",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1386,17 +1386,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/org/apollo/game/session/Session.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/combat/scripts/all/ShadowSpiderPrayerDrain.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/org/apollo/game/session/Session.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/combat/scripts/all/ShadowSpiderPrayerDrain.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-6c06b6e0804f834515c8"
+      "work_id": "377-63250d902c10b21f719d"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "5bb67a0e147e2d03cc2a",
+      "candidate_id": "7e04dbbadd7e993381c4",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1404,17 +1404,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/org/apollo/game/session/UpdateSession.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/combat/scripts/all/SilverlightEffect.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/org/apollo/game/session/UpdateSession.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/combat/scripts/all/SilverlightEffect.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-5bb67a0e147e2d03cc2a"
+      "work_id": "377-7e04dbbadd7e993381c4"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "c22089e9cf4603e5d577",
+      "candidate_id": "557e40b7777ab7b392cc",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1422,17 +1422,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/org/apollo/game/session/package-info.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/combat/scripts/all/SkeletonMage.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/org/apollo/game/session/package-info.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/combat/scripts/all/SkeletonMage.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-c22089e9cf4603e5d577"
+      "work_id": "377-557e40b7777ab7b392cc"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "53cacde4a84c1625370c",
+      "candidate_id": "cf485935f2b2ccceeaaa",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1440,17 +1440,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/org/apollo/jagcached/FileServer.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/combat/scripts/all/TutorialIslandRat.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/org/apollo/jagcached/FileServer.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/combat/scripts/all/TutorialIslandRat.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-53cacde4a84c1625370c"
+      "work_id": "377-cf485935f2b2ccceeaaa"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "97ffc138134ed45378b3",
+      "candidate_id": "48fa1e83836ecb90d019",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1458,17 +1458,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/org/apollo/jagcached/RequestWorkerPool.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/projectile/BallProjectileEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/org/apollo/jagcached/RequestWorkerPool.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/projectile/BallProjectileEvent.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-97ffc138134ed45378b3"
+      "work_id": "377-48fa1e83836ecb90d019"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "bdb18df53096da1f1422",
+      "candidate_id": "73d4e40bf2f2a10e414f",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1476,17 +1476,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/org/apollo/net/HttpChannelInitializer.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/projectile/BenignProjectileEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/org/apollo/net/HttpChannelInitializer.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/projectile/BenignProjectileEvent.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-bdb18df53096da1f1422"
+      "work_id": "377-73d4e40bf2f2a10e414f"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "6bb7168e69fa92373770",
+      "candidate_id": "c7537d1712afc2730d25",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1494,17 +1494,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/org/apollo/net/JagGrabChannelInitializer.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/projectile/CustomProjectileEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/org/apollo/net/JagGrabChannelInitializer.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/projectile/CustomProjectileEvent.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-6bb7168e69fa92373770"
+      "work_id": "377-c7537d1712afc2730d25"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "2f6e31b1c5102aaccf8e",
+      "candidate_id": "da98b5b91e5728070f65",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1512,17 +1512,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/org/apollo/net/NetworkConstants.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/projectile/FireCannonEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/org/apollo/net/NetworkConstants.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/projectile/FireCannonEvent.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-2f6e31b1c5102aaccf8e"
+      "work_id": "377-da98b5b91e5728070f65"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "86028a099ea55cae72c6",
+      "candidate_id": "dbf4f43a4edef611ac44",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1530,17 +1530,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/org/apollo/net/ServiceChannelInitializer.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/projectile/ProjectileEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/org/apollo/net/ServiceChannelInitializer.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/projectile/ProjectileEvent.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-86028a099ea55cae72c6"
+      "work_id": "377-dbf4f43a4edef611ac44"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "aeaa6d70e483eaf567b8",
+      "candidate_id": "6c4e26e5cfecf4313a5d",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1548,17 +1548,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/org/apollo/net/WebSocketFrameCodec.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/projectile/ProjectileFailureReason.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/org/apollo/net/WebSocketFrameCodec.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/projectile/ProjectileFailureReason.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-aeaa6d70e483eaf567b8"
+      "work_id": "377-6c4e26e5cfecf4313a5d"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "2d024408d99bf0971a2a",
+      "candidate_id": "f77f8fc10d7949a5edeb",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1566,17 +1566,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/org/apollo/net/WebSocketJagGrabChannelInitializer.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/projectile/RangeEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/org/apollo/net/WebSocketJagGrabChannelInitializer.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/projectile/RangeEvent.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-2d024408d99bf0971a2a"
+      "work_id": "377-f77f8fc10d7949a5edeb"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "08b6af788b0494e6f7ae",
+      "candidate_id": "55aba65c8e1662ecc368",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1584,17 +1584,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/org/apollo/net/WebSocketServiceChannelInitializer.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/projectile/RangeEventNpc.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/org/apollo/net/WebSocketServiceChannelInitializer.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/projectile/RangeEventNpc.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-08b6af788b0494e6f7ae"
+      "work_id": "377-55aba65c8e1662ecc368"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "4d0b7147865f3aefa2d0",
+      "candidate_id": "f4e9860cdc986291da80",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1602,17 +1602,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/org/apollo/net/codec/handshake/HandshakeConstants.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/projectile/RangeUtils.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/org/apollo/net/codec/handshake/HandshakeConstants.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/projectile/RangeUtils.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-4d0b7147865f3aefa2d0"
+      "work_id": "377-f4e9860cdc986291da80"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "845ad2a0c9542ab409d8",
+      "candidate_id": "e05e6927dfdc99135bbd",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1620,17 +1620,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/org/apollo/net/codec/handshake/HandshakeDecoder.java",
+      "path": "server/src/com/openrsc/server/event/rsc/impl/projectile/ThrowingEvent.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/org/apollo/net/codec/handshake/HandshakeDecoder.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/event/rsc/impl/projectile/ThrowingEvent.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-845ad2a0c9542ab409d8"
+      "work_id": "377-e05e6927dfdc99135bbd"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "fe9351c875d433f914d8",
+      "candidate_id": "30cbb29586988e5229c0",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1638,17 +1638,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/org/apollo/net/codec/handshake/HandshakeMessage.java",
+      "path": "server/src/com/openrsc/server/external/CertDef.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/org/apollo/net/codec/handshake/HandshakeMessage.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/external/CertDef.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-fe9351c875d433f914d8"
+      "work_id": "377-30cbb29586988e5229c0"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "8ce0306602b00ce32607",
+      "candidate_id": "560d2c2b9edc6c5ef0d1",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1656,17 +1656,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/org/apollo/net/codec/handshake/package-info.java",
+      "path": "server/src/com/openrsc/server/external/CerterDef.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/org/apollo/net/codec/handshake/package-info.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/external/CerterDef.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-8ce0306602b00ce32607"
+      "work_id": "377-560d2c2b9edc6c5ef0d1"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "8c70a70e75c79795f445",
+      "candidate_id": "5e1a50fdcfa65b7417df",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1674,17 +1674,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/org/apollo/net/codec/jaggrab/JagGrabRequest.java",
+      "path": "server/src/com/openrsc/server/external/DoorDef.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/org/apollo/net/codec/jaggrab/JagGrabRequest.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/external/DoorDef.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-8c70a70e75c79795f445"
+      "work_id": "377-5e1a50fdcfa65b7417df"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "e2bf2e1cf6bab5355d0e",
+      "candidate_id": "dcadc3a08fa0dc1a42ab",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1692,17 +1692,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/org/apollo/net/codec/jaggrab/JagGrabRequestDecoder.java",
+      "path": "server/src/com/openrsc/server/external/EntityDef.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/org/apollo/net/codec/jaggrab/JagGrabRequestDecoder.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/external/EntityDef.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-e2bf2e1cf6bab5355d0e"
+      "work_id": "377-dcadc3a08fa0dc1a42ab"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "432ec8d398885c96f942",
+      "candidate_id": "853612bc3eb5a0bac2da",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1710,17 +1710,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/org/apollo/net/codec/jaggrab/JagGrabResponse.java",
+      "path": "server/src/com/openrsc/server/external/EntityHandler.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/org/apollo/net/codec/jaggrab/JagGrabResponse.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/external/EntityHandler.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-432ec8d398885c96f942"
+      "work_id": "377-853612bc3eb5a0bac2da"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "2b129231fcfc8974a8bd",
+      "candidate_id": "a93620f578f064675b2d",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1728,17 +1728,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/org/apollo/net/codec/jaggrab/JagGrabResponseEncoder.java",
+      "path": "server/src/com/openrsc/server/external/FiremakingDef.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/org/apollo/net/codec/jaggrab/JagGrabResponseEncoder.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/external/FiremakingDef.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-2b129231fcfc8974a8bd"
+      "work_id": "377-a93620f578f064675b2d"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "5f34c809e7c0b12f2d2b",
+      "candidate_id": "5563e5b75f9d8a86af7f",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1746,17 +1746,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/org/apollo/net/codec/jaggrab/package-info.java",
+      "path": "server/src/com/openrsc/server/external/GameObjectDef.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/org/apollo/net/codec/jaggrab/package-info.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/external/GameObjectDef.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-5f34c809e7c0b12f2d2b"
+      "work_id": "377-5563e5b75f9d8a86af7f"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "6f897755eb0177e28cb9",
+      "candidate_id": "f235d926d312efcfd29e",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1764,17 +1764,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/org/apollo/net/codec/login/LoginConstants.java",
+      "path": "server/src/com/openrsc/server/external/GameObjectLoc.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/org/apollo/net/codec/login/LoginConstants.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/external/GameObjectLoc.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-6f897755eb0177e28cb9"
+      "work_id": "377-f235d926d312efcfd29e"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "439b867474b9c3a65232",
+      "candidate_id": "34d3a83500229732c463",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1782,17 +1782,17 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/org/apollo/net/codec/login/LoginDecoder.java",
+      "path": "server/src/com/openrsc/server/external/Gauntlets.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/org/apollo/net/codec/login/LoginDecoder.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/external/Gauntlets.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-439b867474b9c3a65232"
+      "work_id": "377-34d3a83500229732c463"
     },
     {
       "automatically_installed": false,
-      "candidate_id": "fc31c1c2e77cb9a2ca9b",
+      "candidate_id": "ac414f83ba0df6260548",
       "implementation_instructions": [
         "Verify licence and provenance; do not import Jagex-owned assets",
         "Compare pinned 377 engine/content/client and local user customisations",
@@ -1800,13 +1800,13 @@
         "Repack and compile; test gameplay and save safety in the local client",
         "Record verified proof or mark blocked; never claim untested work as ready"
       ],
-      "path": "2006Scape Server/src/main/java/org/apollo/net/codec/login/LoginDecoderState.java",
+      "path": "server/src/com/openrsc/server/external/ItemArrowHeadDef.java",
       "playable_in_377": false,
-      "reference_url": "https://github.com/2006-Scape/2006Scape/blob/07163a780f2de1ba56123ca48b3126a1c39013ba/2006Scape%20Server/src/main/java/org/apollo/net/codec/login/LoginDecoderState.java",
-      "source": "2006-Scape/2006Scape",
-      "source_commit_sha": "07163a780f2de1ba56123ca48b3126a1c39013ba",
+      "reference_url": "https://github.com/Open-RSC/Core-Framework/blob/8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287/server/src/com/openrsc/server/external/ItemArrowHeadDef.java",
+      "source": "Open-RSC/Core-Framework",
+      "source_commit_sha": "8fb1f81bfe5b40d4f8f56fd8755e313ed4b84287",
       "status": "blocked_rights_review",
-      "work_id": "377-fc31c1c2e77cb9a2ca9b"
+      "work_id": "377-ac414f83ba0df6260548"
     }
   ]
 }
