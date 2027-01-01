@@ -65,3 +65,7 @@ See [the provenance and rights register](../../research/parity/roadmap/CONTENT_R
 | [Content rights register](../../research/parity/roadmap/CONTENT_RIGHTS_REGISTER.md) | Tracks rights independently of fidelity and the owner's willingness to bear risk. |
 
 **Recorded by:** project documentation update at the owner's express request (9 November 2026). The owner's 8 November statements are incorporated as decisions; **this document does not impersonate an individually executed legal waiver or establish Jagex's consent**.
+
+### Home revision-377 network clarification — 1 January 2027
+
+The owner clarified that all devices on their trusted home network are authorised to connect to the existing home revision-377 game. For this environment only, the earlier per-device enrolment requirement is superseded by access scoped to the verified home LAN interface and subnet. No individual device approval, DHCP reservation or SSH authorisation is required for ordinary client use. Existing game-account authentication, internal-service isolation, no public/guest/VPN exposure, save protection and all rights/distribution restrictions remain unchanged. This records policy, not a claim that the live firewall has already been changed.
